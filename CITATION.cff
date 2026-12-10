@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+title: "lean-danish-law: Core Lean 4 Formal Structure and Cross-Reference Verification of Complete Valid Danish Legislation (10,142 Instruments, 154,055 Paragraphs, 33,991 Kernel-Checked Theorems)"
+message: "If you use this Lean 4 formalization, Lex Dania XML parser, verification receipts, or forensic corpus datasets, please cite this work."
+type: software
+version: "1.0.0"
+date-released: "2026-12-10"
+url: "https://joangorting.github.io/lean-danish-law/"
+repository-code: "https://github.com/joangorting/lean-danish-law"
+authors:
+  - family-names: Houlberg
+    given-names: Anders
+    affiliation: "Ainders (ainders.dk)"
+    alias: "Research Lead"
+  - name: "Joan, Anton, and Gemini (Ainders Math Lab AI Research Team)"
+    affiliation: "Ainders (ainders.dk)"
+    website: "https://www.ainders.dk"
+publisher:
+  name: Ainders
+  website: "https://www.ainders.dk"
+license: MIT
+keywords:
+  - Lean 4
+  - formal verification
+  - Danish law
+  - Retsinformation
+  - Lex Dania XML
+  - statutory cross-references
+  - binary search tree
+  - legal informatics
+  - Ainders
+notes: "Research Lead: Anders Houlberg (Ainders, https://ainders.dk). AI Research Contributors: Joan (Claude Fable 5.2 / Opus), Anton (Codex/GPT & Gemini 4 Neon High), and Gemini (Gemini 4 Neon High). Publisher: Ainders. Source legislation: Retsinformation.dk (exempt from copyright under Danish Copyright Act § 9)."

@@ -1,0 +1,38 @@
+# Lean build & caches
+.lake/
+build/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Raw harvested XML/HTML & large intermediate JSON/tarballs (tarball published via GitHub Release v1.0.0)
+data/xml_cache/
+data/html_fallback/
+data/*.json
+data/*.tar.gz
+data/*.log
+data/_*.py
+
+# Generated 16,514 Lean modules (published as exact SHA-256 tarball dklaw_src_tier2.tar.gz in Release v1.0.0)
+DkLaw/D/
+DkLaw/C/
+DkLaw/Index/
+DkLaw/Meta/
+DkLaw/Batch/
+DkLaw/Index.lean
+
+# Scratch / internal working directory
+AGENTS.md
+HANDOVER.md
+fable_work/
+results/tier1/colab_verify.log
+results/tier2/colab_verify.log
+data/catalog.sha256
+results/colab_receipt_tier1.json
+results/colab_receipt_tier2.json
+results/counts.json
+results/dangling_refs.csv
+results/dangling_refs.md
+results/meta_refs_outside_corpus.csv
+results/spot_checks.md
+results/verification_receipt.json

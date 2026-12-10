@@ -1,0 +1,22 @@
+{
+  "tag": "tier1",
+  "verified_utc": "2026-12-10T16:34:11.756889+00:00",
+  "tarball_sha256": "d4b5847ccee1e03cfc223c44d4c6eb653e4b2317e8bc2cc52c7299e3cbc6ca93",
+  "machine": {
+    "cpus": 8,
+    "uname": "Linux ed0deddce955 6.6.159+ #1 SMP Thu Oct 22 03:07:54 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux"
+  },
+  "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "lean_toolchain": "leanprover/lean4:v4.33.1",
+  "lean_files_verified": 2446,
+  "d_modules": 1566,
+  "c_modules": 850,
+  "meta_shards": 14,
+  "theorems_verified": 7110,
+  "lake_build_seconds": 474.53,
+  "source_audit_violations": 0,
+  "banned_axioms_found": 0,
+  "axiom_output": "'DkLaw.BST.find_some_mem' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DkLaw.BST.mem_find_some' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DkLaw.BST.find_eq_some_iff_mem' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DkLaw.BST.find_none_not_mem' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DkLaw.Index.validIndex_sorted' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DkLaw.D.A16652000130.paras_sorted' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DkLaw.D.A16831100030.paras_sorted' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DkLaw.D.A18650999930.paras_sorted' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DkLaw.D.A18661103530.paras_sorted' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DkLaw.D.A18710002530.paras_sorted' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DkLaw.Meta.Shard_0.meta_refs_verified' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "tamper_controls": "6/6 PASSED (1 positive + 5 negative)",
+  "status": "PASSED"
+}

@@ -1,0 +1,45 @@
+{
+  "documents_total": 10142,
+  "parse_modes": {
+    "html_unparsed": 722,
+    "html_fallback": 1568,
+    "xml": 7612,
+    "stub_no_text": 240
+  },
+  "total_paragraphs": 154055,
+  "repealed_paragraphs": 2918,
+  "lean_modules": {
+    "D_law_modules": 10142,
+    "C_crossref_modules": 6131,
+    "Index_bucket_modules": 32,
+    "Meta_shard_modules": 124,
+    "total_theorems": 33974
+  },
+  "layer1_meta_refs": {
+    "total": 12537,
+    "in_valid_corpus": 8321,
+    "outside_valid_corpus": 4216
+  },
+  "layer2_internal_refs": {
+    "total_checked": 231619,
+    "valid": 227250,
+    "faults_total": 4369,
+    "faults_by_reason": {
+      "missing_para": 3370,
+      "stk_out_of_range": 753,
+      "repealed_para": 236,
+      "repealed_stk": 10
+    }
+  },
+  "layer2_external_refs": {
+    "total_checked": 68452,
+    "valid": 65592,
+    "faults_total": 2860,
+    "faults_by_reason": {
+      "missing_para": 1297,
+      "stk_out_of_range": 751,
+      "repealed_para": 810,
+      "repealed_stk": 2
+    }
+  }
+}

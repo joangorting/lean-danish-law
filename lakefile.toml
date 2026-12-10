@@ -1,0 +1,6 @@
+name = "lean_danish_law"
+version = "0.1.0"
+defaultTargets = ["DkLaw"]
+
+[[lean_lib]]
+name = "DkLaw"

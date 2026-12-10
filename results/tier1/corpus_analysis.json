@@ -1,0 +1,560 @@
+{
+  "documents_total": 1566,
+  "faults_total": 2097,
+  "faults_modern_xml_nonrange": 1692,
+  "hjemmel_faults_modern_xml_nonrange": 0,
+  "by_doctype": {
+    "DSKH": {
+      "documents": 21,
+      "parse_modes": {
+        "html_fallback": 20,
+        "html_unparsed": 1
+      },
+      "paragraphs": 241,
+      "repealed_paragraphs": 35,
+      "int_refs_checked": 119,
+      "ext_refs_checked": 18,
+      "meta_refs_checked": 4,
+      "int_faults": 17,
+      "ext_faults": 0,
+      "hjemmel_faults": 0
+    },
+    "LBKH": {
+      "documents": 703,
+      "parse_modes": {
+        "html_fallback": 53,
+        "xml": 638,
+        "stub_no_text": 12
+      },
+      "paragraphs": 40952,
+      "repealed_paragraphs": 2864,
+      "int_refs_checked": 91923,
+      "ext_refs_checked": 14891,
+      "meta_refs_checked": 1105,
+      "int_faults": 1025,
+      "ext_faults": 583,
+      "hjemmel_faults": 0
+    },
+    "LOVH": {
+      "documents": 842,
+      "parse_modes": {
+        "html_unparsed": 102,
+        "html_fallback": 357,
+        "xml": 363,
+        "stub_no_text": 20
+      },
+      "paragraphs": 10415,
+      "repealed_paragraphs": 0,
+      "int_refs_checked": 15106,
+      "ext_refs_checked": 2623,
+      "meta_refs_checked": 531,
+      "int_faults": 272,
+      "ext_faults": 200,
+      "hjemmel_faults": 0
+    }
+  },
+  "by_ressort_top25": [
+    {
+      "ressort": "Erhvervsministeriet",
+      "documents": 174,
+      "primary_acts": 174,
+      "secondary_orders": 0,
+      "total_refs_checked": 23349,
+      "faults_total": 324,
+      "faults_xml_nonrange": 292,
+      "hjemmel_faults_xml_nonrange": 0,
+      "fault_rate_pct": 1.388
+    },
+    {
+      "ressort": "Sundheds- og Kirkeministeriet",
+      "documents": 77,
+      "primary_acts": 77,
+      "secondary_orders": 0,
+      "total_refs_checked": 6555,
+      "faults_total": 298,
+      "faults_xml_nonrange": 265,
+      "hjemmel_faults_xml_nonrange": 0,
+      "fault_rate_pct": 4.546
+    },
+    {
+      "ressort": "Beskæftigelses- og Ligestillingsministeriet",
+      "documents": 115,
+      "primary_acts": 115,
+      "secondary_orders": 0,
+      "total_refs_checked": 11056,
+      "faults_total": 280,
+      "faults_xml_nonrange": 242,
+      "hjemmel_faults_xml_nonrange": 0,
+      "fault_rate_pct": 2.533
+    },
+    {
+      "ressort": "Skatte- og Vækstministeriet",
+      "documents": 206,
+      "primary_acts": 206,
+      "secondary_orders": 0,
+      "total_refs_checked": 18776,
+      "faults_total": 250,
+      "faults_xml_nonrange": 202,
+      "hjemmel_faults_xml_nonrange": 0,
+      "fault_rate_pct": 1.331
+    },
+    {
+      "ressort": "Justitsministeriet",
+      "documents": 183,
+      "primary_acts": 183,
+      "secondary_orders": 0,
+      "total_refs_checked": 19899,
+      "faults_total": 217,
+      "faults_xml_nonrange": 142,
+      "hjemmel_faults_xml_nonrange": 0,
+      "fault_rate_pct": 1.091
+    },
+    {
+      "ressort": "Udlændinge- og Integrationsministeriet",
+      "documents": 115,
+      "primary_acts": 115,
+      "secondary_orders": 0,
+      "total_refs_checked": 4472,
+      "faults_total": 142,
+      "faults_xml_nonrange": 115,
+      "hjemmel_faults_xml_nonrange": 0,
+      "fault_rate_pct": 3.175
+    },
+    {
+      "ressort": "Social- og Boligministeriet",
+      "documents": 48,
+      "primary_acts": 48,
+      "secondary_orders": 0,
+      "total_refs_checked": 5597,
+      "faults_total": 136,
+      "faults_xml_nonrange": 112,
+      "hjemmel_faults_xml_nonrange": 0,
+      "fault_rate_pct": 2.43
+    },
+    {
+      "ressort": "Økonomi- og Indenrigsministeriet",
+      "documents": 39,
+      "primary_acts": 39,
+      "secondary_orders": 0,
+      "total_refs_checked": 2884,
+      "faults_total": 88,
+      "faults_xml_nonrange": 59,
+      "hjemmel_faults_xml_nonrange": 0,
+      "fault_rate_pct": 3.051
+    },
+    {
+      "ressort": "By-, Land- og Transportministeriet",
+      "documents": 99,
+      "primary_acts": 99,
+      "secondary_orders": 0,
+      "total_refs_checked": 6138,
+      "faults_total": 73,
+      "faults_xml_nonrange": 50,
+      "hjemmel_faults_xml_nonrange": 0,
+      "fault_rate_pct": 1.189
+    },
+    {
+      "ressort": "Klima-, Energi- og Forsyningsministeriet",
+      "documents": 52,
+      "primary_acts": 52,
+      "secondary_orders": 0,
+      "total_refs_checked": 4430,
+      "faults_total": 48,
+      "faults_xml_nonrange": 39,
+      "hjemmel_faults_xml_nonrange": 0,
+      "fault_rate_pct": 1.084
+    },
+    {
+      "ressort": "Ministeriet for Natur og Dyrevelfærd",
+      "documents": 14,
+      "primary_acts": 14,
+      "secondary_orders": 0,
+      "total_refs_checked": 2079,
+      "faults_total": 44,
+      "faults_xml_nonrange": 39,
+      "hjemmel_faults_xml_nonrange": 0,
+      "fault_rate_pct": 2.116
+    },
+    {
+      "ressort": "Finansministeriet",
+      "documents": 47,
+      "primary_acts": 47,
+      "secondary_orders": 0,
+      "total_refs_checked": 988,
+      "faults_total": 34,
+      "faults_xml_nonrange": 28,
+      "hjemmel_faults_xml_nonrange": 0,
+      "fault_rate_pct": 3.441
+    },
+    {
+      "ressort": "Børne- og Undervisningsministeriet",
+      "documents": 28,
+      "primary_acts": 28,
+      "secondary_orders": 0,
+      "total_refs_checked": 2838,
+      "faults_total": 26,
+      "faults_xml_nonrange": 19,
+      "hjemmel_faults_xml_nonrange": 0,
+      "fault_rate_pct": 0.916
+    },
+    {
+      "ressort": "Socialministeriet",
+      "documents": 7,
+      "primary_acts": 7,
+      "secondary_orders": 0,
+      "total_refs_checked": 2764,
+      "faults_total": 23,
+      "faults_xml_nonrange": 19,
+      "hjemmel_faults_xml_nonrange": 0,
+      "fault_rate_pct": 0.832
+    },
+    {
+      "ressort": "Miljøministeriet",
+      "documents": 30,
+      "primary_acts": 30,
+      "secondary_orders": 0,
+      "total_refs_checked": 3384,
+      "faults_total": 26,
+      "faults_xml_nonrange": 17,
+      "hjemmel_faults_xml_nonrange": 0,
+      "fault_rate_pct": 0.768
+    },
+    {
+      "ressort": "Børne-, Ældre- og Boligministeriet",
+      "documents": 3,
+      "primary_acts": 3,
+      "secondary_orders": 0,
+      "total_refs_checked": 268,
+      "faults_total": 16,
+      "faults_xml_nonrange": 16,
+      "hjemmel_faults_xml_nonrange": 0,
+      "fault_rate_pct": 5.97
+    },
+    {
+      "ressort": "Forsknings-, Uddannelses- og Digitaliseringsministeriet",
+      "documents": 55,
+      "primary_acts": 55,
+      "secondary_orders": 0,
+      "total_refs_checked": 2959,
+      "faults_total": 15,
+      "faults_xml_nonrange": 14,
+      "hjemmel_faults_xml_nonrange": 0,
+      "fault_rate_pct": 0.507
+    },
+    {
+      "ressort": "Ministeriet for Samfundssikkerhed og Beredskab",
+      "documents": 16,
+      "primary_acts": 16,
+      "secondary_orders": 0,
+      "total_refs_checked": 713,
+      "faults_total": 11,
+      "faults_xml_nonrange": 7,
+      "hjemmel_faults_xml_nonrange": 0,
+      "fault_rate_pct": 1.543
+    },
+    {
+      "ressort": "Ministeriet for Fødevarer, Landbrug og Fiskeri",
+      "documents": 40,
+      "primary_acts": 40,
+      "secondary_orders": 0,
+      "total_refs_checked": 1577,
+      "faults_total": 10,
+      "faults_xml_nonrange": 6,
+      "hjemmel_faults_xml_nonrange": 0,
+      "fault_rate_pct": 0.634
+    },
+    {
+      "ressort": "Kulturministeriet",
+      "documents": 50,
+      "primary_acts": 50,
+      "secondary_orders": 0,
+      "total_refs_checked": 2012,
+      "faults_total": 19,
+      "faults_xml_nonrange": 5,
+      "hjemmel_faults_xml_nonrange": 0,
+      "fault_rate_pct": 0.944
+    },
+    {
+      "ressort": "Forsvarsministeriet",
+      "documents": 24,
+      "primary_acts": 24,
+      "secondary_orders": 0,
+      "total_refs_checked": 405,
+      "faults_total": 13,
+      "faults_xml_nonrange": 2,
+      "hjemmel_faults_xml_nonrange": 0,
+      "fault_rate_pct": 3.21
+    },
+    {
+      "ressort": "Udenrigsministeriet",
+      "documents": 115,
+      "primary_acts": 115,
+      "secondary_orders": 0,
+      "total_refs_checked": 156,
+      "faults_total": 2,
+      "faults_xml_nonrange": 1,
+      "hjemmel_faults_xml_nonrange": 0,
+      "fault_rate_pct": 1.282
+    },
+    {
+      "ressort": "Undervisningsministeriet",
+      "documents": 9,
+      "primary_acts": 9,
+      "secondary_orders": 0,
+      "total_refs_checked": 1291,
+      "faults_total": 1,
+      "faults_xml_nonrange": 1,
+      "hjemmel_faults_xml_nonrange": 0,
+      "fault_rate_pct": 0.077
+    },
+    {
+      "ressort": "Statsministeriet",
+      "documents": 16,
+      "primary_acts": 16,
+      "secondary_orders": 0,
+      "total_refs_checked": 85,
+      "faults_total": 1,
+      "faults_xml_nonrange": 0,
+      "hjemmel_faults_xml_nonrange": 0,
+      "fault_rate_pct": 1.176
+    },
+    {
+      "ressort": "Ministeriet for Sundhed og Forebyggelse",
+      "documents": 1,
+      "primary_acts": 1,
+      "secondary_orders": 0,
+      "total_refs_checked": 0,
+      "faults_total": 0,
+      "faults_xml_nonrange": 0,
+      "hjemmel_faults_xml_nonrange": 0,
+      "fault_rate_pct": 0.0
+    }
+  ],
+  "xml_defects": {
+    "xml_documents_audited": 1001,
+    "docs_with_invisible_unicode": 384,
+    "docs_with_invisible_unicode_pct": 38.36,
+    "invisible_char_doc_counts": {
+      "U+200D": 203,
+      "U+00AD": 196,
+      "U+200C": 117,
+      "U+200B": 1
+    },
+    "parser_anomalies": {
+      "unparsed_para_header": 20,
+      "duplicate_para": 1
+    }
+  },
+  "top_broken_external_targets": [
+    {
+      "target_accn": "A20260079329",
+      "target_title": "Aktivloven",
+      "target_para": "22",
+      "reason": "repealed_para",
+      "citing_faults": 19
+    },
+    {
+      "target_accn": "A20240057229",
+      "target_title": "Planloven",
+      "target_para": "6 c",
+      "reason": "missing_para",
+      "citing_faults": 14
+    },
+    {
+      "target_accn": "A20260064129",
+      "target_title": "Serviceloven",
+      "target_para": "140",
+      "reason": "repealed_para",
+      "citing_faults": 10
+    },
+    {
+      "target_accn": "A20260028529",
+      "target_title": "Tinglysningsloven",
+      "target_para": "2",
+      "reason": "stk_out_of_range",
+      "citing_faults": 10
+    },
+    {
+      "target_accn": "A20260046429",
+      "target_title": "LBK nr 464 af 01/05/2026",
+      "target_para": "217",
+      "reason": "stk_out_of_range",
+      "citing_faults": 10
+    },
+    {
+      "target_accn": "A20260079329",
+      "target_title": "Aktivloven",
+      "target_para": "23",
+      "reason": "repealed_para",
+      "citing_faults": 9
+    },
+    {
+      "target_accn": "A20250129429",
+      "target_title": "Straffeloven",
+      "target_para": "241 a",
+      "reason": "missing_para",
+      "citing_faults": 8
+    },
+    {
+      "target_accn": "A20250129429",
+      "target_title": "Straffeloven",
+      "target_para": "249",
+      "reason": "stk_out_of_range",
+      "citing_faults": 8
+    },
+    {
+      "target_accn": "A20260043229",
+      "target_title": "LBK nr 432 af 16/04/2026",
+      "target_para": "307",
+      "reason": "missing_para",
+      "citing_faults": 7
+    },
+    {
+      "target_accn": "A20240043529",
+      "target_title": "Vejloven",
+      "target_para": "63",
+      "reason": "stk_out_of_range",
+      "citing_faults": 7
+    },
+    {
+      "target_accn": "A20240116229",
+      "target_title": "Konkursloven",
+      "target_para": "16",
+      "reason": "repealed_para",
+      "citing_faults": 6
+    },
+    {
+      "target_accn": "A20240116229",
+      "target_title": "Konkursloven",
+      "target_para": "16 a",
+      "reason": "repealed_para",
+      "citing_faults": 6
+    },
+    {
+      "target_accn": "A20240116229",
+      "target_title": "Konkursloven",
+      "target_para": "171",
+      "reason": "repealed_para",
+      "citing_faults": 6
+    },
+    {
+      "target_accn": "A20260098429",
+      "target_title": "Selskabsskatteloven",
+      "target_para": "92",
+      "reason": "missing_para",
+      "citing_faults": 6
+    },
+    {
+      "target_accn": "A20260043229",
+      "target_title": "LBK nr 432 af 16/04/2026",
+      "target_para": "304",
+      "reason": "missing_para",
+      "citing_faults": 6
+    },
+    {
+      "target_accn": "A20250033129",
+      "target_title": "Selskabsloven",
+      "target_para": "199",
+      "reason": "stk_out_of_range",
+      "citing_faults": 6
+    },
+    {
+      "target_accn": "A20240028029",
+      "target_title": "LBK nr 280 af 01/03/2024",
+      "target_para": "70 g",
+      "reason": "missing_para",
+      "citing_faults": 5
+    },
+    {
+      "target_accn": "A20260079329",
+      "target_title": "Aktivloven",
+      "target_para": "25",
+      "reason": "repealed_para",
+      "citing_faults": 5
+    },
+    {
+      "target_accn": "A20260064129",
+      "target_title": "Serviceloven",
+      "target_para": "52",
+      "reason": "missing_para",
+      "citing_faults": 5
+    },
+    {
+      "target_accn": "A20260064129",
+      "target_title": "Serviceloven",
+      "target_para": "137",
+      "reason": "repealed_para",
+      "citing_faults": 5
+    },
+    {
+      "target_accn": "A20260064129",
+      "target_title": "Serviceloven",
+      "target_para": "71",
+      "reason": "missing_para",
+      "citing_faults": 5
+    },
+    {
+      "target_accn": "A20260043229",
+      "target_title": "LBK nr 432 af 16/04/2026",
+      "target_para": "160",
+      "reason": "repealed_para",
+      "citing_faults": 5
+    },
+    {
+      "target_accn": "A20240124329",
+      "target_title": "Pensionsbeskatningsloven",
+      "target_para": "50",
+      "reason": "repealed_para",
+      "citing_faults": 5
+    },
+    {
+      "target_accn": "A20260095329",
+      "target_title": "Udlændingeloven",
+      "target_para": "34",
+      "reason": "stk_out_of_range",
+      "citing_faults": 5
+    },
+    {
+      "target_accn": "A20250105429",
+      "target_title": "Indkomstregisterloven",
+      "target_para": "54",
+      "reason": "missing_para",
+      "citing_faults": 5
+    },
+    {
+      "target_accn": "A20240028029",
+      "target_title": "LBK nr 280 af 01/03/2024",
+      "target_para": "70 f",
+      "reason": "missing_para",
+      "citing_faults": 4
+    },
+    {
+      "target_accn": "A20260079329",
+      "target_title": "Aktivloven",
+      "target_para": "34",
+      "reason": "repealed_para",
+      "citing_faults": 4
+    },
+    {
+      "target_accn": "A20260079329",
+      "target_title": "Aktivloven",
+      "target_para": "24",
+      "reason": "repealed_para",
+      "citing_faults": 4
+    },
+    {
+      "target_accn": "A20260054429",
+      "target_title": "Elforsyningsloven",
+      "target_para": "78",
+      "reason": "stk_out_of_range",
+      "citing_faults": 4
+    },
+    {
+      "target_accn": "A20260064129",
+      "target_title": "Serviceloven",
+      "target_para": "66",
+      "reason": "missing_para",
+      "citing_faults": 4
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "tag": "tier2",
+  "verified_utc": "2026-12-10T18:46:57.246029+00:00",
+  "tarball_sha256": "62cbeb41eea619c76077b5fb3f0819f677e2d3474c4e81e85b776f7a061c4507",
+  "machine": {
+    "cpus": 8,
+    "uname": "Linux 5101a7daad92 6.6.159+ #1 SMP Thu Oct 22 03:07:54 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux"
+  },
+  "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "lean_toolchain": "leanprover/lean4:v4.33.1",
+  "lean_files_verified": 16514,
+  "d_modules": 10142,
+  "c_modules": 6131,
+  "meta_shards": 124,
+  "theorems_verified": 33991,
+  "lake_build_seconds": 2797.84,
+  "source_audit_violations": 0,
+  "banned_axioms_found": 0,
+  "axiom_output": "'DkLaw.BST.find_some_mem' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DkLaw.BST.mem_find_some' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DkLaw.BST.find_eq_some_iff_mem' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DkLaw.BST.find_none_not_mem' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DkLaw.BST.mem_bucket_of_allInBucket' depends on axioms: [propext, Quot.sound]\n'DkLaw.BST.bucket_disjoint_not_mem' depends on axioms: [propext, Quot.sound]\n'DkLaw.checkOnePara_none_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DkLaw.checkOnePara_missing_complete' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DkLaw.checkOnePara_repealed_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DkLaw.checkOnePara_repealed_stk_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DkLaw.checkOnePara_stk_oob_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DkLaw.checkIntParaRefs_nil_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DkLaw.checkExtParaRefsTo_nil_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DkLaw.checkMetaRefs_nil_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DkLaw.checkMetaRefs_missing_complete' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DkLaw.Index.B_0.bucket_sorted' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DkLaw.Index.B_0.bucket_partition' depends on axioms: [propext, Quot.sound]\n'DkLaw.D.A16652000130.paras_sorted' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DkLaw.D.A16831100030.paras_sorted' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DkLaw.D.A18650999930.paras_sorted' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DkLaw.D.A18661103530.paras_sorted' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DkLaw.D.A18710002530.paras_sorted' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DkLaw.C.A18710002530.ext_verified_A19530016930_0' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DkLaw.C.A19260011630.ext_verified_A19220014930_0' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DkLaw.C.A19360011630.ext_verified_A19530016930_0' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DkLaw.C.A19480013730.ext_verified_A19530016930_0' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DkLaw.C.A19510028630.ext_verified_A20250129429_0' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DkLaw.Meta.Shard_0_0.meta_refs_verified' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "tamper_controls": "9/9 PASSED (1 positive + 8 negative)",
+  "status": "PASSED"
+}
