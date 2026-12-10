@@ -279,45 +279,43 @@
 
     <!-- OVERVIEW -->
     <section class="panel" id="tab-overview">
-      <h2>Raw-XML-Verified Highlights</h2>
+      <h2>Raw-XML &amp; Amendment-Verified Highlights</h2>
       <div class="grid2">
         <div class="card">
-          <div class="card-title">FAIF-loven (2026) — Penal provision cites non-existent subsections</div>
+          <div class="card-title">Knive og blankvåben (BEK nr 179/2018) — Missing <code>§</code> in penal clause</div>
           <p>
-            <a href="https://www.retsinformation.dk/eli/lta/2026/468" target="_blank" rel="noopener">LBK nr 468 af 26/04/2026 ↗</a>:
-            Penal clause <strong>§ 190, stk. 2</strong> criminalizes violation of <strong>§ 66 a, stk. 8 og 10</strong>,
-            whereas § 66 a in the exact same consolidation has only <strong>7 subsections</strong> (Stk. 1–7).
+            <a href="https://www.retsinformation.dk/eli/lta/2018/179" target="_blank" rel="noopener">BEK nr 179 af 22/02/2018 ↗</a>:
+            Penal clause <strong>§ 21, stk. 3</strong> (up to 2 years' imprisonment via stk. 1) reads verbatim
+            <em>"afgørelser truffet i medfør af <strong>§ 17, stk. 3 eller 20</strong>"</em>,
+            whereas § 17 has only <strong>4 subsections</strong> and § 20 is a separate section. Both later amending orders (BEK 780/2018 &amp; 1103/2018) leave § 21 unchanged.
           </p>
-          <span class="badge danger">stk_out_of_range · Raw-XML verified</span>
+          <span class="badge danger">Missing § symbol · Amendment-verified</span>
         </div>
         <div class="card">
-          <div class="card-title">Svovlafgiftsloven (2025) &amp; Kulturbankebekendtgørelsen</div>
+          <div class="card-title">Kulturbankebekendtgørelsen (BEK nr 116/2021) — Missing <code>§</code> in fine clause</div>
           <p>
-            <a href="https://www.retsinformation.dk/eli/lta/2025/362" target="_blank" rel="noopener">LBK nr 362/2025 ↗</a>
-            penal clause <strong>§ 29, stk. 1</strong> cites <strong>§ 31, stk. 3 og 5</strong> (max 2 subsections).
-            <a href="https://www.retsinformation.dk/eli/lta/2021/116" target="_blank" rel="noopener">BEK nr 116/2021 ↗</a>
-            penal clause <strong>§ 13, stk. 1</strong> cites <strong>§ 10, stk. 1-2 og 11</strong> (missing <code>§</code> before 11).
+            <a href="https://www.retsinformation.dk/eli/lta/2021/116" target="_blank" rel="noopener">BEK nr 116 af 29/01/2021 ↗</a>:
+            Penal clause <strong>§ 13, stk. 1, nr. 1</strong> cites <strong>§ 10, stk. 1-2 og 11</strong>,
+            whereas § 10 has only <strong>2 subsections</strong> and § 11 is the substantive section on harvesting/maintenance (missing <code>§</code> before 11; 0 subsequent amending orders).
           </p>
-          <span class="badge danger">Penal citations · Raw-XML verified</span>
+          <span class="badge danger">Missing § symbol · Amendment-verified</span>
         </div>
         <div class="card">
-          <div class="card-title">80 Valid Executive Orders Citing (Ophævet) Enabling Authority</div>
+          <div class="card-title">Lex Dania XML Markup Anomalies (Layer 1)</div>
           <p>
-            Across 8,446 active executive orders (<code>BEKH</code>), <strong>459</strong> enabling-authority (<em>hjemmel</em>)
-            references fail against the current parent statute — including <strong>80</strong> pointing directly to sections
-            explicitly marked <strong>(Ophævet)</strong> (e.g., Udlændingeloven § 43 a, Færdselsloven §§ 68 a–c, Sundhedsloven § 157).
-          </p>
-          <span class="badge warn">100.0% precision in stratified sample (15/15)</span>
-        </div>
-        <div class="card">
-          <div class="card-title">Official Retsinformation.dk XML Quality (Layer 1)</div>
-          <p>
-            Direct structural audit of all <strong>7,612</strong> modern Lex Dania XML files found
-            <strong>875 instruments (11.5%)</strong> containing invisible Unicode control characters
-            (<code>U+00AD</code>: 490, <code>U+200D</code>: 375, <code>U+200C</code>: 239, <code>U+200B</code>: 14, <code>U+FEFF</code>: 1),
-            plus swallowed <code>&lt;Paragraf&gt;</code> headers and 4 duplicate paragraph keys.
+            Direct structural audit of all <strong>7,612</strong> XML instruments with <code>&lt;DokumentIndhold&gt;</code> found
+            <strong>441</strong> converter placeholder IDs (<code>…Id_value_Could_Not_Be_Extracted_From_Explicatus</code>) across <strong>39</strong> acts,
+            plus swallowed <code>&lt;Paragraf&gt;</code>/<code>&lt;Stk&gt;</code> labels (incl. <strong>Årsregnskabsloven 2026 § 119</strong> and <strong>LBK 1252/2018 § 20 a</strong>).
           </p>
           <span class="badge">Layer 1 · Official XML</span>
+        </div>
+        <div class="card">
+          <div class="card-title">Invisible Unicode Characters &amp; Legal Versioning Scope</div>
+          <p>
+            <strong>875 of 7,612 XML files (11.5%)</strong> contain invisible formatting characters (<code>U+00AD</code>, <code>U+200D</code>, <code>U+200C</code>, <code>U+200B</code>, <code>U+FEFF</code> — 14,188 inside words).
+            <strong>Important scope note:</strong> Structural mismatches in consolidations can also reflect staged entry-into-force (e.g., 2028/2030 ESAP provisions in <code>LOV 712/2025</code>), transitional clauses, or later amending orders (<code>BEKC</code>).
+          </p>
+          <span class="badge warn">Red-team vetted scope</span>
         </div>
       </div>
 

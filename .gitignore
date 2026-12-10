@@ -17,6 +17,7 @@ data/_*.py
 AGENTS.md
 HANDOVER.md
 fable_work/
+jm_submission/
 results/tier1/colab_verify.log
 results/tier2/colab_verify.log
 data/catalog.sha256

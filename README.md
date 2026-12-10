@@ -32,19 +32,17 @@
 
 ## Selected Raw-XML-Verified Highlights
 
-Every item below was verified verbatim against the raw Lex Dania XML harvested from Retsinformation.dk:
+Every item below was independently verified verbatim against the raw Lex Dania XML harvested from Retsinformation.dk **and** cross-checked against subsequent amending acts/orders during our multi-model red-team audit (Gemini, Fable, and Astra):
 
-1. **Active penal provisions citing non-existent subsections (`stk_out_of_range`):**
-   - **FAIF-loven (2026)** ([LBK nr 468 af 26/04/2026](https://www.retsinformation.dk/eli/lta/2026/468)): Penal provision `§ 190, stk. 2` criminalizes violation of **`§ 66 a, stk. 8 og 10`**, whereas `§ 66 a` in the exact same act has only **7 subsections** (`Stk. 1`–`Stk. 7`).
-   - **Svovlafgiftsloven (2025)** ([LBK nr 362 af 03/04/2025](https://www.retsinformation.dk/eli/lta/2025/362)): Penal provision `§ 29, stk. 1` criminalizes violation of **`§ 31, stk. 3 og 5`**, whereas `§ 31` has only **2 subsections**.
-   - **Kulturbankebekendtgørelsen** ([BEK nr 116 af 29/01/2021](https://www.retsinformation.dk/eli/lta/2021/116)): Penal provision `§ 13, stk. 1` cites `§ 10, stk. 1-2 og 11`, where `§ 10` has only **2 subsections** (a missing `§` turns `§ 11` into non-existent `§ 10, stk. 11`).
-   - **Elforsyningsloven (2026)** `§ 72 f, stk. 1 → § 6 c, stk. 7` (`maxStk = 2`); **Betalingsloven (2026)** `§ 54 → § 50, stk. 3` (`maxStk = 2`).
-2. **80 valid executive orders (`BEKH`) whose statutory enabling authority (*hjemmel*) is marked `(Ophævet)` in the current parent statute:**
-   - **Udlændingeloven `§ 43 a`** (`(Ophævet)` in `LBK nr 953/2026`): 56 cross-instrument faults across valid instruments, including 8 `BEKH` enabling clauses.
-   - **Færdselsloven `§§ 68 a–68 c`** (`(Ophævet)` in `LBK nr 118/2026`): 8 still-valid executive orders cite `§ 68 a` as enabling authority.
-   - **Sundhedsloven `§ 157` / `§ 157 a`** (`(Ophævet)` in `LBK nr 896/2026`): 5 still-valid executive orders invoke `§ 157` in `<Indledning>`.
-3. **National consolidation lag (`LOVC → LBKH` drift):** Active 2026 executive orders (e.g., under Elforsyningsloven, Sundhedsloven, Selskabsloven, Konkursloven) already rely on subsections enacted by 2025–2026 amending acts (`LOVC`) not yet incorporated into the parent `LBKH`.
-4. **Official Lex Dania XML data-quality defects (Layer 1):** **875 of 7,612** modern XML documents (**11.5%**) contain invisible Unicode control characters (`U+00AD`, `U+200D`, `U+200C`, `U+200B`, `U+FEFF`) inside text/tags, plus swallowed `<Paragraf>` headers (`§ 20 a` inside `§ 20, stk. 2` in `LBK nr 1252/2018`).
+1. **Active penal provisions with missing `§` symbols (`stk_out_of_range`, verified against subsequent amendments):**
+   - **Knive og blankvåben m.v. (Justitsministeriet)** ([BEK nr 179 af 22/02/2018](https://www.retsinformation.dk/eli/lta/2018/179)): Penal provision `§ 21, stk. 3` (penalties up to 2 years' imprisonment via `stk. 1`) reads verbatim *"afgørelser truffet i medfør af **`§ 17, stk. 3 eller 20`**"*, whereas `§ 17` has only **4 subsections** (`stk. 1–4`) and `§ 20` is a separate section on permit revocation decisions (both subsequent amending orders `BEK 780/2018` and `BEK 1103/2018` touch only `§§ 1, 2, 15`).
+   - **Kulturbankebekendtgørelsen** ([BEK nr 116 af 29/01/2021](https://www.retsinformation.dk/eli/lta/2021/116)): Penal provision `§ 13, stk. 1, nr. 1` reads verbatim *"`§ 10, stk. 1-2 og 11`"*, where `§ 10` has only **2 subsections** and `§ 11` is the substantive section on harvesting/maintenance (missing `§` before `11`; `0` subsequent amending orders).
+2. **Official Lex Dania XML structural & encoding anomalies (Layer 1, 7,612 XML instruments with `<DokumentIndhold>`):**
+   - **441 converter placeholder IDs across 39 active instruments:** XML `id` attributes literally carry `…Id_value_Could_Not_Be_Extracted_From_Explicatus` (e.g., *Kommissionsloven*, [LBK nr 332/2014](https://www.retsinformation.dk/eli/lta/2014/332)).
+   - **Swallowed `<Paragraf>` and `<Stk>` headers:** e.g., `§ 29 h.` inside `§ 29 g, stk. 1` in [LBK nr 213/2013](https://www.retsinformation.dk/eli/lta/2013/213); `§ 20 a.` inside `§ 20, stk. 2` in [LBK nr 1252/2018](https://www.retsinformation.dk/eli/lta/2018/1252); and `Stk. 3.` embedded inside `stk. 2` of `§ 119` in **Årsregnskabsloven (2026)** ([LBK nr 402/2026](https://www.retsinformation.dk/eli/lta/2026/402)).
+   - **875 of 7,612 XML instruments (11.5%)** contain invisible Unicode formatting characters (category `Cf`: `U+00AD`, `U+200D`, `U+200C`, `U+200B`, `U+FEFF` — `17,113` total occurrences, `14,188` inside words such as `adopti\u200donsloven`), hindering exact string matching on XML extracts.
+3. **Important legal-versioning caveat (caught by independent red-team review):**
+   - A structural mismatch in a consolidated act (`LBKH`) or executive order (`BEKH`) is **not** automatically a legal defect. For example, several 2026 financial consolidations (such as FAIF-loven `LBK 468/2026 § 190, stk. 2 → § 66 a, stk. 8 og 10`) reference subsections enacted by `LOV nr 712 af 20/06/2025` (ESAP) that enter into force in 2028/2030 and are intentionally omitted from the current consolidation per its introductory note. Similarly, executive orders citing `(Ophævet)` parent sections may remain in force under explicit transitional clauses (*"forbliver i kraft, indtil de ophæves eller afløses"*) or have updated preambles in subsequent amending orders (`BEKC`). Always verify legal status against Retsinformation.dk.
 
 ---
 
