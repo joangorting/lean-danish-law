@@ -1,23 +1,20 @@
 cff-version: 1.2.0
-title: "lean-danish-law: Core Lean 4 Formal Structure and Cross-Reference Verification of Complete Valid Danish Legislation (10,142 Instruments, 154,055 Paragraphs, 33,991 Kernel-Checked Theorems)"
-message: "If you use this Lean 4 formalization, Lex Dania XML parser, verification receipts, or forensic corpus datasets, please cite this work."
+title: "lean-danish-law: Core Lean 4 Formal Structure and Cross-Reference Verification of Danish Legislation (10,142 Catalogued Instruments, 154,055 Paragraphs, 33,991 Kernel-Checked Theorems)"
+message: "If you use this Lean 4 formalization, Lex Dania XML parser, verification receipts, or corpus datasets, please cite this work."
 type: software
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-12-10"
 url: "https://joangorting.github.io/lean-danish-law/"
 repository-code: "https://github.com/joangorting/lean-danish-law"
+license: MIT
+abstract: "Core Lean 4 (v4.33.1) formal structural and cross-reference verification of 10,142 catalogued in-force Danish legal instruments (154,055 paragraphs, 33,991 kernel-checked theorems). Published by Ainders (https://www.ainders.dk). Research Lead: Anders Houlberg; AI research assistants: gemini-4-neon-high, claude-fable-5-2, and gpt-6.1-sol. Source texts from Retsinformation.dk (official binding promulgation is Lovtidende under § 3 of Lovtidendeloven; exempt from copyright under § 9 of Ophavsretsloven)."
 authors:
   - family-names: Houlberg
     given-names: Anders
     affiliation: "Ainders (ainders.dk)"
     alias: "Research Lead"
-  - name: "Joan, Anton, and Gemini (Ainders Math Lab AI Research Team)"
-    affiliation: "Ainders (ainders.dk)"
+  - name: "Joan (Claude Fable), Anton (Codex), and Gemini (Gemini 4 Neon) — AI Research Assistants"
     website: "https://www.ainders.dk"
-publisher:
-  name: Ainders
-  website: "https://www.ainders.dk"
-license: MIT
 keywords:
   - Lean 4
   - formal verification
@@ -28,4 +25,3 @@ keywords:
   - binary search tree
   - legal informatics
   - Ainders
-notes: "Research Lead: Anders Houlberg (Ainders, https://ainders.dk). AI Research Contributors: Joan (Claude Fable 5.2 / Opus), Anton (Codex/GPT & Gemini 4 Neon High), and Gemini (Gemini 4 Neon High). Publisher: Ainders. Source legislation: Retsinformation.dk (exempt from copyright under Danish Copyright Act § 9)."

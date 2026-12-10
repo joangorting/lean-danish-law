@@ -1,5 +1,7 @@
 # `lean-danish-law` — Tier 1 Formal Verification & Forensic Report
 
+> **Historical archive & errata note (added 10 Dec 2026 for v1.0.1):** This report is preserved as the frozen Tier 1 snapshot (1,566 primary statutes) superseded by [`results/tier2/tier2_forensic_report.md`](../tier2/tier2_forensic_report.md). Three corrections apply to the text below: (1) **Atomskadeerstatningsloven `§ 31`** is present in the statute but encoded as `31.` without the `§` symbol in XML (an XML header anomaly, not a missing section); (2) in Category B item 6, `A20260046829` is **FAIF-loven** (*LBK nr 468/2026*), not *Lov om forsikringsformidling*; (3) JSON receipts with SHA-256 hashes are checksummed build receipts, not cryptographically signed documents; and raw structural hits may reflect staged entry into force or transitional clauses (see Tier 2 report).
+
 **Snapshot date:** 10 December 2026  
 **Scope:** Complete Tier 1 valid Danish primary legislation (`LOVH` 842 + `LBKH` 703 + `DSKH` 21 = **1,566 acts**, 1665–2026)  
 **Verifier:** Core Lean 4 (`leanprover/lean4:v4.33.1`, zero Mathlib, zero `sorry`, zero `native_decide`, zero extra axioms)

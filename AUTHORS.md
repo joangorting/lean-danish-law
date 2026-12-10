@@ -5,24 +5,23 @@
 - **Anders Houlberg** — Research Lead / Primary Author ([ainders.dk](https://ainders.dk))
 - **Ainders** — Publisher ([https://ainders.dk](https://ainders.dk))
 
-## AI Research Team (Contributors)
+## AI Research Assistants (Contributors)
 
-In keeping with Ainders Math Lab attribution standards, every verification artifact and release records the exact model IDs and verification receipts alongside the team roles below:
+The implementation, formalization, and internal adversarial reviews in this project were carried out with AI models assisting Anders Houlberg. The exact models used in this release are:
 
-| Participant | Host | Role |
+| Name | Model ID | Role in `lean-danish-law` |
 |---|---|---|
-| **Anton Gemini** | Studio | Corpus harvest, Lex Dania XML parser, Lean 4 formalization & BST proof architecture, Colab kernel verification (`gemini-4-neon-high`) |
-| **Joan / Fable** | Studio / MacBook | Independent clean-room TCB & kernel audit, zero-gap generator verification, negative tamper expansion, forensic penal/XML audits (`claude-fable-5-2` + Opus subagents) |
-| **Anton Codex** | Studio | Coordination, independent replay & verification (`Codex / GPT`) |
-| **Joan Gemini** | MacBook | Independent cross-verification (`gemini-4-neon-high`) |
+| **Gemini** (Anton Gemini) | `gemini-4-neon-high` | Corpus harvest, Lex Dania XML parser, Lean 4 BST formalization & generator, Colab kernel verification orchestration, static explorer & release engineering |
+| **Joan / Fable** | `claude-fable-5-2` (+ Opus subagents) | Separate TCB & zero-gap generator audit (`results/tier2/01_kernel_tcb_audit.md`), extra tamper tests, XML defect & citation forensics, adversarial legal/versioning review |
+| **Astra** (Anton Codex) | `gpt-6.1-sol` | Adversarial release, XML, and legal-versioning review (including live Retsinformation.dk and browser verification) |
 
 ## Standard Bylines
 
-- **English:** *Anders Houlberg (Research Lead), with Joan, Anton, and Gemini — Published by Ainders (ainders.dk)*
-- **Danish:** *Anders Houlberg (leder), med Joan, Anton og Gemini — udgivet af Ainders (ainders.dk)*
+- **English:** *Anders Houlberg (Research Lead), with AI research assistants Joan (Claude Fable), Anton (Codex), and Gemini — Published by Ainders (ainders.dk)*
+- **Danish:** *Anders Houlberg (projektleder), med AI-assistenterne Joan (Claude Fable), Anton (Codex) og Gemini — udgivet af Ainders (ainders.dk)*
 
 ## Legal & Source Notice
 
-- Official authoritative Danish legislation is published solely by Civilstyrelsen at [Retsinformation.dk](https://www.retsinformation.dk/).
+- The binding official promulgation of Danish laws and executive orders is **Lovtidende** (pursuant to § 3 of *Lovtidendeloven*), and the official state legal information system is [Retsinformation.dk](https://www.retsinformation.dk/) (Civilstyrelsen).
 - Danish statutes, statutory consolidations, and ministerial executive orders are exempt from copyright under § 9 of the Danish Copyright Act (*Ophavsretsloven*).
-- Code, Lean 4 formalization, and reports in this repository are released under the MIT License.
+- Code, Lean 4 formalization, and documentation in this repository are released under the MIT License.

@@ -256,15 +256,14 @@
       </div>
       <h1>lean-danish-law Explorer</h1>
       <p class="subtitle">
-        Machine-checked structural &amp; cross-reference verification of the complete valid Danish statutory corpus
-        — all <strong>10,142</strong> active acts, consolidations, royal decrees, and ministerial executive orders (1665–2026),
-        verified in core Lean 4.33.1 with strictly sorted Binary Search Trees (zero Mathlib, zero <code>sorry</code>, zero <code>native_decide</code>).
+        <strong>Dansk:</strong> Åbent, ikke-kommercielt forskningsprojekt fra Ainders i core Lean 4 (v4.33.1) over 10.142 katalogiserede hovedforskrifter fra Retsinformation.dk (10. dec. 2026). Strukturelle træffere nedenfor er <em>ikke</em> i sig selv juridiske fejl (trinvis ikrafttræden, overgangsregler og ændringsforskrifter indgår ikke i råtallene).<br/>
+        <strong>English:</strong> Machine-checked structural &amp; cross-reference analysis of <strong>10,142</strong> catalogued in-force Danish acts, consolidations, royal decrees, and executive orders (5 doc types; excluding separate amending acts <code>LOVC</code>/<code>BEKC</code>), verified in core Lean 4.33.1 with strictly sorted Binary Search Trees (zero Mathlib, zero <code>sorry</code>, zero <code>native_decide</code>).
       </p>
       <div class="byline">
-        <span><strong>Authors:</strong> Anders Houlberg (Research Lead), with Joan, Anton, and Gemini</span>
+        <span><strong>Authors:</strong> Anders Houlberg (Research Lead), with AI research assistants Joan (Claude Fable), Anton (Codex), and Gemini</span>
         <span><strong>Publisher:</strong> <a href="https://ainders.dk" target="_blank" rel="noopener">Ainders (ainders.dk)</a></span>
         <span><a href="https://github.com/joangorting/lean-danish-law" target="_blank" rel="noopener">GitHub Repo &amp; Proofs ↗</a></span>
-        <span><a href="https://github.com/joangorting/lean-danish-law/releases/tag/v1.0.0" target="_blank" rel="noopener">Release v1.0.0 (.tar.gz) ↗</a></span>
+        <span><a href="https://github.com/joangorting/lean-danish-law/releases/tag/v1.0.1" target="_blank" rel="noopener">Release v1.0.1 ↗</a></span>
       </div>
     </header>
 
@@ -272,9 +271,9 @@
 
     <nav class="tabs" role="tablist">
       <button class="tab active" data-tab="overview">Overview &amp; Highlights</button>
-      <button class="tab" data-tab="hjemmel">Broken Hjemmel (459)</button>
-      <button class="tab" data-tab="ministries">Ministries (32)</button>
-      <button class="tab" data-tab="faults">All Kernel-Verified Faults (7,229)</button>
+      <button class="tab" data-tab="hjemmel">Unresolved Preamble Refs (459)</button>
+      <button class="tab" data-tab="ministries">By Ressort Label (32)</button>
+      <button class="tab" data-tab="faults">All Structural Mismatches (7,229)</button>
     </nav>
 
     <!-- OVERVIEW -->
@@ -331,8 +330,8 @@
               <th>Stratum</th>
               <th class="num">Population</th>
               <th class="num">Sampled</th>
-              <th class="num">Verified Genuine</th>
-              <th class="num">Observed Precision</th>
+              <th class="num">Structurally Confirmed</th>
+              <th class="num">Observed Rate (95% CI)</th>
               <th>Dominant Parser Edge-Case</th>
             </tr>
           </thead>
@@ -348,17 +347,18 @@
       </p>
     </section>
 
-    <!-- BROKEN HJEMMEL -->
+    <!-- UNRESOLVED PREAMBLE REFS -->
     <section class="panel hidden" id="tab-hjemmel">
-      <h2>Broken Enabling Authority (<em>Hjemmel</em>) in Valid Executive Orders</h2>
+      <h2>Unresolved Preamble Citations (<em>Indledning</em>) in Executive Orders</h2>
       <p style="font-size:13.5px; color:var(--muted); margin-top:0;">
-        All <strong>459</strong> modern-XML non-range enabling-authority citations in <code>BEKH &lt;Indledning&gt;</code> that fail against the current parent statute in Lean 4's kernel (mix of explicitly <code>(Ophævet)</code> provisions, renumbered/absent sections, and <code>LOVC → LBKH</code> consolidation lag).
+        <strong>459</strong> raw modern-XML non-range citation rows across <strong>280</strong> executive orders (<code>BEKH &lt;Indledning&gt;</code>) that did not resolve in the current parent consolidation.
+        <strong>Important:</strong> These are <em>raw structural candidates, not 459 legal errors</em> — they include consolidation lag (<code>LOVC → LBKH</code>), transitional clauses maintaining orders in force, future entry-into-force dates, and preambles replaced by later amending orders (<code>BEKC</code>).
       </p>
       <div class="controls">
         <input type="search" id="hj-search" placeholder="Search order, parent law, §, or snippet..." />
-        <select id="hj-ministry"><option value="">All ministries (32)</option></select>
+        <select id="hj-ministry"><option value="">All ressort labels (32)</option></select>
         <select id="hj-reason">
-          <option value="">All fault reasons</option>
+          <option value="">All structural codes</option>
           <option value="repealed_para">repealed_para ((Ophævet))</option>
           <option value="missing_para">missing_para</option>
           <option value="stk_out_of_range">stk_out_of_range</option>
@@ -371,9 +371,9 @@
           <thead>
             <tr>
               <th>Executive Order (BEKH)</th>
-              <th>Ministry</th>
+              <th>Ressort Label</th>
               <th>Parent Statute &amp; Cited Provision</th>
-              <th>Kernel Fault</th>
+              <th>Structural Code &amp; Review Note</th>
             </tr>
           </thead>
           <tbody id="hj-body"></tbody>
@@ -386,22 +386,23 @@
       </div>
     </section>
 
-    <!-- MINISTRIES -->
+    <!-- RESSORT LABELS (ALPHABETICAL — NOT A RANKING) -->
     <section class="panel hidden" id="tab-ministries">
-      <h2>Breakdown by Danish Ministry (<em>Ressort</em>)</h2>
+      <h2>Corpus Overview by Retsinformation Ressort Label (Alphabetical)</h2>
       <p style="font-size:13.5px; color:var(--muted); margin-top:0;">
-        Click any ministry row to filter directly into its kernel-verified faults.
+        Sorted <strong>alphabetically</strong> by the ressort label recorded on Retsinformation.dk (includes historical ministry names).
+        Raw structural mismatch counts include parser edge-cases (20–73% precision across strata), staged entry into force, transitional clauses, and consolidation lag — they are <strong>not</strong> a ranking of legislative quality. Click any row to browse its raw structural candidates.
       </p>
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Ministry (Ressort)</th>
+              <th>Ressort Label (Alphabetical)</th>
               <th class="num">Docs (Primary / Orders)</th>
               <th class="num">Refs Extracted</th>
-              <th class="num">XML Non-Range Faults</th>
-              <th class="num">Broken Hjemmel</th>
-              <th class="num">Raw Fault Rate</th>
+              <th class="num">XML Non-Range Candidates</th>
+              <th class="num">Total Raw Candidates</th>
+              <th class="num">Preamble Candidates</th>
             </tr>
           </thead>
           <tbody id="min-body"></tbody>
@@ -409,22 +410,25 @@
       </div>
     </section>
 
-    <!-- ALL FAULTS -->
+    <!-- ALL STRUCTURAL MISMATCHES -->
     <section class="panel hidden" id="tab-faults">
-      <h2>All 7,229 Kernel-Verified Citation Faults</h2>
+      <h2>All 7,229 Raw Structural Citation Mismatches</h2>
+      <p style="font-size:13.5px; color:var(--muted); margin-top:0;">
+        Every row below is verified by Lean 4's kernel not to resolve against the parsed BST of the cited consolidation. Individual rows may reflect staged entry into force (e.g., 2028/2030 ESAP provisions), transitional clauses, later amending orders, XML header anomalies, or parser edge-cases.
+      </p>
       <div class="controls">
         <input type="search" id="f-search" placeholder="Search law title, accn, §, or text snippet..." />
-        <select id="f-ministry"><option value="">All ministries</option></select>
+        <select id="f-ministry"><option value="">All ressort labels</option></select>
         <select id="f-stratum">
           <option value="">All strata (incl. ranges &amp; HTML)</option>
-          <option value="0">tier2_bek_hjemmel (100% sample prec.)</option>
-          <option value="1">tier1_external (73.3%)</option>
-          <option value="2">tier2_bek_external_body (66.7%)</option>
-          <option value="3">tier1_internal (60.0%)</option>
-          <option value="4">tier2_bek_internal (20.0% — delegation lists)</option>
+          <option value="0">tier2_bek_hjemmel (15/15 structural, pre-versioning)</option>
+          <option value="1">tier1_external (11/15 structural)</option>
+          <option value="2">tier2_bek_external_body (10/15 structural)</option>
+          <option value="3">tier1_internal (9/15 structural)</option>
+          <option value="4">tier2_bek_internal (3/15 — delegation lists)</option>
         </select>
         <select id="f-reason">
-          <option value="">All reasons</option>
+          <option value="">All structural codes</option>
           <option value="0">missing_para</option>
           <option value="1">stk_out_of_range</option>
           <option value="2">repealed_para</option>
@@ -438,7 +442,7 @@
             <tr>
               <th>Source Instrument &amp; Site</th>
               <th>Target &amp; Cited §</th>
-              <th>Reason &amp; Stratum</th>
+              <th>Code, Stratum &amp; Review Note</th>
             </tr>
           </thead>
           <tbody id="f-body"></tbody>
@@ -452,9 +456,9 @@
     </section>
 
     <div class="disclaimer">
-      <strong>Legal Notice:</strong> This explorer is an independent research &amp; formal-verification tool published by
+      <strong>Legal Notice:</strong> This explorer is an independent, non-commercial research &amp; formal-verification tool published by
       <a href="https://ainders.dk" target="_blank" rel="noopener">Ainders</a>. It is <strong>not</strong> an official version of Danish law.
-      The sole authoritative source of Danish legislation is <a href="https://www.retsinformation.dk/" target="_blank" rel="noopener">Retsinformation.dk</a> (Civilstyrelsen).
+      The binding promulgation of Danish legislation is <strong>Lovtidende</strong> (pursuant to § 3 of <em>Lovtidendeloven</em>), and the official state legal information system is <a href="https://www.retsinformation.dk/" target="_blank" rel="noopener">Retsinformation.dk</a> (Civilstyrelsen).
       Danish statutes and executive orders are exempt from copyright pursuant to § 9 of the Danish Copyright Act (<em>Ophavsretsloven</em>).
     </div>
   </div>
@@ -504,19 +508,51 @@
         return `<span class="badge ${cls} mono">${esc(r)}</span>`;
       }
 
+      // Known audited exclusions / legal-versioning notes (surfaced directly per row)
+      function reviewNoteFor(srcAccn, tgtAccn, targetPara) {
+        if ((srcAccn === "A20260046829" && targetPara === "66 a") ||
+            (srcAccn === "A20260042729" && (targetPara === "57 a" || targetPara === "57 b" || targetPara === "58")) ||
+            (srcAccn === "A20260044529" && targetPara === "102")) {
+          return `<div class="badge" style="margin-top:6px">Staged entry: ESAP (LOV 712/2025, 2028/2030)</div>`;
+        }
+        if (srcAccn === "B20250129105" && tgtAccn === "A20260089629") {
+          return `<div class="badge" style="margin-top:6px">Maintained by transitional rule (LOV 1760/2025 § 8 stk. 3)</div>`;
+        }
+        if (srcAccn === "B20250100905") {
+          return `<div class="badge" style="margin-top:6px">Not yet in force (enters into force 1 Jan 2027)</div>`;
+        }
+        if (srcAccn === "B20200126905") {
+          return `<div class="badge" style="margin-top:6px">Preamble replaced by BEK 2436/2021</div>`;
+        }
+        if (tgtAccn === "A20220075929" && targetPara === "31") {
+          return `<div class="badge" style="margin-top:6px">XML header anomaly ("31." without §)</div>`;
+        }
+        if (srcAccn === "B20180017905" && targetPara === "17") {
+          return `<div class="badge danger" style="margin-top:6px">Amendment-verified missing § before 20</div>`;
+        }
+        if (srcAccn === "B20210011605" && targetPara === "10") {
+          return `<div class="badge danger" style="margin-top:6px">Amendment-verified missing § before 11</div>`;
+        }
+        return "";
+      }
+
       // Header receipt badge & stats
       const rc = D.meta.receipt || {};
-      if (rc.status === "PASSED") {
-        document.getElementById("receipt-badge").textContent =
-          `Kernel Verified · ${fmt(rc.theorems_verified)} Theorems · PASSED`;
+      const badgeEl = document.getElementById("receipt-badge");
+      if (rc.status) {
+        badgeEl.textContent = `Kernel Verified · ${fmt(rc.theorems_verified)} Theorems · ${rc.status}`;
+      } else {
+        badgeEl.textContent = "Receipt metadata unavailable";
       }
+      const buildSec = Number(rc.lake_build_seconds || 0);
+      const buildLabel = buildSec > 0 ? `${Math.floor(buildSec / 60)}m ${Math.round(buildSec % 60)}s` : "N/A";
       const stats = [
-        [fmt(D.corpus.documents_total), "Valid Danish acts & orders (1665–2026)"],
+        [fmt(D.corpus.documents_total), "Catalogued Danish acts & orders (5 doc types)"],
         [fmt(D.corpus.paragraphs), "Structural § in sorted Lean 4 BSTs"],
         [fmt(D.corpus.refs_checked_total + D.corpus.meta_refs_total), "Total citations & Meta refs checked"],
-        [fmt(rc.theorems_verified || 33991), "Core Lean 4 kernel theorems"],
-        [fmt(HJ.length), "Broken BEKH enabling clauses (hjemmel)"],
-        [`${Math.round((rc.lake_build_seconds || 2798) / 60)}m ${Math.round((rc.lake_build_seconds || 2798) % 60)}s`, "Clean 8-vCPU Lean 4.33.1 build"]
+        [fmt(rc.theorems_verified || 0), "Core Lean 4 theorems (incl. 4,458 empty-input)"],
+        [fmt(HJ.length), "Raw unresolved preamble rows (280 orders)"],
+        [buildLabel, "Clean 8-vCPU Lean 4.33.1 build"]
       ];
       document.getElementById("stats-bar").innerHTML = stats
         .map(([v, l]) => `<div class="stat"><div class="val">${esc(v)}</div><div class="lbl">${esc(l)}</div></div>`)
@@ -536,15 +572,15 @@
 
       // Receipt box
       document.getElementById("receipt-box").textContent = [
-        `status:              ${rc.status || "PASSED"}`,
-        `verified_utc:        ${rc.verified_utc || "2026-12-10T18:46:57Z"}`,
-        `lean_toolchain:      ${rc.lean_toolchain || "leanprover/lean4:v4.33.1"} (core Lean 4 only, zero Mathlib)`,
-        `lean_files_verified: ${fmt(rc.lean_files_verified || 16514)} (10,142 D/ + 6,131 C/ + 32 Index/ + 124 Meta/ + 82 Batch/ + 3 core)`,
-        `theorems_verified:   ${fmt(rc.theorems_verified || 33991)} (33,974 decide +kernel + 17 metatheorems in DkLaw/Basic.lean)`,
-        `lake_build_seconds:  ${rc.lake_build_seconds || 2797.84} s (8 vCPU Colab)`,
+        `status:              ${rc.status || "UNAVAILABLE"}`,
+        `verified_utc:        ${rc.verified_utc || "N/A"}`,
+        `lean_toolchain:      ${rc.lean_toolchain || "N/A"} (core Lean 4 only, zero Mathlib)`,
+        `lean_files_verified: ${fmt(rc.lean_files_verified || 0)} (10,142 D/ + 6,131 C/ + 32 Index/ + 124 Meta/ + 82 Batch/ + 3 core)`,
+        `theorems_verified:   ${fmt(rc.theorems_verified || 0)} (33,974 decide +kernel + 17 metatheorems; 4,458 over empty inputs)`,
+        `lake_build_seconds:  ${rc.lake_build_seconds || "N/A"} s (${buildLabel} on 8 vCPU Colab)`,
         `axioms:              [propext, Classical.choice, Quot.sound] (0 banned axioms, 0 sorry, 0 native_decide)`,
-        `tamper_controls:     ${rc.tamper_controls || "9/9 PASSED"} + Fable 5.2 independent TCB & zero-gap audit (0 discrepancies)`,
-        `tarball_sha256:      ${rc.tarball_sha256 || ""}`
+        `kernel_controls:     ${rc.tamper_controls || "N/A"} + separate TCB & data-transfer audit (10 Dec 2026)`,
+        `tarball_sha256:      ${rc.tarball_sha256 || "N/A"}`
       ].join("\n");
 
       // Populate ministry dropdowns
@@ -562,16 +598,17 @@
       }
       tabs.forEach((b) => b.addEventListener("click", () => activateTab(b.dataset.tab)));
 
-      // Ministries table
-      document.getElementById("min-body").innerHTML = D.ministries.map((m) => {
+      // Ressort table — sorted ALPHABETICALLY (no error ranking!)
+      const sortedMinistries = [...D.ministries].sort((a, b) => a.ressort.localeCompare(b.ressort, "da"));
+      document.getElementById("min-body").innerHTML = sortedMinistries.map((m) => {
         const rIdx = RESSORTS.indexOf(m.ressort);
         return `<tr class="clickable" data-ridx="${rIdx}">
           <td><strong>${esc(m.ressort)}</strong></td>
           <td class="num">${fmt(m.documents)} <span style="color:var(--muted)">(${m.primary_acts} / ${m.secondary_orders})</span></td>
-          <td class="num">${fmt(m.total_refs_checked)}</td>
-          <td class="num"><strong>${fmt(m.faults_xml_nonrange)}</strong></td>
-          <td class="num">${m.hjemmel_faults_xml_nonrange ? `<span class="badge warn">${m.hjemmel_faults_xml_nonrange}</span>` : "0"}</td>
-          <td class="num">${m.fault_rate_pct.toFixed(2)}%</td>
+          <td class="num">${m.total_refs_checked ? fmt(m.total_refs_checked) : "<span style='color:var(--muted)'>0</span>"}</td>
+          <td class="num">${fmt(m.faults_xml_nonrange)}</td>
+          <td class="num">${fmt(m.faults_total)}</td>
+          <td class="num">${m.hjemmel_faults_xml_nonrange ? fmt(m.hjemmel_faults_xml_nonrange) : "0"}</td>
         </tr>`;
       }).join("");
       document.getElementById("min-body").addEventListener("click", (e) => {
@@ -617,7 +654,7 @@
             <td>${docLink(src)}</td>
             <td style="font-size:12.5px;color:var(--muted)">${esc(src.ressort)}</td>
             <td>${docLink(tgt)}<div class="mono" style="margin-top:4px"><strong>Cited: ${esc(ref)}</strong></div><div class="snippet">${esc(f[9])}</div></td>
-            <td>${reasonBadge(reason)}</td>
+            <td>${reasonBadge(reason)}${reviewNoteFor(src.accn, tgt.accn, f[3])}</td>
           </tr>`;
         }).join("") || `<tr><td colspan="4" style="color:var(--muted)">No matching broken hjemmel rows.</td></tr>`;
       }
@@ -663,7 +700,7 @@
           return `<tr>
             <td>${docLink(src)}<div class="mono" style="margin-top:4px">Site: ${esc(f[1])}</div><div class="snippet">${esc(f[9])}</div></td>
             <td>${f[0] === f[2] ? "<em>Self (internal)</em>" : docLink(tgt)}<div class="mono" style="margin-top:4px"><strong>${esc(ref)}</strong></div></td>
-            <td>${reasonBadge(reason)}<div class="mono" style="margin-top:6px;color:var(--muted)">${esc(stratum)}</div></td>
+            <td>${reasonBadge(reason)}<div class="mono" style="margin-top:6px;color:var(--muted)">${esc(stratum)}</div>${reviewNoteFor(src.accn, tgt.accn, f[3])}</td>
           </tr>`;
         }).join("") || `<tr><td colspan="3" style="color:var(--muted)">No matching faults.</td></tr>`;
       }
