@@ -1,0 +1,11 @@
+import DkLaw.Basic
+import DkLaw.D.A20230146129
+
+namespace DkLaw.C.B20240084505
+open DkLaw
+
+def extRefs_A20230146129_0 : List ExtParaRef := [⟨"§ 3", "A20230146129", "23 f", 1⟩, ⟨"§ 3", "A20230146129", "23 f", 2⟩, ⟨"§ 3", "A20230146129", "23 i", 0⟩, ⟨"§ 3", "A20230146129", "23 e", 0⟩, ⟨"§ 3", "A20230146129", "23 l", 0⟩, ⟨"§ 3", "A20230146129", "23 q", 0⟩, ⟨"§ 5", "A20230146129", "23 j", 1⟩, ⟨"§ 10", "A20230146129", "23 j", 2⟩, ⟨"§ 12", "A20230146129", "23", 0⟩, ⟨"§ 13, stk. 5", "A20230146129", "23 j", 0⟩, ⟨"§ 14, stk. 1", "A20230146129", "23 k", 2⟩, ⟨"§ 14, stk. 2", "A20230146129", "23 o", 1⟩, ⟨"§ 14, stk. 3", "A20230146129", "23 k", 1⟩, ⟨"§ 15", "A20230146129", "30", 0⟩, ⟨"§ 16, stk. 1", "A20230146129", "23 q", 0⟩, ⟨"§ 16, stk. 3", "A20230146129", "23", 0⟩, ⟨"§ 17", "A20230146129", "23 r", 0⟩, ⟨"§ 18, stk. 1", "A20230146129", "23 o", 1⟩, ⟨"§ 19, stk. 1", "A20230146129", "23 o", 1⟩, ⟨"§ 19, stk. 2", "A20230146129", "23 o", 1⟩, ⟨"§ 19, stk. 3", "A20230146129", "23 o", 1⟩, ⟨"§ 20, stk. 2", "A20230146129", "23 t", 3⟩, ⟨"Indledning (hjemmel)", "A20230146129", "2 a", 0⟩, ⟨"Indledning (hjemmel)", "A20230146129", "23 b", 5⟩, ⟨"Indledning (hjemmel)", "A20230146129", "23 d", 6⟩, ⟨"Indledning (hjemmel)", "A20230146129", "23 f", 4⟩, ⟨"Indledning (hjemmel)", "A20230146129", "23 g", 2⟩, ⟨"Indledning (hjemmel)", "A20230146129", "23 h", 2⟩, ⟨"Indledning (hjemmel)", "A20230146129", "23 i", 2⟩, ⟨"Indledning (hjemmel)", "A20230146129", "23 k", 4⟩, ⟨"Indledning (hjemmel)", "A20230146129", "23 l", 2⟩, ⟨"Indledning (hjemmel)", "A20230146129", "23 m", 2⟩, ⟨"Indledning (hjemmel)", "A20230146129", "23 o", 2⟩, ⟨"Indledning (hjemmel)", "A20230146129", "23 p", 2⟩, ⟨"Indledning (hjemmel)", "A20230146129", "23 q", 3⟩, ⟨"Indledning (hjemmel)", "A20230146129", "23 r", 2⟩, ⟨"Indledning (hjemmel)", "A20230146129", "23 t", 5⟩, ⟨"Indledning (hjemmel)", "A20230146129", "23 t", 6⟩, ⟨"Indledning (hjemmel)", "A20230146129", "23 v", 0⟩, ⟨"Indledning (hjemmel)", "A20230146129", "25", 2⟩, ⟨"Indledning (hjemmel)", "A20230146129", "34 a", 2⟩]
+def expectedExtFaults_A20230146129_0 : List ParaFault := []
+theorem ext_verified_A20230146129_0 : checkExtParaRefsTo DkLaw.D.A20230146129.law extRefs_A20230146129_0 = expectedExtFaults_A20230146129_0 := by decide +kernel
+
+end DkLaw.C.B20240084505

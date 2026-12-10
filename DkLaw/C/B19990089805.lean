@@ -1,0 +1,11 @@
+import DkLaw.Basic
+import DkLaw.D.A20260097629
+
+namespace DkLaw.C.B19990089805
+open DkLaw
+
+def extRefs_A20260097629_0 : List ExtParaRef := [⟨"§ 1", "A20260097629", "17 a", 0⟩]
+def expectedExtFaults_A20260097629_0 : List ParaFault := [⟨"§ 1", "A20260097629 § 17 a", "missing_para"⟩]
+theorem ext_verified_A20260097629_0 : checkExtParaRefsTo DkLaw.D.A20260097629.law extRefs_A20260097629_0 = expectedExtFaults_A20260097629_0 := by decide +kernel
+
+end DkLaw.C.B19990089805

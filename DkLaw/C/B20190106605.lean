@@ -1,0 +1,16 @@
+import DkLaw.Basic
+import DkLaw.D.A20190028029
+import DkLaw.D.A20230049429
+
+namespace DkLaw.C.B20190106605
+open DkLaw
+
+def extRefs_A20190028029_0 : List ExtParaRef := [⟨"§ 1, stk. 1", "A20190028029", "9", 0⟩, ⟨"§ 1, stk. 1", "A20190028029", "38", 0⟩, ⟨"§ 1, stk. 1", "A20190028029", "6", 2⟩, ⟨"§ 1, stk. 1", "A20190028029", "6", 3⟩, ⟨"§ 4, stk. 3", "A20190028029", "3", 5⟩, ⟨"§ 4, stk. 3", "A20190028029", "37", 0⟩, ⟨"§ 8, stk. 1", "A20190028029", "11", 0⟩, ⟨"§ 9, stk. 1", "A20190028029", "12", 1⟩, ⟨"§ 14, stk. 2", "A20190028029", "14", 5⟩, ⟨"§ 22, stk. 3", "A20190028029", "13", 1⟩, ⟨"§ 24, stk. 1", "A20190028029", "10", 1⟩, ⟨"§ 24, stk. 1", "A20190028029", "10", 0⟩, ⟨"§ 27, stk. 1", "A20190028029", "9", 0⟩, ⟨"§ 28, stk. 2", "A20190028029", "3", 3⟩, ⟨"§ 29, stk. 1", "A20190028029", "25", 1⟩, ⟨"§ 29, stk. 2", "A20190028029", "24", 1⟩, ⟨"§ 29, stk. 2", "A20190028029", "8", 3⟩, ⟨"§ 30", "A20190028029", "25", 1⟩, ⟨"§ 31, stk. 1", "A20190028029", "23", 0⟩, ⟨"§ 31, stk. 2", "A20190028029", "24", 3⟩, ⟨"§ 31, stk. 3", "A20190028029", "24", 1⟩, ⟨"§ 31, stk. 3", "A20190028029", "23", 1⟩, ⟨"§ 34, stk. 1", "A20190028029", "27", 1⟩, ⟨"§ 35, stk. 1", "A20190028029", "27", 2⟩, ⟨"§ 35, stk. 3", "A20190028029", "18", 0⟩, ⟨"§ 36, stk. 1", "A20190028029", "27", 0⟩, ⟨"§ 36, stk. 2", "A20190028029", "27", 1⟩, ⟨"§ 36, stk. 3", "A20190028029", "27", 2⟩, ⟨"§ 37", "A20190028029", "16", 2⟩, ⟨"§ 38, stk. 1", "A20190028029", "32", 0⟩, ⟨"§ 40", "A20190028029", "6", 3⟩, ⟨"§ 40", "A20190028029", "33", 3⟩, ⟨"Indledning (hjemmel)", "A20190028029", "2", 3⟩, ⟨"Indledning (hjemmel)", "A20190028029", "3", 7⟩, ⟨"Indledning (hjemmel)", "A20190028029", "4", 3⟩, ⟨"Indledning (hjemmel)", "A20190028029", "5", 4⟩, ⟨"Indledning (hjemmel)", "A20190028029", "6", 7⟩, ⟨"Indledning (hjemmel)", "A20190028029", "7", 3⟩, ⟨"Indledning (hjemmel)", "A20190028029", "12", 3⟩, ⟨"Indledning (hjemmel)", "A20190028029", "14", 6⟩, ⟨"Indledning (hjemmel)", "A20190028029", "15", 6⟩, ⟨"Indledning (hjemmel)", "A20190028029", "17", 3⟩, ⟨"Indledning (hjemmel)", "A20190028029", "19", 2⟩, ⟨"Indledning (hjemmel)", "A20190028029", "19", 3⟩, ⟨"Indledning (hjemmel)", "A20190028029", "20", 2⟩, ⟨"Indledning (hjemmel)", "A20190028029", "22", 4⟩, ⟨"Indledning (hjemmel)", "A20190028029", "23", 2⟩, ⟨"Indledning (hjemmel)", "A20190028029", "24", 4⟩, ⟨"Indledning (hjemmel)", "A20190028029", "25", 4⟩, ⟨"Indledning (hjemmel)", "A20190028029", "27", 3⟩, ⟨"Indledning (hjemmel)", "A20190028029", "28", 4⟩, ⟨"Indledning (hjemmel)", "A20190028029", "29", 2⟩, ⟨"Indledning (hjemmel)", "A20190028029", "32", 5⟩, ⟨"Indledning (hjemmel)", "A20190028029", "33", 5⟩, ⟨"Indledning (hjemmel)", "A20190028029", "34", 2⟩, ⟨"Indledning (hjemmel)", "A20190028029", "34", 3⟩]
+def expectedExtFaults_A20190028029_0 : List ParaFault := []
+theorem ext_verified_A20190028029_0 : checkExtParaRefsTo DkLaw.D.A20190028029.law extRefs_A20190028029_0 = expectedExtFaults_A20190028029_0 := by decide +kernel
+
+def extRefs_A20230049429_0 : List ExtParaRef := [⟨"§ 41", "A20230049429", "1", 0⟩, ⟨"§ 41", "A20230049429", "6", 0⟩]
+def expectedExtFaults_A20230049429_0 : List ParaFault := []
+theorem ext_verified_A20230049429_0 : checkExtParaRefsTo DkLaw.D.A20230049429.law extRefs_A20230049429_0 = expectedExtFaults_A20230049429_0 := by decide +kernel
+
+end DkLaw.C.B20190106605

@@ -1,0 +1,16 @@
+import DkLaw.Basic
+import DkLaw.D.A20250129429
+import DkLaw.D.A20250129829
+
+namespace DkLaw.C.B20240087205
+open DkLaw
+
+def extRefs_A20250129429_0 : List ExtParaRef := [⟨"§ 1, stk. 1", "A20250129429", "79 e", 3⟩, ⟨"§ 1, stk. 1", "A20250129429", "79 e", 1⟩, ⟨"§ 1, stk. 3", "A20250129429", "79 e", 1⟩, ⟨"§ 2, stk. 1", "A20250129429", "79 e", 1⟩, ⟨"§ 2, stk. 3", "A20250129429", "79 e", 1⟩, ⟨"§ 3, stk. 1", "A20250129429", "79 e", 1⟩, ⟨"§ 5, stk. 1", "A20250129429", "79 e", 1⟩, ⟨"§ 6, stk. 1", "A20250129429", "79 e", 1⟩, ⟨"Indledning (hjemmel)", "A20250129429", "79 e", 6⟩]
+def expectedExtFaults_A20250129429_0 : List ParaFault := []
+theorem ext_verified_A20250129429_0 : checkExtParaRefsTo DkLaw.D.A20250129429.law extRefs_A20250129429_0 = expectedExtFaults_A20250129429_0 := by decide +kernel
+
+def extRefs_A20250129829_0 : List ExtParaRef := [⟨"§ 8, stk. 1", "A20250129829", "109", 1⟩, ⟨"§ 8, stk. 2", "A20250129829", "109", 2⟩]
+def expectedExtFaults_A20250129829_0 : List ParaFault := []
+theorem ext_verified_A20250129829_0 : checkExtParaRefsTo DkLaw.D.A20250129829.law extRefs_A20250129829_0 = expectedExtFaults_A20250129829_0 := by decide +kernel
+
+end DkLaw.C.B20240087205

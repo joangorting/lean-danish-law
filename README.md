@@ -6,6 +6,7 @@
 
 [![Live Explorer](https://img.shields.io/badge/Interactive%20Explorer-Live%20on%20GitHub%20Pages-0f766e?style=for-the-badge)](https://joangorting.github.io/lean-danish-law/)
 [![Lean 4](https://img.shields.io/badge/Lean%204-v4.33.1%20Core%20Only-1d4ed8?style=for-the-badge)](#lean-4-verification-architecture)
+[![CI Verify](https://github.com/joangorting/lean-danish-law/actions/workflows/verify.yml/badge.svg)](https://github.com/joangorting/lean-danish-law/actions/workflows/verify.yml)
 [![Status](https://img.shields.io/badge/Kernel%20Build-33%2C991%20Theorems%20PASSED-15803d?style=for-the-badge)](results/tier2/colab_receipt_tier2.json)
 
 > **Interactive Explorer:** Browse all 32 ministries, 459 broken enabling-authority (*hjemmel*) citations, 7,229 kernel-verified structural faults, and direct links to [Retsinformation.dk](https://www.retsinformation.dk/) at **[joangorting.github.io/lean-danish-law](https://joangorting.github.io/lean-danish-law/)**.
@@ -60,28 +61,30 @@ Unlike flat linear-scan checks, `DkLaw/Basic.lean` implements **strictly sorted 
 
 ## Repository Structure & Clean-Room Reproduction
 
-To keep the Git repository fast to clone, the **16,514 generated `.lean` modules** (`73 MB` uncompressed) are attached to **[GitHub Release `v1.0.0`](https://github.com/joangorting/lean-danish-law/releases/tag/v1.0.0)** as `dklaw_src_tier2.tar.gz` (`3.3 MB`, exact SHA-256 `62cbeb41eea619c76077b5fb3f0819f677e2d3474c4e81e85b776f7a061c4507`, matching the Colab verification receipt).
+All **16,514 generated `.lean` modules** are committed directly in `DkLaw/` so `git clone && lake build` works out of the box (and individual statutes such as the Danish Constitution [`DkLaw/D/A19530016930.lean`](DkLaw/D/A19530016930.lean) or FAIF-loven [`DkLaw/D/A20260046829.lean`](DkLaw/D/A20260046829.lean) can be read directly on GitHub). The frozen build archive is also attached to **[GitHub Release `v1.0.0`](https://github.com/joangorting/lean-danish-law/releases/tag/v1.0.0)** as `dklaw_src_tier2.tar.gz` (SHA-256 `62cbeb41eea619c76077b5fb3f0819f677e2d3474c4e81e85b776f7a061c4507`, matching the Colab verification receipt).
 
 - `DkLaw/Basic.lean` — Core Lean 4 BST, checkers, and 17 kernel-checked metatheorems
+- `DkLaw/D/` — All 10,142 Danish statutes, consolidations, royal decrees, and executive orders as sorted BSTs + internal reference theorems
+- `DkLaw/C/` — 6,131 cross-instrument citation verification modules
+- `DkLaw/Index/` & `DkLaw/Meta/` — 32-bucket sharded national corpus index & 124 Layer 1 `<Meta>` verification shards
 - `tools/` — Deterministic harvest (`harvest.py`), Lex Dania XML parser (`parse_xml.py`), Lean 4 generator (`generate.py`), local & Colab verifiers (`verify.py`, `colab_verify.py`), and corpus analyzer (`analyze_corpus.py`)
 - `tests/test_tamper.py` — Positive + 8 negative Lean 4 kernel tamper controls + Danish parser unit suite
 - `results/tier2/` — Full forensic report (`tier2_forensic_report.md`), verification receipt (`colab_receipt_tier2.json`), Fable's clean-room TCB audit (`01_kernel_tcb_audit.md` + `01_strengthening_lemmas.lean`), `broken_hjemmel.csv`, `dangling_refs.csv`, `precision_sample.md`, `counts.json`
-- `results/tier1/` — Frozen Tier 1 (all 1,566 primary statutes) archive & receipt
 - `docs/` — Static zero-dependency Interactive Explorer (served via GitHub Pages)
+- `REPRODUCE.md` — Complete step-by-step reproduction guide (both kernel build and fresh harvest from Retsinformation.dk)
 
-### Replay the Frozen Tier 2 Kernel Build
+### Quick Start: Verify Locally in Core Lean 4
 
 ```bash
-# 1. Download dklaw_src_tier2.tar.gz from GitHub Release v1.0.0 and verify SHA-256:
-shasum -a 256 dklaw_src_tier2.tar.gz
-# Expected: 62cbeb41eea619c76077b5fb3f0819f677e2d3474c4e81e85b776f7a061c4507
+git clone https://github.com/joangorting/lean-danish-law.git
+cd lean-danish-law
 
-# 2. Extract and run full core Lean 4 (v4.33.1) build:
-tar -xzf dklaw_src_tier2.tar.gz
-lake build
-
-# 3. Run the Lean 4 kernel tamper controls:
+# Fast check: build core metatheorems + Constitution + run 9/9 Lean 4 kernel tamper controls
+lake build DkLaw.Basic DkLaw.D.A19530016930
 python3 tests/test_tamper.py
+
+# Full national corpus build (all 16,514 modules / 33,991 theorems; ~45 min on 8 cores):
+lake build
 ```
 
 ---

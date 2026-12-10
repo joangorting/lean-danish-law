@@ -1,0 +1,15 @@
+import DkLaw.Basic
+
+namespace DkLaw.D.B20020073005
+open DkLaw
+
+def law : Law :=
+  ⟨"B20020073005", "/eli/lta/2002/730", "BEKH",
+   "Bekendtgørelse for Færøerne om betingelserne for optagelse til notering af værdipapirer på en fondsbørs", "",
+   .leaf⟩
+
+theorem paras_sorted : law.paras.isSorted = true := by decide +kernel
+
+def intRefs : List IntParaRef := []
+theorem int_refs_verified : checkIntParaRefs law intRefs = [] := by decide +kernel
+end DkLaw.D.B20020073005

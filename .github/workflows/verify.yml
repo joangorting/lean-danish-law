@@ -1,0 +1,86 @@
+name: Verify Lean Core, Source Audit & Tamper Controls
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install elan and pinned Lean 4 toolchain
+        run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          TOOLCHAIN=$(cat lean-toolchain | tr -d '\r\n')
+          "$HOME/.elan/bin/elan" toolchain install "$TOOLCHAIN"
+          "$HOME/.elan/bin/lean" --version
+
+      - name: Audit all 16,514 .lean files for forbidden constructs
+        run: |
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+
+          forbidden = [
+              ("sorry", re.compile(r"\bsorry\b")),
+              ("admit", re.compile(r"\badmit\b")),
+              ("native_decide", re.compile(r"\bnative_decide\b")),
+              ("axiom", re.compile(r"\baxiom\b")),
+              ("unsafe", re.compile(r"^\s*unsafe\b", re.M)),
+              ("implemented_by", re.compile(r"\bimplemented_by\b")),
+              ("debug.skipKernelTC", re.compile(r"debug\.skipKernelTC")),
+          ]
+          files = sorted(Path("DkLaw").rglob("*.lean")) + [Path("DkLaw.lean")]
+          assert len(files) == 16514, f"Expected 16514 .lean files, found {len(files)}"
+          theorems = 0
+          violations = []
+          for f in files:
+              raw = f.read_text(encoding="utf-8")
+              src = re.sub(r'"(?:\\.|[^"\\])*"', '""', raw)
+              src = re.sub(r"/-.*?-/", "", src, flags=re.S)
+              src = re.sub(r"--[^\n]*", "", src)
+              theorems += len(re.findall(r"^\s*theorem\b", src, re.M))
+              for name, pat in forbidden:
+                  if pat.search(src):
+                      violations.append((str(f), name))
+          assert not violations, f"Forbidden constructs found: {violations[:10]}"
+          assert theorems == 33991, f"Expected 33991 theorems, found {theorems}"
+          print(f"Source audit PASSED: {len(files)} .lean files, {theorems} theorems, 0 violations.")
+          PY
+
+      - name: Build core metatheorems & sample statutes
+        run: |
+          lake build DkLaw.Basic DkLaw.D.A19530016930 DkLaw.D.A20260046829 DkLaw.Index.B_0
+
+      - name: Axiom audit on Basic & Constitution
+        run: |
+          OUT=$(lake env lean --stdin <<'EOF'
+          import DkLaw.Basic
+          import DkLaw.D.A19530016930
+          import DkLaw.Index.B_0
+          #print axioms DkLaw.BST.find_some_mem
+          #print axioms DkLaw.BST.find_none_not_mem
+          #print axioms DkLaw.checkOnePara_none_sound
+          #print axioms DkLaw.checkOnePara_missing_complete
+          #print axioms DkLaw.D.A19530016930.paras_sorted
+          #print axioms DkLaw.Index.B_0.bucket_sorted
+          #print axioms DkLaw.Index.B_0.bucket_partition
+          EOF
+          )
+          echo "$OUT"
+          for banned in sorryAx Lean.ofReduceBool Lean.trustCompiler; do
+            if echo "$OUT" | grep -q "$banned"; then
+              echo "BANNED AXIOM: $banned"
+              exit 1
+            fi
+          done
+
+      - name: Run parser unit tests & 9/9 Lean 4 kernel tamper controls
+        run: |
+          ELAN_HOME="$HOME/.elan" python3 tests/test_tamper.py

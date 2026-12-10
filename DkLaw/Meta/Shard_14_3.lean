@@ -1,0 +1,14 @@
+import DkLaw.Basic
+import DkLaw.Index.B_14
+
+namespace DkLaw.Meta.Shard_14_3
+open DkLaw
+
+set_option maxHeartbeats 1000000
+
+def metaRefs : List MetaRef := [⟨"B20250096405:concerns_3", "A20260064229"⟩, ⟨"B20250098005:concerns_4", "A20260064229"⟩, ⟨"B20250098705:concerns_7", "A20260024629"⟩, ⟨"B20250121105:concerns_1", "A20250174129"⟩, ⟨"B20250136205:concerns_1", "A20230109129"⟩, ⟨"B20250142705:concerns_2", "A20250140029"⟩, ⟨"B20250147105:concerns_1", "A20230109129"⟩, ⟨"B20250150805:concerns_2", "A20260064229"⟩, ⟨"B20250156105:concerns_3", "A20260064229"⟩, ⟨"B20250156605:concerns_1", "A20230109129"⟩, ⟨"B20250172105:change_1", "B20260023405"⟩, ⟨"B20250180705:concerns_1", "A20240116229"⟩, ⟨"B20250181205:concerns_1", "A20160115629"⟩, ⟨"B20250181305:concerns_1", "A20160115629"⟩, ⟨"B20250181405:concerns_2", "A20160115629"⟩, ⟨"B20250183205:change_1", "B20260001005"⟩, ⟨"B20260002705:concerns_1", "A20250175030"⟩, ⟨"B20260004105:concerns_1", "A20230109129"⟩, ⟨"B20260021905:concerns_2", "A20260064229"⟩, ⟨"B20260022805:concerns_2", "A20240105029"⟩, ⟨"B20260048305:concerns_1", "A20260002229"⟩, ⟨"B20260048405:concerns_1", "A20260002229"⟩, ⟨"B20260052905:concerns_1", "A20250146229"⟩, ⟨"B20260059305:concerns_3", "A20250122829"⟩, ⟨"B20260073205:concerns_3", "A20260064229"⟩, ⟨"B20260077505:concerns_1", "A20260064229"⟩, ⟨"B20260077605:concerns_1", "A19890019130"⟩, ⟨"B20260084505:concerns_1", "A20150109029"⟩, ⟨"B20260091305:concerns_1", "A20230109129"⟩, ⟨"B20260094905:concerns_1", "A20230109129"⟩, ⟨"B20260095605:concerns_1", "A20260002229"⟩, ⟨"B20260095705:concerns_1", "A20260002229"⟩, ⟨"B20260099305:concerns_3", "A20240116229"⟩, ⟨"B20260103205:concerns_1", "A20260064229"⟩, ⟨"B20260109005:concerns_1", "A20230109129"⟩, ⟨"B20260109405:concerns_1", "A20250122829"⟩, ⟨"B20260112305:concerns_2", "A20240105029"⟩, ⟨"B20260112405:concerns_2", "A20240105029"⟩, ⟨"B20260112505:concerns_1", "A20230109129"⟩, ⟨"B20260112605:concerns_1", "A20240116229"⟩, ⟨"B20260113505:concerns_1", "A20230109129"⟩, ⟨"B20260113905:concerns_2", "A20250140029"⟩, ⟨"B20260116105:concerns_1", "A20230109129"⟩, ⟨"B20260116205:concerns_1", "A20230109129"⟩, ⟨"B20260118105:concerns_1", "A20230109129"⟩, ⟨"B20260118105:concerns_3", "A20240105029"⟩, ⟨"B20260118205:concerns_2", "A20230109129"⟩, ⟨"B20260121105:concerns_1", "A20230109129"⟩, ⟨"B20260929905:concerns_1", "A19530016930"⟩, ⟨"B20260996105:concerns_1", "A19970000429"⟩]
+def expectedOutside : List (String × String) := [("B20250172105:change_1", "B20260023405"), ("B20250183205:change_1", "B20260001005"), ("B20260002705:concerns_1", "A20250175030")]
+theorem meta_refs_bucket_ok : metaRefs.all (fun r => accnBucket r.targetAccn == 14) = true := by decide +kernel
+theorem meta_refs_verified : checkMetaRefs DkLaw.Index.B_14.bucket metaRefs = expectedOutside := by decide +kernel
+
+end DkLaw.Meta.Shard_14_3

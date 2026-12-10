@@ -5,21 +5,13 @@ __pycache__/
 *.pyc
 .DS_Store
 
-# Raw harvested XML/HTML & large intermediate JSON/tarballs (tarball published via GitHub Release v1.0.0)
+# Raw harvested XML/HTML & large intermediate JSON/tarballs (tarball also archived in Release v1.0.0)
 data/xml_cache/
 data/html_fallback/
 data/*.json
 data/*.tar.gz
 data/*.log
 data/_*.py
-
-# Generated 16,514 Lean modules (published as exact SHA-256 tarball dklaw_src_tier2.tar.gz in Release v1.0.0)
-DkLaw/D/
-DkLaw/C/
-DkLaw/Index/
-DkLaw/Meta/
-DkLaw/Batch/
-DkLaw/Index.lean
 
 # Scratch / internal working directory
 AGENTS.md

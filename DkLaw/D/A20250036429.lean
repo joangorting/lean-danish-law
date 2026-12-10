@@ -1,0 +1,17 @@
+import DkLaw.Basic
+
+namespace DkLaw.D.A20250036429
+open DkLaw
+
+def law : Law :=
+  ⟨"A20250036429", "/eli/lta/2025/364", "LBKH",
+   "Bekendtgørelse af lov om afgift af kvælstofoxider", "Kvælstofoxiderafgiftsloven",
+   (.node (.node (.node (.node (.node .leaf "1" ⟨"active", 5, []⟩ .leaf) "10" ⟨"repealed", 0, []⟩ (.node .leaf "11" ⟨"active", 3, []⟩ .leaf)) "12" ⟨"active", 3, []⟩ (.node (.node .leaf "13" ⟨"active", 1, []⟩ .leaf) "13 a" ⟨"active", 2, []⟩ (.node .leaf "14" ⟨"active", 2, []⟩ .leaf))) "15" ⟨"active", 6, []⟩ (.node (.node (.node .leaf "16" ⟨"active", 10, []⟩ .leaf) "17" ⟨"active", 1, []⟩ (.node .leaf "18" ⟨"active", 3, []⟩ .leaf)) "19" ⟨"active", 1, []⟩ (.node (.node .leaf "2" ⟨"active", 3, []⟩ .leaf) "20" ⟨"active", 1, []⟩ .leaf))) "21" ⟨"active", 4, []⟩ (.node (.node (.node (.node .leaf "22" ⟨"active", 1, []⟩ .leaf) "23" ⟨"active", 2, []⟩ (.node .leaf "24" ⟨"active", 2, []⟩ .leaf)) "25" ⟨"active", 1, []⟩ (.node (.node .leaf "3" ⟨"active", 5, []⟩ .leaf) "4" ⟨"active", 1, []⟩ .leaf)) "5" ⟨"active", 1, []⟩ (.node (.node (.node .leaf "6" ⟨"active", 6, []⟩ .leaf) "7" ⟨"active", 2, []⟩ (.node .leaf "7 a" ⟨"active", 3, []⟩ .leaf)) "7 b" ⟨"active", 1, []⟩ (.node (.node .leaf "8" ⟨"active", 3, []⟩ .leaf) "9" ⟨"active", 7, []⟩ .leaf))))⟩
+
+theorem paras_sorted : law.paras.isSorted = true := by decide +kernel
+
+def intRefs_0 : List IntParaRef := [⟨"§ 1, stk. 5", "1", 1⟩, ⟨"§ 2, stk. 2", "1", 2⟩, ⟨"§ 3, stk. 1", "1", 2⟩, ⟨"§ 3, stk. 2", "1", 3⟩, ⟨"§ 6, stk. 1", "1", 2⟩, ⟨"§ 6, stk. 1", "1", 3⟩, ⟨"§ 6, stk. 2", "1", 4⟩, ⟨"§ 6, stk. 2", "7", 0⟩, ⟨"§ 6, stk. 3", "1", 4⟩, ⟨"§ 6, stk. 3", "6", 1⟩, ⟨"§ 6, stk. 6", "6", 1⟩, ⟨"§ 7, stk. 1", "6", 0⟩, ⟨"§ 7, stk. 1", "4", 0⟩, ⟨"§ 7, stk. 1", "8", 0⟩, ⟨"§ 7, stk. 2", "6", 0⟩, ⟨"§ 7 a, stk. 1", "1", 4⟩, ⟨"§ 7 a, stk. 2", "1", 4⟩, ⟨"§ 7 b", "1", 4⟩, ⟨"§ 8, stk. 1", "9", 3⟩, ⟨"§ 8, stk. 3", "15", 3⟩, ⟨"§ 9, stk. 2", "9", 1⟩, ⟨"§ 9, stk. 3", "3", 0⟩, ⟨"§ 9, stk. 3", "7", 0⟩, ⟨"§ 9, stk. 3", "15", 2⟩, ⟨"§ 9, stk. 4", "8", 2⟩, ⟨"§ 9, stk. 5", "3", 0⟩, ⟨"§ 9, stk. 7", "9", 1⟩, ⟨"§ 11, stk. 3", "11", 1⟩, ⟨"§ 12, stk. 1", "6", 0⟩, ⟨"§ 12, stk. 1", "7", 0⟩, ⟨"§ 12, stk. 3", "15", 2⟩, ⟨"§ 12, stk. 3", "12", 1⟩, ⟨"§ 13 a, stk. 2", "13 a", 1⟩, ⟨"§ 14, stk. 1", "8", 0⟩, ⟨"§ 15, stk. 1", "4", 0⟩, ⟨"§ 15, stk. 6", "14", 0⟩, ⟨"§ 15, stk. 6", "11", 1⟩, ⟨"§ 15, stk. 6", "15", 1⟩, ⟨"§ 16, stk. 3", "16", 1⟩, ⟨"§ 16, stk. 7", "16", 4⟩, ⟨"§ 16, stk. 7", "16", 5⟩, ⟨"§ 16, stk. 7", "16", 6⟩, ⟨"§ 16, stk. 8", "16", 1⟩, ⟨"§ 16, stk. 8", "16", 7⟩, ⟨"§ 16, stk. 10", "16", 1⟩, ⟨"§ 16, stk. 10", "16", 6⟩, ⟨"§ 16, stk. 10", "16", 7⟩, ⟨"§ 17", "15", 0⟩, ⟨"§ 18, stk. 1", "8", 0⟩, ⟨"§ 18, stk. 2", "8", 2⟩, ⟨"§ 18, stk. 2", "9", 0⟩, ⟨"§ 18, stk. 3", "18", 1⟩, ⟨"§ 18, stk. 3", "18", 2⟩, ⟨"§ 21, stk. 1", "3", 1⟩, ⟨"§ 21, stk. 1", "3", 2⟩, ⟨"§ 21, stk. 1", "3", 3⟩, ⟨"§ 21, stk. 1", "11", 1⟩, ⟨"§ 21, stk. 1", "15", 1⟩, ⟨"§ 21, stk. 1", "16", 2⟩, ⟨"§ 21, stk. 1", "16", 3⟩, ⟨"§ 21, stk. 1", "16", 4⟩, ⟨"§ 21, stk. 1", "16", 5⟩, ⟨"§ 21, stk. 1", "15", 5⟩, ⟨"§ 21, stk. 1", "13", 0⟩, ⟨"§ 21, stk. 2", "21", 1⟩, ⟨"§ 23, stk. 2", "9", 1⟩, ⟨"§ 23, stk. 2", "9", 2⟩, ⟨"§ 23, stk. 2", "10", 0⟩, ⟨"§ 24, stk. 1", "3", 1⟩, ⟨"§ 24, stk. 1", "3", 2⟩]
+def expectedIntFaults_0 : List ParaFault := [⟨"§ 23, stk. 2", "§ 10", "repealed_para"⟩]
+theorem int_refs_verified_0 : checkIntParaRefs law intRefs_0 = expectedIntFaults_0 := by decide +kernel
+
+end DkLaw.D.A20250036429

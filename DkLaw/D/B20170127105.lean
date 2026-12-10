@@ -1,0 +1,17 @@
+import DkLaw.Basic
+
+namespace DkLaw.D.B20170127105
+open DkLaw
+
+def law : Law :=
+  ⟨"B20170127105", "/eli/lta/2017/1271", "BEKH",
+   "Bekendtgørelse om anlæg, der forbrænder affald", "Affaldsforbrændingsbekendtgørelsen",
+   (.node (.node (.node (.node (.node (.node .leaf "1" ⟨"active", 2, []⟩ .leaf) "10" ⟨"active", 1, []⟩ (.node .leaf "11" ⟨"active", 1, []⟩ .leaf)) "12" ⟨"active", 1, []⟩ (.node (.node .leaf "13" ⟨"active", 1, []⟩ .leaf) "14" ⟨"active", 2, []⟩ .leaf)) "15" ⟨"active", 2, []⟩ (.node (.node (.node .leaf "16" ⟨"active", 2, []⟩ .leaf) "17" ⟨"active", 4, []⟩ (.node .leaf "18" ⟨"active", 1, []⟩ .leaf)) "19" ⟨"active", 2, []⟩ (.node (.node .leaf "2" ⟨"active", 2, []⟩ .leaf) "20" ⟨"active", 1, []⟩ .leaf))) "21" ⟨"active", 1, []⟩ (.node (.node (.node (.node .leaf "22" ⟨"active", 2, []⟩ .leaf) "23" ⟨"active", 1, []⟩ (.node .leaf "24" ⟨"active", 1, []⟩ .leaf)) "25" ⟨"active", 1, []⟩ (.node (.node .leaf "26" ⟨"active", 2, []⟩ .leaf) "27" ⟨"active", 3, []⟩ .leaf)) "28" ⟨"active", 1, []⟩ (.node (.node (.node .leaf "29" ⟨"active", 1, []⟩ .leaf) "3" ⟨"active", 1, []⟩ .leaf) "30" ⟨"active", 2, []⟩ (.node (.node .leaf "31" ⟨"active", 1, []⟩ .leaf) "32" ⟨"active", 1, []⟩ .leaf)))) "33" ⟨"active", 1, []⟩ (.node (.node (.node (.node (.node .leaf "34" ⟨"active", 1, []⟩ .leaf) "35" ⟨"active", 1, []⟩ (.node .leaf "36" ⟨"active", 2, []⟩ .leaf)) "37" ⟨"active", 1, []⟩ (.node (.node .leaf "38" ⟨"active", 1, []⟩ .leaf) "39" ⟨"active", 1, []⟩ .leaf)) "4" ⟨"active", 1, []⟩ (.node (.node (.node .leaf "40" ⟨"active", 1, []⟩ .leaf) "41" ⟨"active", 1, []⟩ (.node .leaf "42" ⟨"active", 2, []⟩ .leaf)) "43" ⟨"active", 4, []⟩ (.node (.node .leaf "44" ⟨"active", 2, []⟩ .leaf) "45" ⟨"active", 1, []⟩ .leaf))) "46" ⟨"active", 3, []⟩ (.node (.node (.node (.node .leaf "47" ⟨"active", 2, []⟩ .leaf) "48" ⟨"active", 1, []⟩ (.node .leaf "49" ⟨"active", 1, []⟩ .leaf)) "5" ⟨"active", 1, []⟩ (.node (.node .leaf "50" ⟨"active", 1, []⟩ .leaf) "51" ⟨"active", 1, []⟩ .leaf)) "52" ⟨"active", 1, []⟩ (.node (.node (.node .leaf "53" ⟨"active", 1, []⟩ .leaf) "6" ⟨"active", 2, []⟩ .leaf) "7" ⟨"active", 2, []⟩ (.node (.node .leaf "8" ⟨"active", 2, []⟩ .leaf) "9" ⟨"active", 4, []⟩ .leaf)))))⟩
+
+theorem paras_sorted : law.paras.isSorted = true := by decide +kernel
+
+def intRefs_0 : List IntParaRef := [⟨"§ 3", "4", 0⟩, ⟨"§ 8, stk. 2", "35", 0⟩, ⟨"§ 8, stk. 2", "41", 0⟩, ⟨"§ 9, stk. 1", "43", 0⟩, ⟨"§ 9, stk. 1", "13", 0⟩, ⟨"§ 9, stk. 1", "18", 0⟩, ⟨"§ 9, stk. 2", "9", 1⟩, ⟨"§ 9, stk. 3", "9", 1⟩, ⟨"§ 15, stk. 1", "14", 0⟩, ⟨"§ 17, stk. 2", "14", 0⟩, ⟨"§ 17, stk. 2", "16", 0⟩, ⟨"§ 18", "14", 0⟩, ⟨"§ 18", "16", 0⟩, ⟨"§ 19, stk. 1", "41", 0⟩, ⟨"§ 19, stk. 1", "13", 0⟩, ⟨"§ 19, stk. 1", "14", 0⟩, ⟨"§ 19, stk. 1", "17", 0⟩, ⟨"§ 19, stk. 1", "18", 0⟩, ⟨"§ 19, stk. 2", "41", 0⟩, ⟨"§ 19, stk. 2", "16", 0⟩, ⟨"§ 19, stk. 2", "18", 0⟩, ⟨"§ 22, stk. 1", "9", 2⟩, ⟨"§ 23", "21", 0⟩, ⟨"§ 23", "22", 0⟩, ⟨"§ 43, stk. 2", "43", 1⟩, ⟨"§ 46, stk. 1", "12", 0⟩, ⟨"§ 46, stk. 1", "20", 0⟩, ⟨"§ 46, stk. 1", "21", 0⟩, ⟨"§ 46, stk. 1", "22", 0⟩, ⟨"§ 46, stk. 1", "24", 0⟩, ⟨"§ 46, stk. 1", "28", 0⟩, ⟨"§ 46, stk. 1", "30", 0⟩, ⟨"§ 46, stk. 1", "31", 0⟩, ⟨"§ 46, stk. 1", "32", 0⟩, ⟨"§ 46, stk. 1", "33", 0⟩, ⟨"§ 46, stk. 1", "35", 0⟩, ⟨"§ 46, stk. 1", "36", 2⟩, ⟨"§ 46, stk. 1", "40", 0⟩, ⟨"§ 46, stk. 1", "42", 1⟩, ⟨"§ 46, stk. 1", "42", 2⟩, ⟨"§ 48", "43", 0⟩, ⟨"§ 49", "2", 2⟩, ⟨"§ 49", "3", 0⟩]
+def expectedIntFaults_0 : List ParaFault := []
+theorem int_refs_verified_0 : checkIntParaRefs law intRefs_0 = expectedIntFaults_0 := by decide +kernel
+
+end DkLaw.D.B20170127105
