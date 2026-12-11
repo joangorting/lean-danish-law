@@ -1,0 +1,6 @@
+name = "RealmPartition"
+version = "0.1.0"
+defaultTargets = ["RealmPartition"]
+
+[[lean_lib]]
+name = "RealmPartition"

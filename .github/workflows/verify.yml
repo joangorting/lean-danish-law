@@ -81,6 +81,10 @@ jobs:
             fi
           done
 
-      - name: Run parser unit tests & 9/9 Lean 4 kernel tamper controls
+      - name: Run v1.0.1 parser unit tests & 9/9 Lean 4 kernel tamper controls
         run: |
           ELAN_HOME="$HOME/.elan" python3 tests/test_tamper.py
+
+      - name: Run full v2.0.0 verification (6 Lean 4 workspaces, 723 theorems, 19 tamper controls & Python suites)
+        run: |
+          ELAN_HOME="$HOME/.elan" python3 v2_tools/run_all_v2_tests.py --ci

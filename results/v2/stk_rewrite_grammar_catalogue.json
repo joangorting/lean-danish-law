@@ -1,0 +1,1320 @@
+{
+  "bills_scanned": 10,
+  "summary": {
+    "total_rykningsklausul": 39,
+    "total_stk_shifts": 33,
+    "total_nr_shifts": 6,
+    "unclassified_rykningsklausul": 0,
+    "phase_b_missed_9_shifts_found": 9,
+    "total_repeal_and_insert": 2,
+    "total_der_bliver_continuations": 25,
+    "total_der_bliver_pairs": 26,
+    "total_efter_para_stk_indsaettes": 2,
+    "by_construct": {
+      "DER_BLIVER_STK_CONTINUATION": 25,
+      "EFTER_PARA_STK_INDSAETTES": 2,
+      "NR_SHIFT_PAIR_OG": 2,
+      "NR_SHIFT_RANGE": 2,
+      "NR_SHIFT_SINGLE": 2,
+      "PARA_REPEAL_AND_INSERT": 1,
+      "STK_SHIFT_PAIR_OG": 8,
+      "STK_SHIFT_RANGE_DASH": 14,
+      "STK_SHIFT_RANGE_TIL": 1,
+      "STK_SHIFT_SINGLE": 10,
+      "UNIT_REPEAL_AND_INSERT": 1
+    }
+  },
+  "per_bill_counts": {
+    "202612L00019": {
+      "DER_BLIVER_STK_CONTINUATION": 1,
+      "STK_SHIFT_SINGLE": 2
+    },
+    "202612L00082": {
+      "DER_BLIVER_STK_CONTINUATION": 1,
+      "STK_SHIFT_PAIR_OG": 2,
+      "STK_SHIFT_RANGE_DASH": 2,
+      "STK_SHIFT_SINGLE": 1
+    },
+    "202612L00083": {
+      "DER_BLIVER_STK_CONTINUATION": 1,
+      "STK_SHIFT_RANGE_DASH": 1
+    },
+    "202612L00089": {
+      "DER_BLIVER_STK_CONTINUATION": 4,
+      "EFTER_PARA_STK_INDSAETTES": 2,
+      "NR_SHIFT_PAIR_OG": 1,
+      "NR_SHIFT_RANGE": 1,
+      "STK_SHIFT_RANGE_DASH": 1,
+      "STK_SHIFT_RANGE_TIL": 1
+    },
+    "202612L00099": {},
+    "202612L00102": {
+      "DER_BLIVER_STK_CONTINUATION": 5,
+      "STK_SHIFT_PAIR_OG": 1,
+      "STK_SHIFT_RANGE_DASH": 2,
+      "STK_SHIFT_SINGLE": 4
+    },
+    "202612L00103": {
+      "DER_BLIVER_STK_CONTINUATION": 3,
+      "STK_SHIFT_PAIR_OG": 2,
+      "STK_SHIFT_RANGE_DASH": 1
+    },
+    "202612L00106": {
+      "DER_BLIVER_STK_CONTINUATION": 10,
+      "NR_SHIFT_PAIR_OG": 1,
+      "NR_SHIFT_SINGLE": 1,
+      "PARA_REPEAL_AND_INSERT": 1,
+      "STK_SHIFT_PAIR_OG": 3,
+      "STK_SHIFT_RANGE_DASH": 6,
+      "STK_SHIFT_SINGLE": 3,
+      "UNIT_REPEAL_AND_INSERT": 1
+    },
+    "202612L00110": {
+      "NR_SHIFT_RANGE": 1,
+      "NR_SHIFT_SINGLE": 1,
+      "STK_SHIFT_RANGE_DASH": 1
+    },
+    "202612L00111": {}
+  },
+  "rykningsklausul_entries": [
+    {
+      "bill_accn": "202612L00019",
+      "bill_section": "§ 1",
+      "nr": "2.",
+      "definition": "I § 86 indsættes efter stk. 1 som nyt stykke:",
+      "rykningsklausul": "Stk. 2 bliver herefter stk. 3.",
+      "phase_b_missed_shift": false,
+      "construct": "STK_SHIFT_SINGLE",
+      "level": "stk",
+      "old_start": 2,
+      "old_end": 2,
+      "new_start": 3,
+      "new_end": 3,
+      "delta": 1,
+      "uniform_delta": true,
+      "well_formed": true,
+      "raw": "Stk. 2 bliver herefter stk. 3."
+    },
+    {
+      "bill_accn": "202612L00019",
+      "bill_section": "§ 1",
+      "nr": "5.",
+      "definition": "I § 125 indsættes efter stk. 5 som nyt stykke:",
+      "rykningsklausul": "Stk. 6 bliver herefter stk. 7.",
+      "phase_b_missed_shift": false,
+      "construct": "STK_SHIFT_SINGLE",
+      "level": "stk",
+      "old_start": 6,
+      "old_end": 6,
+      "new_start": 7,
+      "new_end": 7,
+      "delta": 1,
+      "uniform_delta": true,
+      "well_formed": true,
+      "raw": "Stk. 6 bliver herefter stk. 7."
+    },
+    {
+      "bill_accn": "202612L00082",
+      "bill_section": "§ 1",
+      "nr": "4.",
+      "definition": "I § 13 indsættes efter stk. 1 som nyt stykke:",
+      "rykningsklausul": "Stk. 2 og 3 bliver herefter stk. 3 og 4.",
+      "phase_b_missed_shift": true,
+      "construct": "STK_SHIFT_PAIR_OG",
+      "level": "stk",
+      "old_start": 2,
+      "old_end": 3,
+      "new_start": 3,
+      "new_end": 4,
+      "explicit_pairs": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "delta": 1,
+      "uniform_delta": true,
+      "well_formed": true,
+      "raw": "Stk. 2 og 3 bliver herefter stk. 3 og 4."
+    },
+    {
+      "bill_accn": "202612L00082",
+      "bill_section": "§ 1",
+      "nr": "11.",
+      "definition": "I § 66 e indsættes efter stk. 1 som nyt stykke:",
+      "rykningsklausul": "Stk. 2-5 bliver herefter stk. 3-6.",
+      "phase_b_missed_shift": false,
+      "construct": "STK_SHIFT_RANGE_DASH",
+      "level": "stk",
+      "old_start": 2,
+      "old_end": 5,
+      "new_start": 3,
+      "new_end": 6,
+      "delta": 1,
+      "uniform_delta": true,
+      "well_formed": true,
+      "raw": "Stk. 2-5 bliver herefter stk. 3-6."
+    },
+    {
+      "bill_accn": "202612L00082",
+      "bill_section": "§ 1",
+      "nr": "12.",
+      "definition": "I § 66 n indsættes efter stk. 1 som nyt stykke:",
+      "rykningsklausul": "Stk. 2-6 bliver herefter stk. 3-7.",
+      "phase_b_missed_shift": false,
+      "construct": "STK_SHIFT_RANGE_DASH",
+      "level": "stk",
+      "old_start": 2,
+      "old_end": 6,
+      "new_start": 3,
+      "new_end": 7,
+      "delta": 1,
+      "uniform_delta": true,
+      "well_formed": true,
+      "raw": "Stk. 2-6 bliver herefter stk. 3-7."
+    },
+    {
+      "bill_accn": "202612L00082",
+      "bill_section": "§ 3",
+      "nr": "2.",
+      "definition": "I § 7 indsættes efter stk. 5 som nye stykker:",
+      "rykningsklausul": "Stk. 6 og 7 bliver herefter stk. 8 og 9.",
+      "phase_b_missed_shift": true,
+      "construct": "STK_SHIFT_PAIR_OG",
+      "level": "stk",
+      "old_start": 6,
+      "old_end": 7,
+      "new_start": 8,
+      "new_end": 9,
+      "explicit_pairs": [
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          9
+        ]
+      ],
+      "delta": 2,
+      "uniform_delta": true,
+      "well_formed": true,
+      "raw": "Stk. 6 og 7 bliver herefter stk. 8 og 9."
+    },
+    {
+      "bill_accn": "202612L00082",
+      "bill_section": "§ 3",
+      "nr": "11.",
+      "definition": "I § 18 indsættes efter stk. 1 som nyt stykke:",
+      "rykningsklausul": "Stk. 2 bliver herefter stk. 3.",
+      "phase_b_missed_shift": false,
+      "construct": "STK_SHIFT_SINGLE",
+      "level": "stk",
+      "old_start": 2,
+      "old_end": 2,
+      "new_start": 3,
+      "new_end": 3,
+      "delta": 1,
+      "uniform_delta": true,
+      "well_formed": true,
+      "raw": "Stk. 2 bliver herefter stk. 3."
+    },
+    {
+      "bill_accn": "202612L00083",
+      "bill_section": "§ 34.",
+      "nr": "3.",
+      "definition": "I § 260 indsættes efter stk. 7 som nyt stykke:",
+      "rykningsklausul": "Stk. 8-11 bliver herefter stk. 9-12.",
+      "phase_b_missed_shift": false,
+      "construct": "STK_SHIFT_RANGE_DASH",
+      "level": "stk",
+      "old_start": 8,
+      "old_end": 11,
+      "new_start": 9,
+      "new_end": 12,
+      "delta": 1,
+      "uniform_delta": true,
+      "well_formed": true,
+      "raw": "Stk. 8-11 bliver herefter stk. 9-12."
+    },
+    {
+      "bill_accn": "202612L00089",
+      "bill_section": "§ 1",
+      "nr": "6.",
+      "definition": "§ 5, stk. 6, ophæves.",
+      "rykningsklausul": "Stk. 7-11 bliver herefter stk. 6-10.",
+      "phase_b_missed_shift": false,
+      "construct": "STK_SHIFT_RANGE_DASH",
+      "level": "stk",
+      "old_start": 7,
+      "old_end": 11,
+      "new_start": 6,
+      "new_end": 10,
+      "delta": -1,
+      "uniform_delta": true,
+      "well_formed": true,
+      "raw": "Stk. 7-11 bliver herefter stk. 6-10."
+    },
+    {
+      "bill_accn": "202612L00089",
+      "bill_section": "§ 1",
+      "nr": "11.",
+      "definition": "§ 5 b, stk. 1, nr. 1, ophæves.",
+      "rykningsklausul": "Nr. 2-4 bliver herefter nr. 1-3.",
+      "phase_b_missed_shift": false,
+      "construct": "NR_SHIFT_RANGE",
+      "level": "nr",
+      "old_start": 2,
+      "old_end": 4,
+      "new_start": 1,
+      "new_end": 3,
+      "delta": -1,
+      "uniform_delta": true,
+      "well_formed": true,
+      "raw": "Nr. 2-4 bliver herefter nr. 1-3."
+    },
+    {
+      "bill_accn": "202612L00089",
+      "bill_section": "§ 1",
+      "nr": "16.",
+      "definition": "I § 7, stk. 3, indsættes efter nr. 4 som nyt nummer:",
+      "rykningsklausul": "Nr. 5 og 6 bliver herefter nr. 6 og 7.",
+      "phase_b_missed_shift": false,
+      "construct": "NR_SHIFT_PAIR_OG",
+      "level": "nr",
+      "old_start": 5,
+      "old_end": 6,
+      "new_start": 6,
+      "new_end": 7,
+      "delta": 1,
+      "uniform_delta": true,
+      "well_formed": true,
+      "raw": "Nr. 5 og 6 bliver herefter nr. 6 og 7."
+    },
+    {
+      "bill_accn": "202612L00089",
+      "bill_section": "§ 7",
+      "nr": "6.",
+      "definition": "Efter § 93, stk. 2, indsættes som nyt stykke:",
+      "rykningsklausul": "Stk. 3 til 5 bliver herefter stk. 4 til 6.",
+      "phase_b_missed_shift": true,
+      "construct": "STK_SHIFT_RANGE_TIL",
+      "level": "stk",
+      "old_start": 3,
+      "old_end": 5,
+      "new_start": 4,
+      "new_end": 6,
+      "delta": 1,
+      "uniform_delta": true,
+      "well_formed": true,
+      "raw": "Stk. 3 til 5 bliver herefter stk. 4 til 6."
+    },
+    {
+      "bill_accn": "202612L00102",
+      "bill_section": "§ 1",
+      "nr": "15.",
+      "definition": "I § 786 indsættes efter stk. 5 som nyt stykke:",
+      "rykningsklausul": "Stk. 6 bliver herefter stk. 7.",
+      "phase_b_missed_shift": false,
+      "construct": "STK_SHIFT_SINGLE",
+      "level": "stk",
+      "old_start": 6,
+      "old_end": 6,
+      "new_start": 7,
+      "new_end": 7,
+      "delta": 1,
+      "uniform_delta": true,
+      "well_formed": true,
+      "raw": "Stk. 6 bliver herefter stk. 7."
+    },
+    {
+      "bill_accn": "202612L00102",
+      "bill_section": "§ 1",
+      "nr": "17.",
+      "definition": "I § 804 indsættes efter stk. 4 som nyt stykke:",
+      "rykningsklausul": "Stk. 5 bliver herefter stk. 6.",
+      "phase_b_missed_shift": false,
+      "construct": "STK_SHIFT_SINGLE",
+      "level": "stk",
+      "old_start": 5,
+      "old_end": 5,
+      "new_start": 6,
+      "new_end": 6,
+      "delta": 1,
+      "uniform_delta": true,
+      "well_formed": true,
+      "raw": "Stk. 5 bliver herefter stk. 6."
+    },
+    {
+      "bill_accn": "202612L00102",
+      "bill_section": "§ 1",
+      "nr": "24.",
+      "definition": "I § 848 indsættes efter stk. 1 som nye stykker:",
+      "rykningsklausul": "Stk. 2 bliver herefter stk. 4.",
+      "phase_b_missed_shift": false,
+      "construct": "STK_SHIFT_SINGLE",
+      "level": "stk",
+      "old_start": 2,
+      "old_end": 2,
+      "new_start": 4,
+      "new_end": 4,
+      "delta": 2,
+      "uniform_delta": true,
+      "well_formed": true,
+      "raw": "Stk. 2 bliver herefter stk. 4."
+    },
+    {
+      "bill_accn": "202612L00102",
+      "bill_section": "§ 1",
+      "nr": "25.",
+      "definition": "I § 852 indsættes efter stk. 1 som nyt stykke:",
+      "rykningsklausul": "Stk. 2 og 3 bliver herefter stk. 3 og 4.",
+      "phase_b_missed_shift": true,
+      "construct": "STK_SHIFT_PAIR_OG",
+      "level": "stk",
+      "old_start": 2,
+      "old_end": 3,
+      "new_start": 3,
+      "new_end": 4,
+      "explicit_pairs": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "delta": 1,
+      "uniform_delta": true,
+      "well_formed": true,
+      "raw": "Stk. 2 og 3 bliver herefter stk. 3 og 4."
+    },
+    {
+      "bill_accn": "202612L00102",
+      "bill_section": "§ 1",
+      "nr": "27.",
+      "definition": "I § 854 indsættes efter stk. 1 som nyt stykke:",
+      "rykningsklausul": "Stk. 2-4 bliver herefter stk. 3-5.",
+      "phase_b_missed_shift": false,
+      "construct": "STK_SHIFT_RANGE_DASH",
+      "level": "stk",
+      "old_start": 2,
+      "old_end": 4,
+      "new_start": 3,
+      "new_end": 5,
+      "delta": 1,
+      "uniform_delta": true,
+      "well_formed": true,
+      "raw": "Stk. 2-4 bliver herefter stk. 3-5."
+    },
+    {
+      "bill_accn": "202612L00102",
+      "bill_section": "§ 2",
+      "nr": "1.",
+      "definition": "I § 50 indsættes efter stk. 2 som nyt stykke:",
+      "rykningsklausul": "Stk. 3 bliver herefter stk. 4.",
+      "phase_b_missed_shift": false,
+      "construct": "STK_SHIFT_SINGLE",
+      "level": "stk",
+      "old_start": 3,
+      "old_end": 3,
+      "new_start": 4,
+      "new_end": 4,
+      "delta": 1,
+      "uniform_delta": true,
+      "well_formed": true,
+      "raw": "Stk. 3 bliver herefter stk. 4."
+    },
+    {
+      "bill_accn": "202612L00102",
+      "bill_section": "§ 4",
+      "nr": "3.",
+      "definition": "§ 119 a, stk. 2, ophæves.",
+      "rykningsklausul": "Stk. 3-5 bliver herefter stk. 2-4.",
+      "phase_b_missed_shift": false,
+      "construct": "STK_SHIFT_RANGE_DASH",
+      "level": "stk",
+      "old_start": 3,
+      "old_end": 5,
+      "new_start": 2,
+      "new_end": 4,
+      "delta": -1,
+      "uniform_delta": true,
+      "well_formed": true,
+      "raw": "Stk. 3-5 bliver herefter stk. 2-4."
+    },
+    {
+      "bill_accn": "202612L00103",
+      "bill_section": "§ 2",
+      "nr": "7.",
+      "definition": "I § 29 a indsættes efter stk. 4 som nyt stykke:",
+      "rykningsklausul": "Stk. 5 og 6 bliver herefter stk. 6 og 7.",
+      "phase_b_missed_shift": true,
+      "construct": "STK_SHIFT_PAIR_OG",
+      "level": "stk",
+      "old_start": 5,
+      "old_end": 6,
+      "new_start": 6,
+      "new_end": 7,
+      "explicit_pairs": [
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "delta": 1,
+      "uniform_delta": true,
+      "well_formed": true,
+      "raw": "Stk. 5 og 6 bliver herefter stk. 6 og 7."
+    },
+    {
+      "bill_accn": "202612L00103",
+      "bill_section": "§ 4",
+      "nr": "4.",
+      "definition": "§ 3, stk. 2, ophæves.",
+      "rykningsklausul": "Stk. 3 og 4 bliver herefter stk. 2 og 3.",
+      "phase_b_missed_shift": true,
+      "construct": "STK_SHIFT_PAIR_OG",
+      "level": "stk",
+      "old_start": 3,
+      "old_end": 4,
+      "new_start": 2,
+      "new_end": 3,
+      "explicit_pairs": [
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "delta": -1,
+      "uniform_delta": true,
+      "well_formed": true,
+      "raw": "Stk. 3 og 4 bliver herefter stk. 2 og 3."
+    },
+    {
+      "bill_accn": "202612L00103",
+      "bill_section": "§ 4",
+      "nr": "10.",
+      "definition": "I § 5 indsættes efter stk. 2 som nyt stykke:",
+      "rykningsklausul": "Stk. 3-6 bliver herefter stk. 4-7.",
+      "phase_b_missed_shift": false,
+      "construct": "STK_SHIFT_RANGE_DASH",
+      "level": "stk",
+      "old_start": 3,
+      "old_end": 6,
+      "new_start": 4,
+      "new_end": 7,
+      "delta": 1,
+      "uniform_delta": true,
+      "well_formed": true,
+      "raw": "Stk. 3-6 bliver herefter stk. 4-7."
+    },
+    {
+      "bill_accn": "202612L00106",
+      "bill_section": "§ 1",
+      "nr": "11.",
+      "definition": "I § 13 indsættes efter stk. 4 som nye stykker:",
+      "rykningsklausul": "Stk. 5 og 6 bliver herefter stk. 7 og 8.",
+      "phase_b_missed_shift": true,
+      "construct": "STK_SHIFT_PAIR_OG",
+      "level": "stk",
+      "old_start": 5,
+      "old_end": 6,
+      "new_start": 7,
+      "new_end": 8,
+      "explicit_pairs": [
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          8
+        ]
+      ],
+      "delta": 2,
+      "uniform_delta": true,
+      "well_formed": true,
+      "raw": "Stk. 5 og 6 bliver herefter stk. 7 og 8."
+    },
+    {
+      "bill_accn": "202612L00106",
+      "bill_section": "§ 1",
+      "nr": "14.",
+      "definition": "§ 26, stk. 4, ophæves.",
+      "rykningsklausul": "Stk. 5 bliver herefter stk. 4.",
+      "phase_b_missed_shift": false,
+      "construct": "STK_SHIFT_SINGLE",
+      "level": "stk",
+      "old_start": 5,
+      "old_end": 5,
+      "new_start": 4,
+      "new_end": 4,
+      "delta": -1,
+      "uniform_delta": true,
+      "well_formed": true,
+      "raw": "Stk. 5 bliver herefter stk. 4."
+    },
+    {
+      "bill_accn": "202612L00106",
+      "bill_section": "§ 1",
+      "nr": "27.",
+      "definition": "§ 72, stk. 1 og 2, ophæves.",
+      "rykningsklausul": "Stk. 3 og 4 bliver herefter stk. 1 og 2.",
+      "phase_b_missed_shift": true,
+      "construct": "STK_SHIFT_PAIR_OG",
+      "level": "stk",
+      "old_start": 3,
+      "old_end": 4,
+      "new_start": 1,
+      "new_end": 2,
+      "explicit_pairs": [
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "delta": -2,
+      "uniform_delta": true,
+      "well_formed": true,
+      "raw": "Stk. 3 og 4 bliver herefter stk. 1 og 2."
+    },
+    {
+      "bill_accn": "202612L00106",
+      "bill_section": "§ 1",
+      "nr": "29.",
+      "definition": "§ 75, stk. 1, nr. 5, ophæves.",
+      "rykningsklausul": "Nr. 6 bliver herefter nr. 5.",
+      "phase_b_missed_shift": false,
+      "construct": "NR_SHIFT_SINGLE",
+      "level": "nr",
+      "old_start": 6,
+      "old_end": 6,
+      "new_start": 5,
+      "new_end": 5,
+      "delta": -1,
+      "uniform_delta": true,
+      "well_formed": true,
+      "raw": "Nr. 6 bliver herefter nr. 5."
+    },
+    {
+      "bill_accn": "202612L00106",
+      "bill_section": "§ 1",
+      "nr": "60.",
+      "definition": "§ 160, stk. 8 og 9, ophæves.",
+      "rykningsklausul": "Stk. 10 bliver herefter stk. 8.",
+      "phase_b_missed_shift": false,
+      "construct": "STK_SHIFT_SINGLE",
+      "level": "stk",
+      "old_start": 10,
+      "old_end": 10,
+      "new_start": 8,
+      "new_end": 8,
+      "delta": -2,
+      "uniform_delta": true,
+      "well_formed": true,
+      "raw": "Stk. 10 bliver herefter stk. 8."
+    },
+    {
+      "bill_accn": "202612L00106",
+      "bill_section": "§ 2",
+      "nr": "2.",
+      "definition": "§ 1, stk. 7, ophæves.",
+      "rykningsklausul": "Stk. 8-19 bliver herefter stk. 7-18.",
+      "phase_b_missed_shift": false,
+      "construct": "STK_SHIFT_RANGE_DASH",
+      "level": "stk",
+      "old_start": 8,
+      "old_end": 19,
+      "new_start": 7,
+      "new_end": 18,
+      "delta": -1,
+      "uniform_delta": true,
+      "well_formed": true,
+      "raw": "Stk. 8-19 bliver herefter stk. 7-18."
+    },
+    {
+      "bill_accn": "202612L00106",
+      "bill_section": "§ 2",
+      "nr": "12.",
+      "definition": "I § 124 a indsættes efter stk. 1 som nyt stykke:",
+      "rykningsklausul": "Stk. 2-4 bliver herefter stk. 3-5.",
+      "phase_b_missed_shift": false,
+      "construct": "STK_SHIFT_RANGE_DASH",
+      "level": "stk",
+      "old_start": 2,
+      "old_end": 4,
+      "new_start": 3,
+      "new_end": 5,
+      "delta": 1,
+      "uniform_delta": true,
+      "well_formed": true,
+      "raw": "Stk. 2-4 bliver herefter stk. 3-5."
+    },
+    {
+      "bill_accn": "202612L00106",
+      "bill_section": "§ 2",
+      "nr": "17.",
+      "definition": "§ 199, stk. 4 og 5, ophæves.",
+      "rykningsklausul": "Stk. 6-13 bliver herefter stk. 4-11.",
+      "phase_b_missed_shift": false,
+      "construct": "STK_SHIFT_RANGE_DASH",
+      "level": "stk",
+      "old_start": 6,
+      "old_end": 13,
+      "new_start": 4,
+      "new_end": 11,
+      "delta": -2,
+      "uniform_delta": true,
+      "well_formed": true,
+      "raw": "Stk. 6-13 bliver herefter stk. 4-11."
+    },
+    {
+      "bill_accn": "202612L00106",
+      "bill_section": "§ 2",
+      "nr": "22.",
+      "definition": "I § 354, stk. 6, indsættes efter nr. 48 som nyt nummer:",
+      "rykningsklausul": "Nr. 49 og 50 bliver herefter nr. 50 og 51.",
+      "phase_b_missed_shift": false,
+      "construct": "NR_SHIFT_PAIR_OG",
+      "level": "nr",
+      "old_start": 49,
+      "old_end": 50,
+      "new_start": 50,
+      "new_end": 51,
+      "delta": 1,
+      "uniform_delta": true,
+      "well_formed": true,
+      "raw": "Nr. 49 og 50 bliver herefter nr. 50 og 51."
+    },
+    {
+      "bill_accn": "202612L00106",
+      "bill_section": "§ 2",
+      "nr": "23.",
+      "definition": "I § 354 indsættes efter stk. 15 som nyt stykke:",
+      "rykningsklausul": "Stk. 16 bliver herefter stk. 17.",
+      "phase_b_missed_shift": false,
+      "construct": "STK_SHIFT_SINGLE",
+      "level": "stk",
+      "old_start": 16,
+      "old_end": 16,
+      "new_start": 17,
+      "new_end": 17,
+      "delta": 1,
+      "uniform_delta": true,
+      "well_formed": true,
+      "raw": "Stk. 16 bliver herefter stk. 17."
+    },
+    {
+      "bill_accn": "202612L00106",
+      "bill_section": "§ 3",
+      "nr": "6.",
+      "definition": "§ 193, stk. 5 og 6, ophæves.",
+      "rykningsklausul": "Stk. 7-14 bliver herefter stk. 5-12.",
+      "phase_b_missed_shift": false,
+      "construct": "STK_SHIFT_RANGE_DASH",
+      "level": "stk",
+      "old_start": 7,
+      "old_end": 14,
+      "new_start": 5,
+      "new_end": 12,
+      "delta": -2,
+      "uniform_delta": true,
+      "well_formed": true,
+      "raw": "Stk. 7-14 bliver herefter stk. 5-12."
+    },
+    {
+      "bill_accn": "202612L00106",
+      "bill_section": "§ 4",
+      "nr": "27.",
+      "definition": "§ 8 a, stk. 4, ophæves.",
+      "rykningsklausul": "Stk. 5-7 bliver herefter stk. 4-6.",
+      "phase_b_missed_shift": false,
+      "construct": "STK_SHIFT_RANGE_DASH",
+      "level": "stk",
+      "old_start": 5,
+      "old_end": 7,
+      "new_start": 4,
+      "new_end": 6,
+      "delta": -1,
+      "uniform_delta": true,
+      "well_formed": true,
+      "raw": "Stk. 5-7 bliver herefter stk. 4-6."
+    },
+    {
+      "bill_accn": "202612L00106",
+      "bill_section": "§ 4",
+      "nr": "46.",
+      "definition": "§ 12, stk. 2-5, ophæves.",
+      "rykningsklausul": "Stk. 6 og 7 bliver herefter stk. 2 og 3.",
+      "phase_b_missed_shift": true,
+      "construct": "STK_SHIFT_PAIR_OG",
+      "level": "stk",
+      "old_start": 6,
+      "old_end": 7,
+      "new_start": 2,
+      "new_end": 3,
+      "explicit_pairs": [
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          3
+        ]
+      ],
+      "delta": -4,
+      "uniform_delta": true,
+      "well_formed": true,
+      "raw": "Stk. 6 og 7 bliver herefter stk. 2 og 3."
+    },
+    {
+      "bill_accn": "202612L00106",
+      "bill_section": "§ 4",
+      "nr": "51.",
+      "definition": "I § 13 indsættes efter stk. 3 som nyt stykke:",
+      "rykningsklausul": "Stk. 4-9 bliver herefter stk. 5-10.",
+      "phase_b_missed_shift": false,
+      "construct": "STK_SHIFT_RANGE_DASH",
+      "level": "stk",
+      "old_start": 4,
+      "old_end": 9,
+      "new_start": 5,
+      "new_end": 10,
+      "delta": 1,
+      "uniform_delta": true,
+      "well_formed": true,
+      "raw": "Stk. 4-9 bliver herefter stk. 5-10."
+    },
+    {
+      "bill_accn": "202612L00110",
+      "bill_section": "§ 1",
+      "nr": "2.",
+      "definition": "I § 21 indsættes efter stk. 1 som nyt stykke:",
+      "rykningsklausul": "Stk. 2-8 bliver herefter stk. 3-9.",
+      "phase_b_missed_shift": false,
+      "construct": "STK_SHIFT_RANGE_DASH",
+      "level": "stk",
+      "old_start": 2,
+      "old_end": 8,
+      "new_start": 3,
+      "new_end": 9,
+      "delta": 1,
+      "uniform_delta": true,
+      "well_formed": true,
+      "raw": "Stk. 2-8 bliver herefter stk. 3-9."
+    },
+    {
+      "bill_accn": "202612L00110",
+      "bill_section": "§ 2",
+      "nr": "2.",
+      "definition": "I § 53 a, stk. 1, indsættes efter nr. 5 som nyt nummer:",
+      "rykningsklausul": "Nr. 6-10 bliver herefter nr. 7-11.",
+      "phase_b_missed_shift": false,
+      "construct": "NR_SHIFT_RANGE",
+      "level": "nr",
+      "old_start": 6,
+      "old_end": 10,
+      "new_start": 7,
+      "new_end": 11,
+      "delta": 1,
+      "uniform_delta": true,
+      "well_formed": true,
+      "raw": "Nr. 6-10 bliver herefter nr. 7-11."
+    },
+    {
+      "bill_accn": "202612L00110",
+      "bill_section": "§ 2",
+      "nr": "7.",
+      "definition": "I § 56, stk. 4, indsættes efter nr. 4 som nyt nr. 5:",
+      "rykningsklausul": "Nr. 5 bliver herefter nr. 6.",
+      "phase_b_missed_shift": false,
+      "construct": "NR_SHIFT_SINGLE",
+      "level": "nr",
+      "old_start": 5,
+      "old_end": 5,
+      "new_start": 6,
+      "new_end": 6,
+      "delta": 1,
+      "uniform_delta": true,
+      "well_formed": true,
+      "raw": "Nr. 5 bliver herefter nr. 6."
+    }
+  ],
+  "repeal_and_insert_entries": [
+    {
+      "bill_accn": "202612L00106",
+      "bill_section": "§ 2",
+      "nr": "21.",
+      "construct": "UNIT_REPEAL_AND_INSERT",
+      "definition": "Afsnit IX a ophæves, og i stedet indsættes:",
+      "inserted_paragrafer": [
+        "§ 331."
+      ]
+    },
+    {
+      "bill_accn": "202612L00106",
+      "bill_section": "§ 4",
+      "nr": "61.",
+      "construct": "PARA_REPEAL_AND_INSERT",
+      "definition": "§§ 15 a og 15 b ophæves og i stedet indsættes:",
+      "inserted_paragrafer": [
+        "§ 15 a.",
+        "§ 15 b.",
+        "§ 15 c.",
+        "§ 15 d.",
+        "§ 15 e.",
+        "§ 15 f.",
+        "§ 15 g.",
+        "§ 15 h."
+      ]
+    }
+  ],
+  "continuation_entries": [
+    {
+      "bill_accn": "202612L00019",
+      "bill_section": "§ 1",
+      "nr": "3.",
+      "construct": "DER_BLIVER_STK_CONTINUATION",
+      "old_spec": "2",
+      "new_spec": "3",
+      "pairs": [
+        [
+          2,
+          3
+        ]
+      ],
+      "uses_til": false,
+      "definition": "I § 86, stk. 2, der bliver stk. 3, indsættes efter »fastsætter bestemmelser om«: »særtransporter, herunder«."
+    },
+    {
+      "bill_accn": "202612L00082",
+      "bill_section": "§ 3",
+      "nr": "3.",
+      "construct": "DER_BLIVER_STK_CONTINUATION",
+      "old_spec": "7",
+      "new_spec": "9",
+      "pairs": [
+        [
+          7,
+          9
+        ]
+      ],
+      "uses_til": false,
+      "definition": "I § 7, stk. 7, der bliver stk. 9, ændres »stk. 1-6« til: »stk. 1-5 og 8«."
+    },
+    {
+      "bill_accn": "202612L00083",
+      "bill_section": "§ 34.",
+      "nr": "4.",
+      "construct": "DER_BLIVER_STK_CONTINUATION",
+      "old_spec": "8",
+      "new_spec": "9",
+      "pairs": [
+        [
+          8,
+          9
+        ]
+      ],
+      "uses_til": false,
+      "definition": "I § 260, stk. 8, der bliver stk. 9, ændres »stk. 6 og 7« til: » stk. 6-8«."
+    },
+    {
+      "bill_accn": "202612L00089",
+      "bill_section": "§ 1",
+      "nr": "7.",
+      "construct": "DER_BLIVER_STK_CONTINUATION",
+      "old_spec": "7",
+      "new_spec": "6",
+      "pairs": [
+        [
+          7,
+          6
+        ]
+      ],
+      "uses_til": false,
+      "definition": "I § 5, stk. 7, der bliver stk. 6, ændres »stk. 1, 8 og 9« til: »stk. 1, 7 og 8«."
+    },
+    {
+      "bill_accn": "202612L00089",
+      "bill_section": "§ 1",
+      "nr": "8.",
+      "construct": "DER_BLIVER_STK_CONTINUATION",
+      "old_spec": "8",
+      "new_spec": "7",
+      "pairs": [
+        [
+          8,
+          7
+        ]
+      ],
+      "uses_til": false,
+      "definition": "I § 5, stk. 8, 1. pkt., der bliver stk. 7, 1. pkt., ændres »og 7« til: »og 6«, og i 2. pkt. ændres »stk. 9« til: »stk. 8«."
+    },
+    {
+      "bill_accn": "202612L00089",
+      "bill_section": "§ 1",
+      "nr": "9.",
+      "construct": "DER_BLIVER_STK_CONTINUATION",
+      "old_spec": "11",
+      "new_spec": "10",
+      "pairs": [
+        [
+          11,
+          10
+        ]
+      ],
+      "uses_til": false,
+      "definition": "Efter § 5, stk. 11, der bliver stk. 10, indsættes som nyt stykke :"
+    },
+    {
+      "bill_accn": "202612L00089",
+      "bill_section": "§ 7",
+      "nr": "7.",
+      "construct": "DER_BLIVER_STK_CONTINUATION",
+      "old_spec": "5",
+      "new_spec": "6",
+      "pairs": [
+        [
+          5,
+          6
+        ]
+      ],
+      "uses_til": false,
+      "definition": "I § 93, stk. 5, der bliver stk. 6, ændres »stk. 3« til: »stk. 4«."
+    },
+    {
+      "bill_accn": "202612L00102",
+      "bill_section": "§ 1",
+      "nr": "28.",
+      "construct": "DER_BLIVER_STK_CONTINUATION",
+      "old_spec": "2",
+      "new_spec": "3",
+      "pairs": [
+        [
+          2,
+          3
+        ]
+      ],
+      "uses_til": false,
+      "definition": "I § 854, stk. 2, der bliver stk. 3, ændres »tiltaltes forhold gør det nødvendigt for at forebygge undvigelse« til: »politiet vurderer, at transport eller bevogtning af den tiltalte i forbindelse med retsmødet indebærer risiko for undvigelse eller angreb rettet mod den tiltalte, politiet eller Danmarks Fængsler«."
+    },
+    {
+      "bill_accn": "202612L00102",
+      "bill_section": "§ 1",
+      "nr": "29.",
+      "construct": "DER_BLIVER_STK_CONTINUATION",
+      "old_spec": "4",
+      "new_spec": "5",
+      "pairs": [
+        [
+          4,
+          5
+        ]
+      ],
+      "uses_til": false,
+      "definition": "I § 854, stk. 4, der bliver stk. 5, ændres »Har retten givet tilladelse som nævnt i stk. 1 eller truffet bestemmelse i medfør af stk. 2« til: »Deltager tiltalte ved anvendelse af telekommunikation med billede, jf. stk. 1-3«."
+    },
+    {
+      "bill_accn": "202612L00102",
+      "bill_section": "§ 4",
+      "nr": "4.",
+      "construct": "DER_BLIVER_STK_CONTINUATION",
+      "old_spec": "3",
+      "new_spec": "2",
+      "pairs": [
+        [
+          3,
+          2
+        ]
+      ],
+      "uses_til": true,
+      "definition": "I § 119 a, stk. 3, der bliver til stk. 2, udgår » og 2«."
+    },
+    {
+      "bill_accn": "202612L00102",
+      "bill_section": "§ 4",
+      "nr": "5.",
+      "construct": "DER_BLIVER_STK_CONTINUATION",
+      "old_spec": "4",
+      "new_spec": "3",
+      "pairs": [
+        [
+          4,
+          3
+        ]
+      ],
+      "uses_til": false,
+      "definition": "§ 119 a, stk. 4, 2. pkt., der bliver stk. 3, 2. pkt., ophæves."
+    },
+    {
+      "bill_accn": "202612L00102",
+      "bill_section": "§ 4",
+      "nr": "6.",
+      "construct": "DER_BLIVER_STK_CONTINUATION",
+      "old_spec": "5",
+      "new_spec": "4",
+      "pairs": [
+        [
+          5,
+          4
+        ]
+      ],
+      "uses_til": true,
+      "definition": "I § 119 a, stk. 5, der bliver til stk. 4, ændres »stk. 1, 2 og 4« til: »stk. 1 og 3«."
+    },
+    {
+      "bill_accn": "202612L00103",
+      "bill_section": "§ 2",
+      "nr": "8.",
+      "construct": "DER_BLIVER_STK_CONTINUATION",
+      "old_spec": "5",
+      "new_spec": "6",
+      "pairs": [
+        [
+          5,
+          6
+        ]
+      ],
+      "uses_til": false,
+      "definition": "§ 29 a, stk. 5, der bliver stk. 6, affattes således:"
+    },
+    {
+      "bill_accn": "202612L00103",
+      "bill_section": "§ 2",
+      "nr": "9.",
+      "construct": "DER_BLIVER_STK_CONTINUATION",
+      "old_spec": "6",
+      "new_spec": "7",
+      "pairs": [
+        [
+          6,
+          7
+        ]
+      ],
+      "uses_til": true,
+      "definition": "I § 29 a, stk. 6, 2. pkt. der bliver til stk. 7, 2. pkt., ændres »stk. 5« til: »stk. 6«."
+    },
+    {
+      "bill_accn": "202612L00103",
+      "bill_section": "§ 4",
+      "nr": "6.",
+      "construct": "DER_BLIVER_STK_CONTINUATION",
+      "old_spec": "4",
+      "new_spec": "3",
+      "pairs": [
+        [
+          4,
+          3
+        ]
+      ],
+      "uses_til": false,
+      "definition": "I § 3, stk. 4, 1. pkt., der bliver stk. 3, 2. pkt., udgår »alvorlige og«."
+    },
+    {
+      "bill_accn": "202612L00106",
+      "bill_section": "§ 1",
+      "nr": "28.",
+      "construct": "DER_BLIVER_STK_CONTINUATION",
+      "old_spec": "4",
+      "new_spec": "2",
+      "pairs": [
+        [
+          4,
+          2
+        ]
+      ],
+      "uses_til": false,
+      "definition": "I § 72, stk. 4, der bliver stk. 2, ændres »stk. 3« til: »stk. 1«."
+    },
+    {
+      "bill_accn": "202612L00106",
+      "bill_section": "§ 2",
+      "nr": "18.",
+      "construct": "DER_BLIVER_STK_CONTINUATION",
+      "old_spec": "13",
+      "new_spec": "11",
+      "pairs": [
+        [
+          13,
+          11
+        ]
+      ],
+      "uses_til": false,
+      "definition": "§ 199, stk. 13, der bliver stk. 11, ophæves."
+    },
+    {
+      "bill_accn": "202612L00106",
+      "bill_section": "§ 3",
+      "nr": "7.",
+      "construct": "DER_BLIVER_STK_CONTINUATION",
+      "old_spec": "14",
+      "new_spec": "12",
+      "pairs": [
+        [
+          14,
+          12
+        ]
+      ],
+      "uses_til": false,
+      "definition": "§ 193, stk. 14, der bliver stk. 12, ophæves."
+    },
+    {
+      "bill_accn": "202612L00106",
+      "bill_section": "§ 4",
+      "nr": "28.",
+      "construct": "DER_BLIVER_STK_CONTINUATION",
+      "old_spec": "5",
+      "new_spec": "4",
+      "pairs": [
+        [
+          5,
+          4
+        ]
+      ],
+      "uses_til": false,
+      "definition": "I § 8 a, stk. 5, der bliver stk. 4, ændres »boligkredit« til: »boligkreditaftaler«."
+    },
+    {
+      "bill_accn": "202612L00106",
+      "bill_section": "§ 4",
+      "nr": "29.",
+      "construct": "DER_BLIVER_STK_CONTINUATION",
+      "old_spec": "6",
+      "new_spec": "5",
+      "pairs": [
+        [
+          6,
+          5
+        ]
+      ],
+      "uses_til": false,
+      "definition": "I § 8 a, stk. 6, der bliver stk. 5, ændres »et ejendomskreditselskab« til: »en boligkreditgiver og en boligkreditformidler«."
+    },
+    {
+      "bill_accn": "202612L00106",
+      "bill_section": "§ 4",
+      "nr": "30.",
+      "construct": "DER_BLIVER_STK_CONTINUATION",
+      "old_spec": "7",
+      "new_spec": "6",
+      "pairs": [
+        [
+          7,
+          6
+        ]
+      ],
+      "uses_til": false,
+      "definition": "I § 8 a, stk. 7, der bliver stk. 6, ændres »ejendomskreditselskabers« til: »en boligkreditgivers«."
+    },
+    {
+      "bill_accn": "202612L00106",
+      "bill_section": "§ 4",
+      "nr": "47.",
+      "construct": "DER_BLIVER_STK_CONTINUATION",
+      "old_spec": "7",
+      "new_spec": "3",
+      "pairs": [
+        [
+          7,
+          3
+        ]
+      ],
+      "uses_til": false,
+      "definition": "§ 12, stk. 7, der bliver stk. 3 , affattes således:"
+    },
+    {
+      "bill_accn": "202612L00106",
+      "bill_section": "§ 4",
+      "nr": "52.",
+      "construct": "DER_BLIVER_STK_CONTINUATION",
+      "old_spec": "6",
+      "new_spec": "7",
+      "pairs": [
+        [
+          6,
+          7
+        ]
+      ],
+      "uses_til": false,
+      "definition": "I § 13, stk. 6, nr. 2, 5, 6 og 10, der bliver stk. 7, nr. 2, 5, 6 og 10, ændres »jf. dog stk. 9« til: »jf. dog stk. 10«."
+    },
+    {
+      "bill_accn": "202612L00106",
+      "bill_section": "§ 4",
+      "nr": "53.",
+      "construct": "DER_BLIVER_STK_CONTINUATION",
+      "old_spec": "6",
+      "new_spec": "7",
+      "pairs": [
+        [
+          6,
+          7
+        ]
+      ],
+      "uses_til": false,
+      "definition": "I § 13, stk. 6, der bliver stk. 7, indsættes som nr. 12 og 13:"
+    },
+    {
+      "bill_accn": "202612L00106",
+      "bill_section": "§ 4",
+      "nr": "54.",
+      "construct": "DER_BLIVER_STK_CONTINUATION",
+      "old_spec": "7 og 9",
+      "new_spec": "8 og 10",
+      "pairs": [
+        [
+          7,
+          8
+        ],
+        [
+          9,
+          10
+        ]
+      ],
+      "uses_til": false,
+      "definition": "I § 13, stk. 7 og 9, der bliver stk. 8 og 10, ændres »jf. stk. 6« til: »jf. stk. 7«."
+    }
+  ],
+  "efter_para_stk_entries": [
+    {
+      "bill_accn": "202612L00089",
+      "bill_section": "§ 1",
+      "nr": "9.",
+      "construct": "EFTER_PARA_STK_INDSAETTES",
+      "para": "5",
+      "after_stk": 11,
+      "becomes_stk": 10,
+      "definition": "Efter § 5, stk. 11, der bliver stk. 10, indsættes som nyt stykke :"
+    },
+    {
+      "bill_accn": "202612L00089",
+      "bill_section": "§ 7",
+      "nr": "6.",
+      "construct": "EFTER_PARA_STK_INDSAETTES",
+      "para": "93",
+      "after_stk": 2,
+      "becomes_stk": null,
+      "definition": "Efter § 93, stk. 2, indsættes som nyt stykke:"
+    }
+  ]
+}

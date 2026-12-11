@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Dokument id="id609c9398-4b8a-44e4-aa12-4bf387ccda46" SchemaLocation="http://www.retsinformation.dk/offentlig/xml/schemas/2016/09/26/BEKH.Retsinfo.LexDania_2.1.xsd">
+  <Meta id="id401ba7e5-f9cb-46d7-8e5f-971eaaf6dece">
+    <DocumentType>BEK H#LOKDOK04</DocumentType>
+    <Rank>B</Rank>
+    <AccessionNumber>B20170101505</AccessionNumber>
+    <DocumentId>AE002469</DocumentId>
+    <UniqueDocumentId>192519</UniqueDocumentId>
+    <DocumentTitle>Bekendtgørelse om satsreguleringsprocenten, tilpasningsprocenten og satstilpasningsprocenten samt puljebeløbet for finansåret 2018</DocumentTitle>
+    <Year>2017</Year>
+    <DiesSigni>2017-08-25</DiesSigni>
+    <DateOfSubmit id="submit_1" />
+    <StartDate REFid="submit_1">2017-08-31</StartDate>
+    <EndDate REFid="submit_1">2020-03-20</EndDate>
+    <Status>Valid</Status>
+    <Number>1015</Number>
+    <AnnouncedIn>Lovtidende A</AnnouncedIn>
+    <DiesEdicti>2017-08-31</DiesEdicti>
+    <Concerns id="concerns_1" />
+    <Ref_Accn REFid="concerns_1">A20200023729</Ref_Accn>
+    <Ref_Af REFid="concerns_1">2020-02-27</Ref_Af>
+    <Ref_Text REFid="concerns_1">Bekendtgørelse af lov om en satsreguleringsprocent</Ref_Text>
+    <Republished>Nej</Republished>
+    <Sign id="sign" />
+    <Signature REFid="sign">Kristian Jensen</Signature>
+    <Sub-Sign id="subsign" />
+    <Signature REFid="subsign">Anders Borup Christensen</Signature>
+    <PlaceOfSignature>Finansministeriet</PlaceOfSignature>
+    <JournalNumber>Finansmin., j.nr. 17/01259-2</JournalNumber>
+    <Ministry>Finansministeriet</Ministry>
+  </Meta>
+  <TitelGruppe id="idc9be5324-78d3-406e-8af9-978595f7003e">
+    <Titel id="id161bc4a4-bb63-417e-aa42-283a834dc6af">
+      <Linea>
+        <Char>Bekendtgørelse om satsreguleringsprocenten, tilpasningsprocenten og satstilpasningsprocenten samt puljebeløbet for finansåret 2018</Char>
+      </Linea>
+    </Titel>
+  </TitelGruppe>
+  <DokumentIndhold id="id7ea1d89c-d05f-4588-b2df-526ebacab998">
+    <Indledning id="id0cc36aaa-5a38-4e8b-bee7-1a5d07dc1f66">
+      <Exitus>
+        <Linea>
+          <Char>I medfør af § 6 i lov nr. 373 af 28. maj 2003 om en satsreguleringsprocent fastsættes i overensstemmelse med bekendtgørelse nr. 1014 af 25. august 2017 om beregning af satsreguleringsprocenten m.v.:</Char>
+        </Linea>
+      </Exitus>
+    </Indledning>
+    <Afsnit id="ida34ce999-173a-4415-bf11-0873e8858164" localId="1">
+      <Kapitel id="id0f55034b-ef83-4c9a-bc91-edb0ef468e07" localId="1">
+        <ParagrafGruppe>
+          <Paragraf id="id54a369a2-a5ee-4e78-b0f1-0398a7526dd4" localId="1">
+            <Explicatus>§ 1.</Explicatus>
+            <Stk id="id7508d5d2-f17f-4dca-a4fd-d730d958e879">
+              <Exitus>
+                <Linea>
+                  <Char>Satsreguleringsprocenten for finansåret 2018 udgør 2,0, jf. § 2 i lov om en satsreguleringsprocent.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="idf2f1f202-9b90-460b-9e6c-d10b3cb0e560" localId="2">
+            <Explicatus>§ 2.</Explicatus>
+            <Stk id="idda5e2d8a-300c-4b0c-acda-cb4cb94c5c19">
+              <Exitus>
+                <Linea>
+                  <Char>Tilpasningsprocenten for finansåret 2018 udgør 0,2, jf. § 3 i lov om en satsreguleringsprocent.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id4c2bd9a3-d902-4a9c-b8b5-947d7769e4c4" localId="3">
+            <Explicatus>§ 3.</Explicatus>
+            <Stk id="id871ebdbe-0f67-441e-85c4-5dd3e29a3a2a">
+              <Exitus>
+                <Linea>
+                  <Char>Satstilpasningsprocenten for finansåret 2018 udgør 0,0, jf. § 4 i lov om en satsreguleringsprocent.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="ide7843d02-ee92-4289-9c3f-2e5d315e9e36" localId="4">
+            <Explicatus>§ 4.</Explicatus>
+            <Stk id="id315f2727-c855-483f-9a2e-50da867de207">
+              <Exitus>
+                <Linea>
+                  <Char>Puljebeløbet udgør 517,6 mio. kr. i finansåret 2018, jf. § 5 i lov om en satsreguleringsprocent.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id9ca3ebd9-933e-468e-8284-3db615691fe8" localId="5">
+            <Explicatus>§ 5.</Explicatus>
+            <Stk id="idfe122892-dc86-48f3-8ced-1918e8eea4fa">
+              <Exitus>
+                <Linea>
+                  <Char>Bekendtgørelsen træder i kraft den 31. august 2017.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+      </Kapitel>
+    </Afsnit>
+  </DokumentIndhold>
+  <UnderskriftGruppe id="iddcd760c6-5a69-41c7-8ac6-8c46ec374e92">
+    <UnderskriftStedDato id="id2cd74b44-113c-4761-a93f-4be40cd1014e" />
+    <Underskriver id="id1b6ba0b8-f978-444a-8656-93503f8eb2cb" />
+  </UnderskriftGruppe>
+</Dokument>

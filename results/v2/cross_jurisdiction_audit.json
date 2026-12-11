@@ -1,0 +1,1659 @@
+{
+  "generated_utc": "2026-12-11T09:37:49Z",
+  "reconciliation_vs_track4_2839": {
+    "track4_audit_cross_territorial_total": 2839,
+    "both_flagged_core_overlap": 2620,
+    "minus_track4_false_positives_DK_acts_mentioning_GL_FO": 219,
+    "minus_track4_false_positive_source_instruments": 31,
+    "plus_newly_caught_hidden_GL_FO_and_GL_FO_cross_citations": 86,
+    "plus_newly_caught_edges": 17,
+    "our_formal_partition_cross_jurisdiction_total": 2706,
+    "identity_check": "2839 - 219 + 86 == 2706",
+    "exact_match": true,
+    "breakdown_by_realm_pair": {
+      "DK->FO": 9,
+      "DK->GL": 21,
+      "FO->DK": 1927,
+      "GL->DK": 735,
+      "GL->FO": 14
+    },
+    "cross_realm_taxonomy": {
+      "explicit_cross_realm_references_total": 68,
+      "explicit_cross_realm_by_category": {
+        "constitutional_realm_wide": 36,
+        "explicit_law_number_date": 6,
+        "explicit_territorial_qualifier": 23,
+        "substantive_cross_border_incorporation": 3
+      },
+      "homonymy_collisions_total": 2638,
+      "homonymy_by_realm_pair": {
+        "DK->FO": 3,
+        "FO->DK": 1915,
+        "GL->DK": 706,
+        "GL->FO": 14
+      }
+    },
+    "disposition": {
+      "explicit_cross_realm_preserved_in_all_realms_excluded_from_intra_realm": 68,
+      "resolved_to_same_jurisdiction_target": 858,
+      "resolved_target_para_exists_count": 807,
+      "resolved_target_para_exists_pct": 94.06,
+      "recovered_internal_self_ref_no_external_edge": 10,
+      "dropped_no_same_jurisdiction_target_in_corpus": 1770,
+      "remaining_homonymy_edges_in_decontaminated_all_realms": 0,
+      "remaining_cross_jurisdiction_edges_in_strict_disjoint": 0
+    },
+    "track4_false_positives_restored_to_DK": [
+      {
+        "accn": "B20130165805",
+        "shortName": "BEK nr 1658 af 27/12/2013",
+        "title": "Bekendtgørelse om adgang til kommunale og regionale sundhedsydelser, der ikke er sygehusbehandling, til personer fra andre EU/EØS-lande, Færøerne og Grønland",
+        "our_jurisdiction": "DK",
+        "our_ruleId": "R0_DEFAULT_DK",
+        "citations_restored_to_DK": 31
+      },
+      {
+        "accn": "B20260002605",
+        "shortName": "BEK nr 26 af 09/01/2026",
+        "title": "Bekendtgørelse om arbejdsløshedsforsikring ved arbejde m.v. inden for EØS, Færøerne og i det øvrige udland",
+        "our_jurisdiction": "DK",
+        "our_ruleId": "R0_DEFAULT_DK",
+        "citations_restored_to_DK": 29
+      },
+      {
+        "accn": "B20200066005",
+        "shortName": "BEK nr 660 af 13/05/2020",
+        "title": "Bekendtgørelse om optagelse på valglisten til Europa-Parlamentsvalg og visse folkeafstemninger af personer, der har valgret uanset ophold i et land uden for riget, der ikke er medlem af Den Europæiske Union (tredjeland), på Færøerne eller i Grønland",
+        "our_jurisdiction": "DK",
+        "our_ruleId": "R0_DEFAULT_DK",
+        "citations_restored_to_DK": 23
+      },
+      {
+        "accn": "B20250086205",
+        "shortName": "BEK nr 862 af 19/06/2025",
+        "title": "Bekendtgørelse om døgnophold i tilbud i Danmark og Grønland",
+        "our_jurisdiction": "DK",
+        "our_ruleId": "R0_DEFAULT_DK",
+        "citations_restored_to_DK": 13
+      },
+      {
+        "accn": "B20260052805",
+        "shortName": "BEK nr 528 af 15/06/2026",
+        "title": "Bekendtgørelse om ret til efterløn for medlemmer, der har haft forsikrings- eller beskæftigelsesperioder i udlandet, i Grønland eller på Færøerne",
+        "our_jurisdiction": "DK",
+        "our_ruleId": "R0_DEFAULT_DK",
+        "citations_restored_to_DK": 13
+      },
+      {
+        "accn": "B20240015905",
+        "shortName": "BEK nr 159 af 14/02/2024",
+        "title": "Bekendtgørelse om optagelse på folketingsvalglisten af personer, der er ansat i den danske stat og beordret til tjeneste uden for riget, og som er folkeregistreret på Færøerne eller bopælsregistreret i Grønland",
+        "our_jurisdiction": "DK",
+        "our_ruleId": "R0_DEFAULT_DK",
+        "citations_restored_to_DK": 12
+      },
+      {
+        "accn": "B20250086305",
+        "shortName": "BEK nr 863 af 19/06/2025",
+        "title": "Bekendtgørelse om døgnophold i tilbud i Danmark eller på Færøerne",
+        "our_jurisdiction": "DK",
+        "our_ruleId": "R0_DEFAULT_DK",
+        "citations_restored_to_DK": 12
+      },
+      {
+        "accn": "B20240060805",
+        "shortName": "BEK nr 608 af 07/06/2024",
+        "title": "Bekendtgørelse om døgnophold i tilbud i Danmark som led i gennemførelsen af en varetægtsfængsling eller fuldbyrdelsen af en dom afsagt af Retten på Færøerne, eller af Østre Landsret eller Højesteret, jf. instansordningen i retsplejelov for Færøerne",
+        "our_jurisdiction": "DK",
+        "our_ruleId": "R0_DEFAULT_DK",
+        "citations_restored_to_DK": 10
+      },
+      {
+        "accn": "B20150023305",
+        "shortName": "BEK nr 233 af 05/03/2015",
+        "title": "Bekendtgørelse om besætningsfastsættelse for mindre erhvervsfartøjer og grønlandske fiskefartøjer, som medtager op til 12 passagerer i indenrigsfart i Danmark og langs Grønlands kyster",
+        "our_jurisdiction": "DK",
+        "our_ruleId": "R0_DEFAULT_DK",
+        "citations_restored_to_DK": 8
+      },
+      {
+        "accn": "B20260090305",
+        "shortName": "BEK nr 903 af 19/10/2026",
+        "title": "Bekendtgørelse for Danmark og Færøerne om eftersøgning og redning på luftfartsområdet",
+        "our_jurisdiction": "DK",
+        "our_ruleId": "R0_DEFAULT_DK",
+        "citations_restored_to_DK": 8
+      },
+      {
+        "accn": "A19950035630",
+        "shortName": "LOV nr 356 af 08/06/1995",
+        "title": "Lov om undersøgelse af den færøske banksag",
+        "our_jurisdiction": "DK",
+        "our_ruleId": "R0_HTML_GEOID_DK",
+        "citations_restored_to_DK": 7
+      },
+      {
+        "accn": "B20250173505",
+        "shortName": "BEK nr 1735 af 16/12/2025",
+        "title": "Bekendtgørelse om plejevederlag ved pasning af døende på Færøerne og i Grønland",
+        "our_jurisdiction": "DK",
+        "our_ruleId": "R0_DEFAULT_DK",
+        "citations_restored_to_DK": 6
+      },
+      {
+        "accn": "B20130018805",
+        "shortName": "BEK nr 188 af 26/02/2013",
+        "title": "Bekendtgørelse om betaling af social pension til personer visiteret til behandlingsophold i Danmark af grønlandske sociale myndigheder",
+        "our_jurisdiction": "DK",
+        "our_ruleId": "R0_DEFAULT_DK",
+        "citations_restored_to_DK": 5
+      },
+      {
+        "accn": "B20140057005",
+        "shortName": "BEK nr 570 af 04/06/2014",
+        "title": "Bekendtgørelse om overførsel af flydende last mellem skibe på dansk og grønlandsk søterritorium (STS-operationer)",
+        "our_jurisdiction": "DK",
+        "our_ruleId": "R0_DEFAULT_DK",
+        "citations_restored_to_DK": 5
+      },
+      {
+        "accn": "B20180107505",
+        "shortName": "BEK nr 1075 af 28/08/2018",
+        "title": "Bekendtgørelse om overførsel af bunkersprodukter mellem skibe m.v. på dansk og grønlandsk søterritorium",
+        "our_jurisdiction": "DK",
+        "our_ruleId": "R0_DEFAULT_DK",
+        "citations_restored_to_DK": 5
+      },
+      {
+        "accn": "B20240157605",
+        "shortName": "BEK nr 1576 af 05/12/2024",
+        "title": "Bekendtgørelse om tilladelse til at drive tjenesteydelsesvirksomhed i Danmark for forsikringsselskaber, der er meddelt tilladelse på Færøerne",
+        "our_jurisdiction": "DK",
+        "our_ruleId": "R0_DEFAULT_DK",
+        "citations_restored_to_DK": 5
+      },
+      {
+        "accn": "B20210146605",
+        "shortName": "BEK nr 1466 af 29/06/2021",
+        "title": "Bekendtgørelse om farvandsafmærkning i dansk og grønlandsk afmærkningsområde m.v. (Afmærkningsbekendtgørelsen)",
+        "our_jurisdiction": "DK",
+        "our_ruleId": "R0_DEFAULT_DK",
+        "citations_restored_to_DK": 4
+      },
+      {
+        "accn": "B20240094105",
+        "shortName": "BEK nr 941 af 26/07/2024",
+        "title": "Bekendtgørelse om tilskud til retshjælp på grønlandsk til grønlændere i Danmark",
+        "our_jurisdiction": "DK",
+        "our_ruleId": "R0_DEFAULT_DK",
+        "citations_restored_to_DK": 4
+      },
+      {
+        "accn": "B20240111905",
+        "shortName": "BEK nr 1119 af 29/10/2024",
+        "title": "Bekendtgørelse om anvendelse af aftale mellem Færøernes landsstyre og Danmarks regering om samarbejde om adoption",
+        "our_jurisdiction": "DK",
+        "our_ruleId": "R0_DEFAULT_DK",
+        "citations_restored_to_DK": 4
+      },
+      {
+        "accn": "B20140094505",
+        "shortName": "BEK nr 945 af 27/08/2014",
+        "title": "Bekendtgørelse om offentlig rejsesygesikring ved rejse til Færøerne eller Grønland",
+        "our_jurisdiction": "DK",
+        "our_ruleId": "R0_DEFAULT_DK",
+        "citations_restored_to_DK": 3
+      },
+      {
+        "accn": "B20170079805",
+        "shortName": "BEK nr 798 af 12/06/2017",
+        "title": "Bekendtgørelse om refusion af udgifter ved Arbejdstilsynets tilsyn og sagsbehandling m.v. i forbindelse med råstof- og vandkraftaktiviteter",
+        "our_jurisdiction": "GL",
+        "our_ruleId": "R4b_PREAMBLE_EXCLUSIVE_GL",
+        "citations_restored_to_DK": 2
+      },
+      {
+        "accn": "A19480013730",
+        "shortName": "LOV nr 137 af 23/03/1948",
+        "title": "Lov om Færøernes Hjemmestyre (* 1)",
+        "our_jurisdiction": "DK",
+        "our_ruleId": "R0_HTML_GEOID_DK",
+        "citations_restored_to_DK": 1
+      },
+      {
+        "accn": "A20090047430",
+        "shortName": "LOV nr 474 af 12/06/2009",
+        "title": "Lov om forskellige forhold i forbindelse med Grønlands Selvstyre",
+        "our_jurisdiction": "DK",
+        "our_ruleId": "R0_DEFAULT_DK",
+        "citations_restored_to_DK": 1
+      },
+      {
+        "accn": "A20260072230",
+        "shortName": "LOV nr 722 af 01/09/2026",
+        "title": "Lov om godtgørelsesordning for kvinder omfattet af antikonceptionssagen (spiralsagen) i Grønland i perioden 1960-1991",
+        "our_jurisdiction": "DK",
+        "our_ruleId": "R0_XML_TERRITORIAL_EXCL_DK",
+        "citations_restored_to_DK": 1
+      },
+      {
+        "accn": "B20150056505",
+        "shortName": "BEK nr 565 af 29/04/2015",
+        "title": "Bekendtgørelse om ydelser i praksissektoren mv. til personer med bopæl på Færøerne eller i Grønland under midlertidigt ophold her i landet",
+        "our_jurisdiction": "DK",
+        "our_ruleId": "R0_DEFAULT_DK",
+        "citations_restored_to_DK": 1
+      },
+      {
+        "accn": "B20180076605",
+        "shortName": "BEK nr 766 af 06/06/2018",
+        "title": "Bekendtgørelse om aftale mellem Færøernes landsstyre og Danmarks regering om samarbejde om adoption",
+        "our_jurisdiction": "DK",
+        "our_ruleId": "R0_DEFAULT_DK",
+        "citations_restored_to_DK": 1
+      },
+      {
+        "accn": "B20230174705",
+        "shortName": "BEK nr 1747 af 11/12/2023",
+        "title": "Bekendtgørelse om Danmarks Eksport- og Investeringsfonds erhvervssamarbejde med Greenland Venture i Grønland",
+        "our_jurisdiction": "DK",
+        "our_ruleId": "R0_DEFAULT_DK",
+        "citations_restored_to_DK": 1
+      },
+      {
+        "accn": "B20240011905",
+        "shortName": "BEK nr 119 af 02/02/2024",
+        "title": "Bekendtgørelse om adgang til Danmarks Eksport- og Investeringsfonds produkter og ydelser på Færøerne og i Grønland",
+        "our_jurisdiction": "DK",
+        "our_ruleId": "R0_DEFAULT_DK",
+        "citations_restored_to_DK": 1
+      },
+      {
+        "accn": "B20240047205",
+        "shortName": "BEK nr 472 af 21/05/2024",
+        "title": "Bekendtgørelse om ansøgningspuljen til viden og formidling om tolkning til borgere med grønlandsk baggrund i Danmark",
+        "our_jurisdiction": "DK",
+        "our_ruleId": "R0_DEFAULT_DK",
+        "citations_restored_to_DK": 1
+      },
+      {
+        "accn": "B20250125605",
+        "shortName": "BEK nr 1256 af 31/10/2025",
+        "title": "Bekendtgørelse om ansøgningspuljen til bisidderordning for udsatte borgere med grønlandsk baggrund",
+        "our_jurisdiction": "DK",
+        "our_ruleId": "R0_DEFAULT_DK",
+        "citations_restored_to_DK": 1
+      },
+      {
+        "accn": "B20260078905",
+        "shortName": "BEK nr 789 af 11/09/2026",
+        "title": "Bekendtgørelse om ansøgningspuljen til civilsamfundsindsatser målrettet ældre herboende grønlændere",
+        "our_jurisdiction": "DK",
+        "our_ruleId": "R0_DEFAULT_DK",
+        "citations_restored_to_DK": 1
+      }
+    ],
+    "newly_caught_cross_jurisdiction_edges": [
+      {
+        "src_accn": "B20090117605",
+        "src_jur": "GL",
+        "src_ruleId": "R4_XML_ADMIN_AUTHORITY_GL",
+        "src_title": "Bekendtgørelse om tilbageholdte",
+        "dst_accn": "A20250129829",
+        "dst_jur": "DK",
+        "dst_title": "Retsplejeloven",
+        "citations_newly_caught": 24
+      },
+      {
+        "src_accn": "A20230024230",
+        "src_jur": "GL",
+        "src_ruleId": "R3_TITLE_FOR_GL",
+        "src_title": "Lov for Grønland om gennemførelse af restriktive foranstaltninger over for Rusland og Belarus",
+        "dst_accn": "A20090047330",
+        "dst_jur": "DK",
+        "dst_title": "Selvstyreloven",
+        "citations_newly_caught": 18
+      },
+      {
+        "src_accn": "B20100032105",
+        "src_jur": "GL",
+        "src_ruleId": "R6_XML_CONCERNS_INHERIT_GL",
+        "src_title": "Bekendtgørelse om tilbageholdte og domfældte i politiets detentioner",
+        "dst_accn": "A20250129829",
+        "dst_jur": "DK",
+        "dst_title": "Retsplejeloven",
+        "citations_newly_caught": 13
+      },
+      {
+        "src_accn": "B20240059605",
+        "src_jur": "GL",
+        "src_ruleId": "R4_XML_ADMIN_AUTHORITY_GL",
+        "src_title": "Bekendtgørelse om forvaring, der fuldbyrdes i Grønland (forvaringsbekendtgørelsen)",
+        "dst_accn": "B20240078705",
+        "dst_jur": "FO",
+        "dst_title": "Udgangsbekendtgørelsen",
+        "citations_newly_caught": 6
+      },
+      {
+        "src_accn": "B20090114905",
+        "src_jur": "GL",
+        "src_ruleId": "R4_XML_ADMIN_AUTHORITY_GL",
+        "src_title": "Bekendtgørelse om tilsyn og samfundstjeneste",
+        "dst_accn": "A20250129829",
+        "dst_jur": "DK",
+        "dst_title": "Retsplejeloven",
+        "citations_newly_caught": 5
+      },
+      {
+        "src_accn": "B20090114205",
+        "src_jur": "GL",
+        "src_ruleId": "R4_XML_ADMIN_AUTHORITY_GL",
+        "src_title": "Bekendtgørelse om behandlingen af ansøgninger om udsættelse med fuldbyrdelse af idømt anstaltsanbringelse (udsættelsesbekendtgørelsen)",
+        "dst_accn": "B20260020105",
+        "dst_jur": "DK",
+        "dst_title": "Iværksættelsesbekendtgørelsen",
+        "citations_newly_caught": 3
+      },
+      {
+        "src_accn": "B20090114805",
+        "src_jur": "GL",
+        "src_ruleId": "R4_XML_ADMIN_AUTHORITY_GL",
+        "src_title": "Bekendtgørelse om iværksættelse af anbringelse i anstalt",
+        "dst_accn": "A20250129829",
+        "dst_jur": "DK",
+        "dst_title": "Retsplejeloven",
+        "citations_newly_caught": 3
+      },
+      {
+        "src_accn": "B20180910105",
+        "src_jur": "FO",
+        "src_ruleId": "R4b_PREAMBLE_EXCLUSIVE_FO",
+        "src_title": "BL 5-44 Bestemmelser om ophævelse af bestemmelser om sikkerhed og sundhed for besætningsmedlemmer under tjeneste på luftfartøj (4. udgave af 27. februar 2018)",
+        "dst_accn": "A20250057029",
+        "dst_jur": "DK",
+        "dst_title": "Luftfartsloven",
+        "citations_newly_caught": 3
+      },
+      {
+        "src_accn": "B20090116405",
+        "src_jur": "GL",
+        "src_ruleId": "R4_XML_ADMIN_AUTHORITY_GL",
+        "src_title": "Bekendtgørelse om disciplinære foranstaltninger og disciplinærsagers behandling i anstalter",
+        "dst_accn": "A20140043329",
+        "dst_jur": "DK",
+        "dst_title": "Forvaltningsloven",
+        "citations_newly_caught": 2
+      },
+      {
+        "src_accn": "B20190074805",
+        "src_jur": "GL",
+        "src_ruleId": "R4b_PREAMBLE_EXCLUSIVE_GL",
+        "src_title": "Bekendtgørelse om overførsel af indsatte til sundhedsmæssig behandling i Danmark",
+        "dst_accn": "A20260098229",
+        "dst_jur": "DK",
+        "dst_title": "Straffuldbyrdelsesloven",
+        "citations_newly_caught": 2
+      },
+      {
+        "src_accn": "A20090047330",
+        "src_jur": "DK",
+        "src_ruleId": "R0_DEFAULT_DK",
+        "src_title": "Lov om Grønlands Selvstyre",
+        "dst_accn": "A19980036829",
+        "dst_jur": "GL",
+        "dst_title": "Bekendtgørelse af Lov om mineralske råstoffer i Grønland (råstofloven)",
+        "citations_newly_caught": 1
+      },
+      {
+        "src_accn": "B20090117605",
+        "src_jur": "GL",
+        "src_ruleId": "R4_XML_ADMIN_AUTHORITY_GL",
+        "src_title": "Bekendtgørelse om tilbageholdte",
+        "dst_accn": "B20220101605",
+        "dst_jur": "DK",
+        "dst_title": "Beskæftigelsesbekendtgørelsen",
+        "citations_newly_caught": 1
+      },
+      {
+        "src_accn": "B20200054905",
+        "src_jur": "FO",
+        "src_ruleId": "R3_TITLE_FOR_FO",
+        "src_title": "Bekendtgørelse for Færøerne om henlæggelse af beføjelser til Styrelsen for Dataforsyning og Effektivisering",
+        "dst_accn": "A20050057830",
+        "dst_jur": "DK",
+        "dst_title": "Overtagelsesloven",
+        "citations_newly_caught": 1
+      },
+      {
+        "src_accn": "B20200055005",
+        "src_jur": "FO",
+        "src_ruleId": "R3_TITLE_FOR_FO",
+        "src_title": "Bekendtgørelse for Færøerne om henlæggelse af beføjelser til Geodatastyrelsen",
+        "dst_accn": "A20050057830",
+        "dst_jur": "DK",
+        "dst_title": "Overtagelsesloven",
+        "citations_newly_caught": 1
+      },
+      {
+        "src_accn": "B20200117405",
+        "src_jur": "GL",
+        "src_ruleId": "R5_TITLE_SCOPE_GL",
+        "src_title": "Bekendtgørelse om forebyggelse og inddæmmelse af udbredelse af covid-19 på Kriminalforsorgen i Grønlands område",
+        "dst_accn": "B20240078705",
+        "dst_jur": "FO",
+        "dst_title": "Udgangsbekendtgørelsen",
+        "citations_newly_caught": 1
+      },
+      {
+        "src_accn": "B20210086305",
+        "src_jur": "GL",
+        "src_ruleId": "R5_TITLE_SCOPE_GL",
+        "src_title": "Bekendtgørelse om forebyggelse og inddæmmelse af udbredelse af covid-19 på Kriminalforsorgen i Grønlands område",
+        "dst_accn": "B20240078705",
+        "dst_jur": "FO",
+        "dst_title": "Udgangsbekendtgørelsen",
+        "citations_newly_caught": 1
+      },
+      {
+        "src_accn": "B20230159305",
+        "src_jur": "GL",
+        "src_ruleId": "R4b_PREAMBLE_EXCLUSIVE_GL",
+        "src_title": "Bekendtgørelse om hastighedsbegrænsning for Kommune Kujalleq, Kommuneqarfik Sermersooq, Qeqqata Kommunia, Kommune Qeqertalik og Avannaata Kommunia",
+        "dst_accn": "A20260011829",
+        "dst_jur": "DK",
+        "dst_title": "Færdselsloven",
+        "citations_newly_caught": 1
+      }
+    ]
+  },
+  "explicit_cross_realm_references": [
+    {
+      "category": "constitutional_realm_wide",
+      "src_jur": "GL",
+      "dst_jur": "DK",
+      "src_accn": "A20230024230",
+      "src_title": "Lov for Grønland om gennemførelse af restriktive foranstaltninger over for Rusland og Belarus",
+      "dst_accn": "A20090047330",
+      "dst_title": "Selvstyreloven",
+      "phrase": "lov om Grønlands Selvstyre",
+      "citations_preserved": 18
+    },
+    {
+      "category": "explicit_territorial_qualifier",
+      "src_jur": "DK",
+      "dst_jur": "GL",
+      "src_accn": "B20250078705",
+      "src_title": "Bekendtgørelse om Færdselsstyrelsens opgaver og beføjelser samt klageadgang",
+      "dst_accn": "A20090099529",
+      "dst_title": "Bekendtgørelse af færdselslov for Grønland",
+      "phrase": "færdselslov for Grønland",
+      "citations_preserved": 15
+    },
+    {
+      "category": "constitutional_realm_wide",
+      "src_jur": "FO",
+      "dst_jur": "DK",
+      "src_accn": "A20230143229",
+      "src_title": "Bekendtgørelse af lov om folketingsvalg på Færøerne",
+      "dst_accn": "A19530016930",
+      "dst_title": "Grundloven",
+      "phrase": "grundlovens",
+      "citations_preserved": 8
+    },
+    {
+      "category": "constitutional_realm_wide",
+      "src_jur": "GL",
+      "dst_jur": "DK",
+      "src_accn": "A20230116729",
+      "src_title": "Bekendtgørelse af lov om folketingsvalg i Grønland",
+      "dst_accn": "A19530016930",
+      "dst_title": "Grundloven",
+      "phrase": "grundlovens",
+      "citations_preserved": 6
+    },
+    {
+      "category": "explicit_law_number_date",
+      "src_jur": "DK",
+      "dst_jur": "FO",
+      "src_accn": "B20260027505",
+      "src_title": "Bekendtgørelse om opkrævning af visse bøder, offerbidrag, konfiskationsbeløb, sagsomkostninger m.v. samt afgørelse om udståelse af forvandlingsstraf for bøde (bødebekendtgørelsen)",
+      "dst_accn": "A20230071930",
+      "dst_title": "Lov for Færøerne om fuldbyrdelse af straf m.v.",
+      "phrase": "lov nr. 719 af 13. juni 2023",
+      "citations_preserved": 4
+    },
+    {
+      "category": "substantive_cross_border_incorporation",
+      "src_jur": "GL",
+      "dst_jur": "DK",
+      "src_accn": "B20190074805",
+      "src_title": "Bekendtgørelse om overførsel af indsatte til sundhedsmæssig behandling i Danmark",
+      "dst_accn": "A20260098229",
+      "dst_title": "Straffuldbyrdelsesloven",
+      "phrase": "straffuldbyrdelseslovens",
+      "citations_preserved": 2
+    },
+    {
+      "category": "explicit_territorial_qualifier",
+      "src_jur": "DK",
+      "dst_jur": "GL",
+      "src_accn": "B20250148305",
+      "src_title": "Bekendtgørelse om fortegnelse over erhvervssygdomme anmeldt fra 1. januar 2005",
+      "dst_accn": "A20260064429",
+      "dst_title": "Bekendtgørelse af lov om arbejdsskadesikring i Grønland",
+      "phrase": "lov om arbejdsskadesikring i Grønland",
+      "citations_preserved": 2
+    },
+    {
+      "category": "explicit_territorial_qualifier",
+      "src_jur": "DK",
+      "dst_jur": "GL",
+      "src_accn": "B20250169305",
+      "src_title": "Bekendtgørelse om regnskaber m.v. for Arbejdsmarkedets Erhvervssikring",
+      "dst_accn": "A20260064429",
+      "dst_title": "Bekendtgørelse af lov om arbejdsskadesikring i Grønland",
+      "phrase": "lov om arbejdsskadesikring i Grønland",
+      "citations_preserved": 2
+    },
+    {
+      "category": "explicit_territorial_qualifier",
+      "src_jur": "DK",
+      "dst_jur": "FO",
+      "src_accn": "B20260027505",
+      "src_title": "Bekendtgørelse om opkrævning af visse bøder, offerbidrag, konfiskationsbeløb, sagsomkostninger m.v. samt afgørelse om udståelse af forvandlingsstraf for bøde (bødebekendtgørelsen)",
+      "dst_accn": "A20250045729",
+      "dst_title": "Bekendtgørelse af retsplejelov for Færøerne",
+      "phrase": "retsplejelov for Færøerne",
+      "citations_preserved": 2
+    },
+    {
+      "category": "explicit_territorial_qualifier",
+      "src_jur": "DK",
+      "dst_jur": "GL",
+      "src_accn": "A20090047330",
+      "src_title": "Lov om Grønlands Selvstyre",
+      "dst_accn": "A19980036829",
+      "dst_title": "Bekendtgørelse af Lov om mineralske råstoffer i Grønland (råstofloven)",
+      "phrase": "lov om mineralske råstoffer i Grønland",
+      "citations_preserved": 1
+    },
+    {
+      "category": "constitutional_realm_wide",
+      "src_jur": "FO",
+      "dst_jur": "DK",
+      "src_accn": "A20200096430",
+      "src_title": "Retsplejelov for Færøerne",
+      "dst_accn": "A19530016930",
+      "dst_title": "Grundloven",
+      "phrase": "grundlovens",
+      "citations_preserved": 1
+    },
+    {
+      "category": "constitutional_realm_wide",
+      "src_jur": "FO",
+      "dst_jur": "DK",
+      "src_accn": "A20250045729",
+      "src_title": "Bekendtgørelse af retsplejelov for Færøerne",
+      "dst_accn": "A19530016930",
+      "dst_title": "Grundloven",
+      "phrase": "grundlovens",
+      "citations_preserved": 1
+    },
+    {
+      "category": "substantive_cross_border_incorporation",
+      "src_jur": "GL",
+      "dst_jur": "DK",
+      "src_accn": "A20250064229",
+      "src_title": "Bekendtgørelse for Grønland af lov om luftfart",
+      "dst_accn": "A20250129829",
+      "dst_title": "Retsplejeloven",
+      "phrase": "retsplejelovens § 1018",
+      "citations_preserved": 1
+    },
+    {
+      "category": "explicit_law_number_date",
+      "src_jur": "GL",
+      "dst_jur": "DK",
+      "src_accn": "B20170100505",
+      "src_title": "Bekendtgørelse om Fødevarestyrelsens og Grønlands Selvstyres opgaver og beføjelser i Grønland på den del af fødevare- og veterinærområdet, der administreres af miljø- og fødevareministeren",
+      "dst_accn": "A20160171530",
+      "dst_title": "Lov om Miljø- og Fødevareklagenævnet",
+      "phrase": "lov nr. 1715 af 27. december 2016",
+      "citations_preserved": 1
+    },
+    {
+      "category": "explicit_law_number_date",
+      "src_jur": "GL",
+      "dst_jur": "DK",
+      "src_accn": "B20170100605",
+      "src_title": "Bekendtgørelse om Miljø- og Fødevareklagenævnets behandling af klager over Fødevarestyrelsens og visse af Grønlands Selvstyres afgørelser vedrørende Grønland",
+      "dst_accn": "A20160171530",
+      "dst_title": "Lov om Miljø- og Fødevareklagenævnet",
+      "phrase": "lov nr. 1715 af 27. december 2016",
+      "citations_preserved": 1
+    },
+    {
+      "category": "constitutional_realm_wide",
+      "src_jur": "FO",
+      "dst_jur": "DK",
+      "src_accn": "B20200054905",
+      "src_title": "Bekendtgørelse for Færøerne om henlæggelse af beføjelser til Styrelsen for Dataforsyning og Effektivisering",
+      "dst_accn": "A20050057830",
+      "dst_title": "Overtagelsesloven",
+      "phrase": "lov nr. 578 af 24. juni 2005",
+      "citations_preserved": 1
+    },
+    {
+      "category": "constitutional_realm_wide",
+      "src_jur": "FO",
+      "dst_jur": "DK",
+      "src_accn": "B20200055005",
+      "src_title": "Bekendtgørelse for Færøerne om henlæggelse af beføjelser til Geodatastyrelsen",
+      "dst_accn": "A20050057830",
+      "dst_title": "Overtagelsesloven",
+      "phrase": "lov nr. 578 af 24. juni 2005",
+      "citations_preserved": 1
+    },
+    {
+      "category": "explicit_territorial_qualifier",
+      "src_jur": "DK",
+      "dst_jur": "GL",
+      "src_accn": "B20240049405",
+      "src_title": "Bekendtgørelse om finansiering af visse erstatninger m.v., der udbetales af Arbejdsmarkedets Erhvervssikring efter lov om arbejdsskadesikring og lov om sikring mod følger af arbejdsskade",
+      "dst_accn": "A20260064429",
+      "dst_title": "Bekendtgørelse af lov om arbejdsskadesikring i Grønland",
+      "phrase": "lov om arbejdsskadesikring i Grønland",
+      "citations_preserved": 1
+    }
+  ],
+  "recovered_internal_self_references": [
+    {
+      "realm": "GL",
+      "accn": "A20160158129",
+      "title": "Bekendtgørelse af retsplejelov for Grønland",
+      "raw_wrong_target_accn": "A20250129829",
+      "site": "§ 734",
+      "phrase": "retsplejelovens",
+      "targetPara": "528",
+      "target_para_exists_in_self": true
+    },
+    {
+      "realm": "GL",
+      "accn": "A20160158129",
+      "title": "Bekendtgørelse af retsplejelov for Grønland",
+      "raw_wrong_target_accn": "A20250129829",
+      "site": "§ 734",
+      "phrase": "retsplejelovens",
+      "targetPara": "532",
+      "target_para_exists_in_self": true
+    },
+    {
+      "realm": "GL",
+      "accn": "A20230118629",
+      "title": "Bekendtgørelse af retsplejelov for Grønland",
+      "raw_wrong_target_accn": "A20250129829",
+      "site": "§ 62 g, stk. 1",
+      "phrase": "retsplejelovens",
+      "targetPara": "359",
+      "target_para_exists_in_self": true
+    },
+    {
+      "realm": "GL",
+      "accn": "A20230118629",
+      "title": "Bekendtgørelse af retsplejelov for Grønland",
+      "raw_wrong_target_accn": "A20250129829",
+      "site": "§ 62 g, stk. 1",
+      "phrase": "retsplejelovens",
+      "targetPara": "361",
+      "target_para_exists_in_self": true
+    },
+    {
+      "realm": "GL",
+      "accn": "A20230118629",
+      "title": "Bekendtgørelse af retsplejelov for Grønland",
+      "raw_wrong_target_accn": "A20250129829",
+      "site": "§ 734",
+      "phrase": "retsplejelovens",
+      "targetPara": "528",
+      "target_para_exists_in_self": true
+    },
+    {
+      "realm": "GL",
+      "accn": "A20230118629",
+      "title": "Bekendtgørelse af retsplejelov for Grønland",
+      "raw_wrong_target_accn": "A20250129829",
+      "site": "§ 734",
+      "phrase": "retsplejelovens",
+      "targetPara": "532",
+      "target_para_exists_in_self": true
+    },
+    {
+      "realm": "GL",
+      "accn": "A20250100729",
+      "title": "Bekendtgørelse af retsplejelov for Grønland",
+      "raw_wrong_target_accn": "A20250129829",
+      "site": "§ 62 g, stk. 1",
+      "phrase": "retsplejelovens",
+      "targetPara": "359",
+      "target_para_exists_in_self": true
+    },
+    {
+      "realm": "GL",
+      "accn": "A20250100729",
+      "title": "Bekendtgørelse af retsplejelov for Grønland",
+      "raw_wrong_target_accn": "A20250129829",
+      "site": "§ 62 g, stk. 1",
+      "phrase": "retsplejelovens",
+      "targetPara": "361",
+      "target_para_exists_in_self": true
+    },
+    {
+      "realm": "GL",
+      "accn": "A20250100729",
+      "title": "Bekendtgørelse af retsplejelov for Grønland",
+      "raw_wrong_target_accn": "A20250129829",
+      "site": "§ 734",
+      "phrase": "retsplejelovens",
+      "targetPara": "528",
+      "target_para_exists_in_self": true
+    },
+    {
+      "realm": "GL",
+      "accn": "A20250100729",
+      "title": "Bekendtgørelse af retsplejelov for Grønland",
+      "raw_wrong_target_accn": "A20250129829",
+      "site": "§ 734",
+      "phrase": "retsplejelovens",
+      "targetPara": "532",
+      "target_para_exists_in_self": true
+    }
+  ],
+  "re_resolved_target_para_mismatch_audit": {
+    "total_mismatches": 51,
+    "by_category": {
+      "inherited_upstream_parser_misattribution": 2,
+      "post_enactment_unconsolidated_amendment": 29,
+      "pre_2008_html_stub_empty_paras": 20
+    },
+    "items": [
+      {
+        "category": "post_enactment_unconsolidated_amendment",
+        "realm": "FO",
+        "src_accn": "B20240078605",
+        "new_target_accn": "A20230071930",
+        "new_target_title": "Lov for Færøerne om fuldbyrdelse af straf m.v.",
+        "new_target_para_count": 139,
+        "phrase": "straffuldbyrdelseslovens",
+        "targetPara": "78 b",
+        "count": 10
+      },
+      {
+        "category": "post_enactment_unconsolidated_amendment",
+        "realm": "FO",
+        "src_accn": "B20240078705",
+        "new_target_accn": "A20230071930",
+        "new_target_title": "Lov for Færøerne om fuldbyrdelse af straf m.v.",
+        "new_target_para_count": 139,
+        "phrase": "straffuldbyrdelseslovens",
+        "targetPara": "78 c",
+        "count": 4
+      },
+      {
+        "category": "post_enactment_unconsolidated_amendment",
+        "realm": "FO",
+        "src_accn": "B20240078705",
+        "new_target_accn": "A20230071930",
+        "new_target_title": "Lov for Færøerne om fuldbyrdelse af straf m.v.",
+        "new_target_para_count": 139,
+        "phrase": "straffuldbyrdelseslovens",
+        "targetPara": "78 b",
+        "count": 4
+      },
+      {
+        "category": "pre_2008_html_stub_empty_paras",
+        "realm": "GL",
+        "src_accn": "B20230080205",
+        "new_target_accn": "A20050104829",
+        "new_target_title": "Arbejdsmiljøloven i Grønland",
+        "new_target_para_count": 0,
+        "phrase": "arbejdsmiljølovens",
+        "targetPara": "17 c",
+        "count": 3
+      },
+      {
+        "category": "pre_2008_html_stub_empty_paras",
+        "realm": "GL",
+        "src_accn": "B20230080205",
+        "new_target_accn": "A20050104829",
+        "new_target_title": "Arbejdsmiljøloven i Grønland",
+        "new_target_para_count": 0,
+        "phrase": "arbejdsmiljølovens",
+        "targetPara": "18",
+        "count": 3
+      },
+      {
+        "category": "post_enactment_unconsolidated_amendment",
+        "realm": "FO",
+        "src_accn": "B20240078605",
+        "new_target_accn": "A20230071930",
+        "new_target_title": "Lov for Færøerne om fuldbyrdelse af straf m.v.",
+        "new_target_para_count": 139,
+        "phrase": "straffuldbyrdelseslovens",
+        "targetPara": "78 c",
+        "count": 3
+      },
+      {
+        "category": "inherited_upstream_parser_misattribution",
+        "realm": "FO",
+        "src_accn": "B20230093805",
+        "new_target_accn": "B20230093605",
+        "new_target_title": "Modregningsbekendtgørelsen",
+        "new_target_para_count": 6,
+        "phrase": "modregningsbekendtgørelsen",
+        "targetPara": "10",
+        "count": 2
+      },
+      {
+        "category": "post_enactment_unconsolidated_amendment",
+        "realm": "FO",
+        "src_accn": "B20240078605",
+        "new_target_accn": "A20230071930",
+        "new_target_title": "Lov for Færøerne om fuldbyrdelse af straf m.v.",
+        "new_target_para_count": 139,
+        "phrase": "straffuldbyrdelseslovens",
+        "targetPara": "78 e",
+        "count": 2
+      },
+      {
+        "category": "post_enactment_unconsolidated_amendment",
+        "realm": "FO",
+        "src_accn": "B20240078605",
+        "new_target_accn": "A20230071930",
+        "new_target_title": "Lov for Færøerne om fuldbyrdelse af straf m.v.",
+        "new_target_para_count": 139,
+        "phrase": "straffuldbyrdelseslovens",
+        "targetPara": "78 f",
+        "count": 2
+      },
+      {
+        "category": "post_enactment_unconsolidated_amendment",
+        "realm": "FO",
+        "src_accn": "B20240078705",
+        "new_target_accn": "A20230071930",
+        "new_target_title": "Lov for Færøerne om fuldbyrdelse af straf m.v.",
+        "new_target_para_count": 139,
+        "phrase": "straffuldbyrdelseslovens",
+        "targetPara": "78 f",
+        "count": 2
+      },
+      {
+        "category": "pre_2008_html_stub_empty_paras",
+        "realm": "GL",
+        "src_accn": "B20100013305",
+        "new_target_accn": "A20050104829",
+        "new_target_title": "Arbejdsmiljøloven i Grønland",
+        "new_target_para_count": 0,
+        "phrase": "arbejdsmiljøloven",
+        "targetPara": "2",
+        "count": 1
+      },
+      {
+        "category": "pre_2008_html_stub_empty_paras",
+        "realm": "GL",
+        "src_accn": "B20150065505",
+        "new_target_accn": "A20050104829",
+        "new_target_title": "Arbejdsmiljøloven i Grønland",
+        "new_target_para_count": 0,
+        "phrase": "arbejdsmiljølovens",
+        "targetPara": "2",
+        "count": 1
+      },
+      {
+        "category": "pre_2008_html_stub_empty_paras",
+        "realm": "GL",
+        "src_accn": "B20150065505",
+        "new_target_accn": "A20050104829",
+        "new_target_title": "Arbejdsmiljøloven i Grønland",
+        "new_target_para_count": 0,
+        "phrase": "lov om arbejdsmiljø",
+        "targetPara": "64",
+        "count": 1
+      },
+      {
+        "category": "pre_2008_html_stub_empty_paras",
+        "realm": "FO",
+        "src_accn": "B20200203305",
+        "new_target_accn": "B20040083905",
+        "new_target_title": "Bekendtgørelse for Færøerne af forvaltningsloven",
+        "new_target_para_count": 0,
+        "phrase": "forvaltningslovens",
+        "targetPara": "27",
+        "count": 1
+      },
+      {
+        "category": "pre_2008_html_stub_empty_paras",
+        "realm": "FO",
+        "src_accn": "B20200209905",
+        "new_target_accn": "B20040083905",
+        "new_target_title": "Bekendtgørelse for Færøerne af forvaltningsloven",
+        "new_target_para_count": 0,
+        "phrase": "forvaltningsloven",
+        "targetPara": "9",
+        "count": 1
+      },
+      {
+        "category": "pre_2008_html_stub_empty_paras",
+        "realm": "FO",
+        "src_accn": "B20200209905",
+        "new_target_accn": "B20040083905",
+        "new_target_title": "Bekendtgørelse for Færøerne af forvaltningsloven",
+        "new_target_para_count": 0,
+        "phrase": "forvaltningsloven",
+        "targetPara": "16",
+        "count": 1
+      },
+      {
+        "category": "pre_2008_html_stub_empty_paras",
+        "realm": "GL",
+        "src_accn": "B20230080105",
+        "new_target_accn": "A20050104829",
+        "new_target_title": "Arbejdsmiljøloven i Grønland",
+        "new_target_para_count": 0,
+        "phrase": "arbejdsmiljølovens",
+        "targetPara": "2",
+        "count": 1
+      },
+      {
+        "category": "pre_2008_html_stub_empty_paras",
+        "realm": "GL",
+        "src_accn": "B20230080205",
+        "new_target_accn": "A20050104829",
+        "new_target_title": "Arbejdsmiljøloven i Grønland",
+        "new_target_para_count": 0,
+        "phrase": "arbejdsmiljølovens",
+        "targetPara": "6",
+        "count": 1
+      },
+      {
+        "category": "pre_2008_html_stub_empty_paras",
+        "realm": "GL",
+        "src_accn": "B20230080205",
+        "new_target_accn": "A20050104829",
+        "new_target_title": "Arbejdsmiljøloven i Grønland",
+        "new_target_para_count": 0,
+        "phrase": "arbejdsmiljølovens",
+        "targetPara": "7",
+        "count": 1
+      },
+      {
+        "category": "pre_2008_html_stub_empty_paras",
+        "realm": "GL",
+        "src_accn": "B20230080205",
+        "new_target_accn": "A20050104829",
+        "new_target_title": "Arbejdsmiljøloven i Grønland",
+        "new_target_para_count": 0,
+        "phrase": "arbejdsmiljølovens",
+        "targetPara": "12",
+        "count": 1
+      },
+      {
+        "category": "pre_2008_html_stub_empty_paras",
+        "realm": "FO",
+        "src_accn": "B20230090505",
+        "new_target_accn": "B20040083905",
+        "new_target_title": "Bekendtgørelse for Færøerne af forvaltningsloven",
+        "new_target_para_count": 0,
+        "phrase": "forvaltningslovens",
+        "targetPara": "27",
+        "count": 1
+      },
+      {
+        "category": "pre_2008_html_stub_empty_paras",
+        "realm": "FO",
+        "src_accn": "B20230093805",
+        "new_target_accn": "B20040083905",
+        "new_target_title": "Bekendtgørelse for Færøerne af forvaltningsloven",
+        "new_target_para_count": 0,
+        "phrase": "forvaltningsloven",
+        "targetPara": "8",
+        "count": 1
+      },
+      {
+        "category": "pre_2008_html_stub_empty_paras",
+        "realm": "FO",
+        "src_accn": "B20230093805",
+        "new_target_accn": "B20040083905",
+        "new_target_title": "Bekendtgørelse for Færøerne af forvaltningsloven",
+        "new_target_para_count": 0,
+        "phrase": "forvaltningsloven",
+        "targetPara": "24",
+        "count": 1
+      },
+      {
+        "category": "post_enactment_unconsolidated_amendment",
+        "realm": "FO",
+        "src_accn": "B20240078605",
+        "new_target_accn": "A20230071930",
+        "new_target_title": "Lov for Færøerne om fuldbyrdelse af straf m.v.",
+        "new_target_para_count": 139,
+        "phrase": "straffuldbyrdelseslovens",
+        "targetPara": "78 a",
+        "count": 1
+      },
+      {
+        "category": "post_enactment_unconsolidated_amendment",
+        "realm": "FO",
+        "src_accn": "B20240078605",
+        "new_target_accn": "A20230071930",
+        "new_target_title": "Lov for Færøerne om fuldbyrdelse af straf m.v.",
+        "new_target_para_count": 139,
+        "phrase": "straffuldbyrdelseslovens",
+        "targetPara": "78 d",
+        "count": 1
+      },
+      {
+        "category": "pre_2008_html_stub_empty_paras",
+        "realm": "FO",
+        "src_accn": "B20240078805",
+        "new_target_accn": "B20040083905",
+        "new_target_title": "Bekendtgørelse for Færøerne af forvaltningsloven",
+        "new_target_para_count": 0,
+        "phrase": "forvaltningsloven",
+        "targetPara": "24",
+        "count": 1
+      }
+    ]
+  },
+  "non_metropolitan_scc_audit": {
+    "L2_greenland_GL_nontrivial_sccs": [],
+    "L2_faroe_FO_nontrivial_sccs": [
+      [
+        "B20230091205",
+        "B20230093605",
+        "B20230093805"
+      ]
+    ],
+    "L2_faroe_FO_no_misattr_nontrivial_sccs": [
+      [
+        "B20230091205",
+        "B20230093605",
+        "B20230093805"
+      ]
+    ],
+    "faroese_scc_cycle05_misattribution_note": "B20230093805 § 8, stk. 2 -> B20230093605 (targetPara='10', x2) inherits the upstream CYCLE-05 parser bug (B20230093605 has only §§ 1-6). Removing those 2 citations still preserves the genuine document-level 3-order SCC via B20230093805 § 8, stk. 2 -> B20230093605 § 4 and § 6."
+  },
+  "top_resolved_same_realm_remappings": [
+    {
+      "realm": "FO",
+      "old_target_accn": "A20260098229",
+      "old_target_title": "Straffuldbyrdelsesloven",
+      "new_target_accn": "A20230071930",
+      "new_target_title": "Lov for Færøerne om fuldbyrdelse af straf m.v.",
+      "citations_resolved": 498
+    },
+    {
+      "realm": "GL",
+      "old_target_accn": "A20250129829",
+      "old_target_title": "Retsplejeloven",
+      "new_target_accn": "A20250100729",
+      "new_target_title": "Bekendtgørelse af retsplejelov for Grønland",
+      "citations_resolved": 106
+    },
+    {
+      "realm": "FO",
+      "old_target_accn": "A20250129829",
+      "old_target_title": "Retsplejeloven",
+      "new_target_accn": "A20250045729",
+      "new_target_title": "Bekendtgørelse af retsplejelov for Færøerne",
+      "citations_resolved": 101
+    },
+    {
+      "realm": "GL",
+      "old_target_accn": "A20250057029",
+      "old_target_title": "Luftfartsloven",
+      "new_target_accn": "A20250064229",
+      "new_target_title": "Bekendtgørelse for Grønland af lov om luftfart",
+      "citations_resolved": 75
+    },
+    {
+      "realm": "GL",
+      "old_target_accn": "A20260011829",
+      "old_target_title": "Færdselsloven",
+      "new_target_accn": "A20090099529",
+      "new_target_title": "Bekendtgørelse af færdselslov for Grønland",
+      "citations_resolved": 18
+    },
+    {
+      "realm": "GL",
+      "old_target_accn": "B20240078705",
+      "old_target_title": "Udgangsbekendtgørelsen",
+      "new_target_accn": "B20090115705",
+      "new_target_title": "Bekendtgørelse om udgang til indsatte i kriminalforsorgens institutioner (udgangsbekendtgørelsen)",
+      "citations_resolved": 14
+    },
+    {
+      "realm": "GL",
+      "old_target_accn": "A20260044229",
+      "old_target_title": "Arbejdsmiljøloven",
+      "new_target_accn": "A20050104829",
+      "new_target_title": "Arbejdsmiljøloven i Grønland",
+      "citations_resolved": 13
+    },
+    {
+      "realm": "FO",
+      "old_target_accn": "A20260102429",
+      "old_target_title": "Bekendtgørelse af lov om pas til danske statsborgere m.v.",
+      "new_target_accn": "A20170119629",
+      "new_target_title": "Bekendtgørelse for Færøerne af lov om pas til danske statsborgere m.v.",
+      "citations_resolved": 10
+    },
+    {
+      "realm": "FO",
+      "old_target_accn": "A20140043329",
+      "old_target_title": "Forvaltningsloven",
+      "new_target_accn": "B20040083905",
+      "new_target_title": "Bekendtgørelse for Færøerne af forvaltningsloven",
+      "citations_resolved": 7
+    },
+    {
+      "realm": "FO",
+      "old_target_accn": "B20170007205",
+      "old_target_title": "Modregningsbekendtgørelsen",
+      "new_target_accn": "B20230093605",
+      "new_target_title": "Modregningsbekendtgørelsen",
+      "citations_resolved": 5
+    },
+    {
+      "realm": "FO",
+      "old_target_accn": "B20230112905",
+      "old_target_title": "Disciplinærstrafbekendtgørelsen",
+      "new_target_accn": "B20230093805",
+      "new_target_title": "Disciplinærstrafbekendtgørelsen",
+      "citations_resolved": 4
+    },
+    {
+      "realm": "FO",
+      "old_target_accn": "B20180086805",
+      "old_target_title": "Konfiskationsbekendtgørelsen",
+      "new_target_accn": "B20230091205",
+      "new_target_title": "Konfiskationsbekendtgørelsen",
+      "citations_resolved": 3
+    },
+    {
+      "realm": "DK",
+      "old_target_accn": "B20240078705",
+      "old_target_title": "Udgangsbekendtgørelsen",
+      "new_target_accn": "B20260026905",
+      "new_target_title": "Bekendtgørelse om udgang til indsatte, der udstår fængselsstraf eller forvaring i institutioner under Danmarks Fængsler (udgangsbekendtgørelsen)",
+      "citations_resolved": 2
+    },
+    {
+      "realm": "GL",
+      "old_target_accn": "B20220101605",
+      "old_target_title": "Beskæftigelsesbekendtgørelsen",
+      "new_target_accn": "B20090115605",
+      "new_target_title": "Bekendtgørelse om arbejde og uddannelse m.v. af indsatte i kriminalforsorgens institutioner (beskæftigelsesbekendtgørelsen)",
+      "citations_resolved": 1
+    },
+    {
+      "realm": "DK",
+      "old_target_accn": "B20230090705",
+      "old_target_title": "Strafberegningsbekendtgørelsen",
+      "new_target_accn": "B20260027105",
+      "new_target_title": "Bekendtgørelse om beregning af straffetiden m.v. (strafberegningsbekendtgørelsen)",
+      "citations_resolved": 1
+    }
+  ],
+  "top_dropped_cross_realm_edges": [
+    {
+      "src_jur": "FO",
+      "dst_jur": "DK",
+      "src_accn": "A20250045729",
+      "src_title": "Bekendtgørelse af retsplejelov for Færøerne",
+      "dst_accn": "A20250129429",
+      "dst_title": "Straffeloven",
+      "citations_dropped": 252
+    },
+    {
+      "src_jur": "FO",
+      "dst_jur": "DK",
+      "src_accn": "A20200096430",
+      "src_title": "Retsplejelov for Færøerne",
+      "dst_accn": "A20250129429",
+      "dst_title": "Straffeloven",
+      "citations_dropped": 199
+    },
+    {
+      "src_jur": "FO",
+      "dst_jur": "DK",
+      "src_accn": "B20100063605",
+      "src_title": "Bekendtgørelse om udlændinges adgang til Færøerne",
+      "dst_accn": "A20260095329",
+      "dst_title": "Udlændingeloven",
+      "citations_dropped": 81
+    },
+    {
+      "src_jur": "FO",
+      "dst_jur": "DK",
+      "src_accn": "B20190040505",
+      "src_title": "Bekendtgørelse for Færøerne om patenter",
+      "dst_accn": "A20190009029",
+      "dst_title": "Patentloven",
+      "citations_dropped": 73
+    },
+    {
+      "src_jur": "FO",
+      "dst_jur": "DK",
+      "src_accn": "B20190040405",
+      "src_title": "Bekendtgørelse for Færøerne om ansøgning og registrering af design",
+      "dst_accn": "A20190008929",
+      "dst_title": "Designloven",
+      "citations_dropped": 55
+    },
+    {
+      "src_jur": "FO",
+      "dst_jur": "DK",
+      "src_accn": "B20240078405",
+      "src_title": "Bekendtgørelse for Færøerne om iværksættelse af fængselsstraf, forvaring og forvandlingsstraf for bøde i fængsel eller arresthus (iværksættelsesbekendtgørelsen)",
+      "dst_accn": "A20250129429",
+      "dst_title": "Straffeloven",
+      "citations_dropped": 45
+    },
+    {
+      "src_jur": "GL",
+      "dst_jur": "DK",
+      "src_accn": "B20080077905",
+      "src_title": "Bekendtgørelse for Grønland om undtagelser fra årsregnskabsloven",
+      "dst_accn": "A20260040229",
+      "dst_title": "Årsregnskabsloven",
+      "citations_dropped": 31
+    },
+    {
+      "src_jur": "FO",
+      "dst_jur": "DK",
+      "src_accn": "B20230161905",
+      "src_title": "Bekendtgørelse for Færøerne om Trafikstyrelsens opgaver og beføjelser, klageadgang og kundgørelse af visse af Trafikstyrelsens forskrifter på luftfartsområdet",
+      "dst_accn": "A20250057029",
+      "dst_title": "Luftfartsloven",
+      "citations_dropped": 30
+    },
+    {
+      "src_jur": "GL",
+      "dst_jur": "DK",
+      "src_accn": "B20230086105",
+      "src_title": "Bekendtgørelse for Grønland om folkeregistrering m.v.",
+      "dst_accn": "A20230101029",
+      "dst_title": "CPR-loven",
+      "citations_dropped": 29
+    },
+    {
+      "src_jur": "FO",
+      "dst_jur": "DK",
+      "src_accn": "B20100045405",
+      "src_title": "Bekendtgørelse for Færøerne om behandling af værgemåls- og værgesager samt om faste værger og værgens vederlag m.v. (Sagsbehandlingsbekendtgørelse)",
+      "dst_accn": "A20210112229",
+      "dst_title": "Værgemålsloven",
+      "citations_dropped": 26
+    },
+    {
+      "src_jur": "FO",
+      "dst_jur": "DK",
+      "src_accn": "B20090096005",
+      "src_title": "Bekendtgørelse for Færøerne om tvangsbehandling, fiksering, tvangsprotokoller m.v. på psykiatriske afdelinger",
+      "dst_accn": "A20240104529",
+      "dst_title": "Psykiatriloven",
+      "citations_dropped": 25
+    },
+    {
+      "src_jur": "FO",
+      "dst_jur": "DK",
+      "src_accn": "A20200096430",
+      "src_title": "Retsplejelov for Færøerne",
+      "dst_accn": "A20260028529",
+      "dst_title": "Tinglysningsloven",
+      "citations_dropped": 21
+    },
+    {
+      "src_jur": "FO",
+      "dst_jur": "DK",
+      "src_accn": "A20250045729",
+      "src_title": "Bekendtgørelse af retsplejelov for Færøerne",
+      "dst_accn": "A20260028529",
+      "dst_title": "Tinglysningsloven",
+      "citations_dropped": 21
+    },
+    {
+      "src_jur": "FO",
+      "dst_jur": "DK",
+      "src_accn": "A20230071930",
+      "src_title": "Lov for Færøerne om fuldbyrdelse af straf m.v.",
+      "dst_accn": "A20250129429",
+      "dst_title": "Straffeloven",
+      "citations_dropped": 20
+    },
+    {
+      "src_jur": "GL",
+      "dst_jur": "DK",
+      "src_accn": "A20250100729",
+      "src_title": "Bekendtgørelse af retsplejelov for Grønland",
+      "dst_accn": "A20240116229",
+      "dst_title": "Konkursloven",
+      "citations_dropped": 20
+    },
+    {
+      "src_jur": "FO",
+      "dst_jur": "DK",
+      "src_accn": "B20220138205",
+      "src_title": "Bekendtgørelse for Færøerne om Trafikstyrelsens opgaver og beføjelser, klageadgang og kundgørelse af visse af Trafikstyrelsens forskrifter på luftfartsområdet",
+      "dst_accn": "A20250057029",
+      "dst_title": "Luftfartsloven",
+      "citations_dropped": 20
+    },
+    {
+      "src_jur": "FO",
+      "dst_jur": "DK",
+      "src_accn": "B20090095905",
+      "src_title": "Bekendtgørelse for Færøerne om fremgangsmåden ved gennemførelse af tvangsindlæggelser",
+      "dst_accn": "A20240104529",
+      "dst_title": "Psykiatriloven",
+      "citations_dropped": 19
+    },
+    {
+      "src_jur": "GL",
+      "dst_jur": "DK",
+      "src_accn": "A20260064429",
+      "src_title": "Bekendtgørelse af lov om arbejdsskadesikring i Grønland",
+      "dst_accn": "A20260066729",
+      "dst_title": "Arbejdsskadesikringsloven",
+      "citations_dropped": 17
+    },
+    {
+      "src_jur": "FO",
+      "dst_jur": "DK",
+      "src_accn": "B20210044205",
+      "src_title": "Bekendtgørelse for Færøerne om behandling af personoplysninger i Det Centrale Kriminalregister (Kriminalregisteret)",
+      "dst_accn": "A20250129429",
+      "dst_title": "Straffeloven",
+      "citations_dropped": 17
+    },
+    {
+      "src_jur": "FO",
+      "dst_jur": "DK",
+      "src_accn": "B20190057705",
+      "src_title": "Bekendtgørelse for Færøerne om offentliggørelse af afgørelser m.v. i tilsynssager på sundhedsområdet",
+      "dst_accn": "A20240100829",
+      "dst_title": "Autorisationsloven",
+      "citations_dropped": 16
+    },
+    {
+      "src_jur": "FO",
+      "dst_jur": "DK",
+      "src_accn": "B20200209305",
+      "src_title": "Bekendtgørelse for Færøerne om politiets anvendelse af visse magtmidler m.v.",
+      "dst_accn": "A20190127029",
+      "dst_title": "Politiloven",
+      "citations_dropped": 16
+    },
+    {
+      "src_jur": "GL",
+      "dst_jur": "DK",
+      "src_accn": "B20220156405",
+      "src_title": "Bekendtgørelse for Grønland om politiets anvendelse af visse magtmidler m.v.",
+      "dst_accn": "A20190127029",
+      "dst_title": "Politiloven",
+      "citations_dropped": 15
+    },
+    {
+      "src_jur": "FO",
+      "dst_jur": "DK",
+      "src_accn": "B20090095705",
+      "src_title": "Bekendtgørelse for Færøerne om underretning og klagevejledning i forbindelse med anvendelse af tvang i psykiatrien",
+      "dst_accn": "A20240104529",
+      "dst_title": "Psykiatriloven",
+      "citations_dropped": 14
+    },
+    {
+      "src_jur": "FO",
+      "dst_jur": "DK",
+      "src_accn": "B20140060205",
+      "src_title": "Bekendtgørelse for Færøerne om gebyr for autorisation m.v. af visse sundhedspersoner",
+      "dst_accn": "A20240100829",
+      "dst_title": "Autorisationsloven",
+      "citations_dropped": 14
+    },
+    {
+      "src_jur": "FO",
+      "dst_jur": "DK",
+      "src_accn": "B20230050805",
+      "src_title": "Bekendtgørelse for Færøerne om landfogedens (politidirektørens) og statsadvokaternes adgang til at frafalde tiltale",
+      "dst_accn": "A20250129429",
+      "dst_title": "Straffeloven",
+      "citations_dropped": 14
+    },
+    {
+      "src_jur": "FO",
+      "dst_jur": "DK",
+      "src_accn": "A20110008029",
+      "src_title": "Bekendtgørelse af lov for Færøerne om oplysninger, der skal medsendes om betaler ved pengeoverførsler",
+      "dst_accn": "A20250129429",
+      "dst_title": "Straffeloven",
+      "citations_dropped": 13
+    },
+    {
+      "src_jur": "FO",
+      "dst_jur": "DK",
+      "src_accn": "B20210271205",
+      "src_title": "Bekendtgørelse for Færøerne om landfogedens (politidirektørens) og statsadvokatens adgang til at frafalde tiltale",
+      "dst_accn": "A20250129429",
+      "dst_title": "Straffeloven",
+      "citations_dropped": 13
+    },
+    {
+      "src_jur": "FO",
+      "dst_jur": "DK",
+      "src_accn": "A20200096430",
+      "src_title": "Retsplejelov for Færøerne",
+      "dst_accn": "A20210112229",
+      "dst_title": "Værgemålsloven",
+      "citations_dropped": 12
+    },
+    {
+      "src_jur": "FO",
+      "dst_jur": "DK",
+      "src_accn": "A20250045729",
+      "src_title": "Bekendtgørelse af retsplejelov for Færøerne",
+      "dst_accn": "A20210112229",
+      "dst_title": "Værgemålsloven",
+      "citations_dropped": 12
+    },
+    {
+      "src_jur": "GL",
+      "dst_jur": "DK",
+      "src_accn": "A20250064229",
+      "src_title": "Bekendtgørelse for Grønland af lov om luftfart",
+      "dst_accn": "A20250129429",
+      "dst_title": "Straffeloven",
+      "citations_dropped": 12
+    },
+    {
+      "src_jur": "GL",
+      "dst_jur": "DK",
+      "src_accn": "B20150169905",
+      "src_title": "Bekendtgørelse for Grønland om lodseriers virksomhed og lodsers pligter",
+      "dst_accn": "A20230034629",
+      "dst_title": "Lodsloven",
+      "citations_dropped": 12
+    },
+    {
+      "src_jur": "FO",
+      "dst_jur": "DK",
+      "src_accn": "B20220092205",
+      "src_title": "Bekendtgørelse for Færøerne om registrering af, underretning om og tilsyn med offentlige og private behandlingssteder m.v.",
+      "dst_accn": "A20260089629",
+      "dst_title": "Sundhedsloven",
+      "citations_dropped": 11
+    },
+    {
+      "src_jur": "GL",
+      "dst_jur": "DK",
+      "src_accn": "A20160158129",
+      "src_title": "Bekendtgørelse af retsplejelov for Grønland",
+      "dst_accn": "A20230109329",
+      "dst_title": "Ophavsretsloven",
+      "citations_dropped": 10
+    },
+    {
+      "src_jur": "GL",
+      "dst_jur": "DK",
+      "src_accn": "A20230118629",
+      "src_title": "Bekendtgørelse af retsplejelov for Grønland",
+      "dst_accn": "A20230109329",
+      "dst_title": "Ophavsretsloven",
+      "citations_dropped": 10
+    },
+    {
+      "src_jur": "GL",
+      "dst_jur": "DK",
+      "src_accn": "A20250100729",
+      "src_title": "Bekendtgørelse af retsplejelov for Grønland",
+      "dst_accn": "A20230109329",
+      "dst_title": "Ophavsretsloven",
+      "citations_dropped": 10
+    },
+    {
+      "src_jur": "GL",
+      "dst_jur": "DK",
+      "src_accn": "B20180062305",
+      "src_title": "Bekendtgørelse for Grønland om anmeldelse, registrering, gebyr samt offentliggørelse m.v. i Erhvervsstyrelsen",
+      "dst_accn": "A20250033129",
+      "dst_title": "Selskabsloven",
+      "citations_dropped": 10
+    },
+    {
+      "src_jur": "GL",
+      "dst_jur": "DK",
+      "src_accn": "B20210270105",
+      "src_title": "Bekendtgørelse for Grønland om anmeldelse, registrering, gebyr samt offentliggørelse m.v. i Erhvervsstyrelsen",
+      "dst_accn": "A20250033129",
+      "dst_title": "Selskabsloven",
+      "citations_dropped": 10
+    },
+    {
+      "src_jur": "FO",
+      "dst_jur": "DK",
+      "src_accn": "B20240078105",
+      "src_title": "Bekendtgørelse for Færøerne om udsættelse med fuldbyrdelse af fængselsstraf og den administrative behandling af sager om benådning (udsættelses- og benådningsbekendtgørelsen)",
+      "dst_accn": "A20250129429",
+      "dst_title": "Straffeloven",
+      "citations_dropped": 10
+    },
+    {
+      "src_jur": "GL",
+      "dst_jur": "DK",
+      "src_accn": "B20080078105",
+      "src_title": "Bekendtgørelse for Grønland om opløsning af erhvervsdrivende fonde (likvidation, konkurs, tvangsopløsning og fusion) (Opløsningsbekendtgørelsen)",
+      "dst_accn": "A20250032129",
+      "dst_title": "Erhvervsfondsloven",
+      "citations_dropped": 9
+    },
+    {
+      "src_jur": "FO",
+      "dst_jur": "DK",
+      "src_accn": "B20080040005",
+      "src_title": "Bekendtgørelse for Færøerne om kapitaldækning",
+      "dst_accn": "A20260043229",
+      "dst_title": "Bekendtgørelse af lov om finansiel virksomhed",
+      "citations_dropped": 8
+    },
+    {
+      "src_jur": "FO",
+      "dst_jur": "DK",
+      "src_accn": "B20100045305",
+      "src_title": "Bekendtgørelse for Færøerne om værgemål",
+      "dst_accn": "A20210112229",
+      "dst_title": "Værgemålsloven",
+      "citations_dropped": 8
+    },
+    {
+      "src_jur": "GL",
+      "dst_jur": "DK",
+      "src_accn": "B20100134605",
+      "src_title": "Bekendtgørelse for Grønland om Garantifonden for indskydere og investorer",
+      "dst_accn": "A20260043229",
+      "dst_title": "Bekendtgørelse af lov om finansiel virksomhed",
+      "citations_dropped": 8
+    },
+    {
+      "src_jur": "GL",
+      "dst_jur": "DK",
+      "src_accn": "B20180138605",
+      "src_title": "Bekendtgørelse om realkreditforhold i Grønland",
+      "dst_accn": "A20250154129",
+      "dst_title": "Bekendtgørelse af lov om realkreditlån og realkreditobligationer m.v.",
+      "citations_dropped": 7
+    },
+    {
+      "src_jur": "GL",
+      "dst_jur": "DK",
+      "src_accn": "B20210270405",
+      "src_title": "Bekendtgørelse for Grønland om registrering og offentliggørelse af oplysninger om ejere i Erhvervsstyrelsen",
+      "dst_accn": "A20250033129",
+      "dst_title": "Selskabsloven",
+      "citations_dropped": 7
+    },
+    {
+      "src_jur": "GL",
+      "dst_jur": "DK",
+      "src_accn": "B20220113705",
+      "src_title": "Bekendtgørelse for Grønland om registrering og offentliggørelse af oplysninger om ejere i Erhvervsstyrelsen",
+      "dst_accn": "A20250033129",
+      "dst_title": "Selskabsloven",
+      "citations_dropped": 7
+    },
+    {
+      "src_jur": "FO",
+      "dst_jur": "DK",
+      "src_accn": "B20230090705",
+      "src_title": "Bekendtgørelse for Færøerne om beregning af straffetiden m.v. (strafberegningsbekendtgørelsen)",
+      "dst_accn": "A20250129429",
+      "dst_title": "Straffeloven",
+      "citations_dropped": 7
+    },
+    {
+      "src_jur": "GL",
+      "dst_jur": "DK",
+      "src_accn": "B20260093005",
+      "src_title": "Bekendtgørelse for Grønland om bobestyrere",
+      "dst_accn": "A20210180729",
+      "dst_title": "Dødsboskifteloven",
+      "citations_dropped": 7
+    },
+    {
+      "src_jur": "GL",
+      "dst_jur": "DK",
+      "src_accn": "B20070150005",
+      "src_title": "Bekendtgørelse for Grønland om kontributionsprincippet",
+      "dst_accn": "A20260043229",
+      "dst_title": "Bekendtgørelse af lov om finansiel virksomhed",
+      "citations_dropped": 6
+    },
+    {
+      "src_jur": "FO",
+      "dst_jur": "DK",
+      "src_accn": "B20090105105",
+      "src_title": "Bekendtgørelse for Færøerne om personer indlagt på psykiatrisk afdeling i henhold til strafferetlig afgørelse",
+      "dst_accn": "A20250129429",
+      "dst_title": "Straffeloven",
+      "citations_dropped": 6
+    },
+    {
+      "src_jur": "GL",
+      "dst_jur": "DK",
+      "src_accn": "B20180076705",
+      "src_title": "Bekendtgørelse for Grønland om overgangsbestemmelser ved anvendelse af visse bestemmelser i årsregnskabsloven",
+      "dst_accn": "A20260040229",
+      "dst_title": "Årsregnskabsloven",
+      "citations_dropped": 6
+    }
+  ]
+}

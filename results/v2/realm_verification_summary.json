@@ -1,0 +1,104 @@
+{
+  "generated_utc": "2026-12-11T09:37:51Z",
+  "overall_verdict": "PASS",
+  "gates": {
+    "gate_d_lean_partition": {
+      "pass": true,
+      "lake_build_exit_code": 0,
+      "forbidden_tokens_found": [],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "axioms_standard_only": true,
+      "corpus_and_realms_10142_bijection_ok": true,
+      "kernel_exact_union_covering_proven": true,
+      "tamper_tests_count": 5,
+      "all_tamper_tests_rejected_by_kernel_decide": true,
+      "tamper_details": {
+        "tamper_duplicate_accn.lean": {
+          "returncode": 1,
+          "rejected_by_kernel_decide": true,
+          "full_error_message": "RealmPartition/tamper_tests/tamper_duplicate_accn.lean:8:67: error: Tactic `decide` proved that the proposition tamperedGlTree.isSorted = true is false"
+        },
+        "tamper_missing_instrument.lean": {
+          "returncode": 1,
+          "rejected_by_kernel_decide": true,
+          "full_error_message": "RealmPartition/tamper_tests/tamper_missing_instrument.lean:8:97: error: Tactic `decide` proved that the proposition dkTree.size + glTree.size + tamperedFoMissing.size = 10142 is false"
+        },
+        "tamper_overlap_dk_gl.lean": {
+          "returncode": 1,
+          "rejected_by_kernel_decide": true,
+          "full_error_message": "RealmPartition/tamper_tests/tamper_overlap_dk_gl.lean:8:84: error: Tactic `decide` proved that the proposition tamperedGlWithStraff.allNotIn dkTree = true is false"
+        },
+        "tamper_overlap_gl_fo.lean": {
+          "returncode": 1,
+          "rejected_by_kernel_decide": true,
+          "full_error_message": "RealmPartition/tamper_tests/tamper_overlap_gl_fo.lean:8:80: error: Tactic `decide` proved that the proposition foTree.allNotIn tamperedGlWithFo = true is false"
+        },
+        "tamper_uncovered_corpus_id.lean": {
+          "returncode": 1,
+          "rejected_by_kernel_decide": true,
+          "full_error_message": "RealmPartition/tamper_tests/tamper_uncovered_corpus_id.lean:8:96: error: Tactic `decide` proved that the proposition corpusSub_15.allIn3 dkTree glTree tamperedFoUncovered = true is false"
+        }
+      },
+      "runtime_seconds": 27.69
+    },
+    "gate_a_citation_elimination_reconciliation": {
+      "pass": true,
+      "identity_check": "2839 - 219 + 86 == 2706",
+      "explicit_cross_realm_preserved": 68,
+      "homonymy_collisions_total": 2638,
+      "resolved_same_realm": 858,
+      "resolved_para_exists_pct": 94.06,
+      "recovered_internal_self_refs": 10,
+      "dropped_with_log": 1770,
+      "remaining_homonymies_all_realms": 0,
+      "remaining_cross_strict_disjoint": 0,
+      "L2_greenland_GL_nontrivial_sccs": 0,
+      "L2_faroe_FO_nontrivial_sccs": 1,
+      "L2_faroe_FO_no_misattr_nontrivial_sccs": 1,
+      "p1_01_audited_regression_checks_passed": true,
+      "p1_01_mismatches": []
+    },
+    "gate_b_straffeloven_drop": {
+      "pass": true,
+      "raw_weighted_in": 3339,
+      "dk_weighted_in": 2698,
+      "eliminated": 641,
+      "drop_pct": 19.2,
+      "target_range_pct": [
+        18.3,
+        20.3
+      ]
+    },
+    "gate_c_30_sample_xml_spot_check_and_dk_recall": {
+      "pass": true,
+      "gl_fo_random_seed": 20261211,
+      "gl_fo_verified_count": 30,
+      "gl_fo_total_sampled": 30,
+      "gl_fo_failures": [],
+      "dk_recall_random_seed": 20261212,
+      "dk_recall_population_high_risk": 176,
+      "dk_recall_verified_count": 25,
+      "dk_recall_total_sampled": 25,
+      "dk_recall_failures": [],
+      "all_rules_have_ge2_verbatim_examples": true,
+      "active_rules_count": 16
+    },
+    "gate_e_runtime_and_size": {
+      "pass": true,
+      "total_runtime_seconds": 41.18,
+      "step_runtimes_seconds": {
+        "step1_classify": 9.43,
+        "step2_lean_clean_build_and_5_tampers": 27.69,
+        "step3_decontaminate_graph": 2.47,
+        "step4_spot_check_and_dk_recall": 1.5
+      },
+      "build_dir_total_mb": 46.35,
+      "largest_file": "lean_realm/.lake/build/lib/lean/RealmPartition/Data.olean",
+      "largest_file_mb": 21.29
+    }
+  }
+}

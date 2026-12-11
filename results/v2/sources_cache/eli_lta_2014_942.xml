@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Dokument SchemaLocation="https://www.retsinformation.dk/offentlig/xml/schemas/2013/08/13/BEKH.Retsinfo.LexDania_2.1.xsd">
+  <Meta>
+    <DocumentType>BEK H#LOKDOK04</DocumentType>
+    <Rank>B</Rank>
+    <AccessionNumber>B20140094205</AccessionNumber>
+    <DocumentId>AE002104</DocumentId>
+    <UniqueDocumentId>164566</UniqueDocumentId>
+    <DocumentTitle>Bekendtgørelse om satsreguleringsprocenten, tilpasningsprocenten og satstilpasningsprocenten samt puljebeløbet for finansåret 2015</DocumentTitle>
+    <Year>2014</Year>
+    <DiesSigni>2014-08-25</DiesSigni>
+    <DateOfSubmit id="submit_1" />
+    <StartDate REFid="submit_1">2014-08-29</StartDate>
+    <EndDate REFid="submit_1">2020-03-20</EndDate>
+    <Status>Valid</Status>
+    <Number>942</Number>
+    <AnnouncedIn>Lovtidende A</AnnouncedIn>
+    <DiesEdicti>2014-08-29</DiesEdicti>
+    <Concerns id="concerns_1" />
+    <Ref_Accn REFid="concerns_1">A20200023729</Ref_Accn>
+    <Ref_Af REFid="concerns_1">2020-02-27</Ref_Af>
+    <Ref_Text REFid="concerns_1">Bekendtgørelse af lov om en satsreguleringsprocent</Ref_Text>
+    <Republished>Nej</Republished>
+    <Sign id="sign" />
+    <Signature REFid="sign">Bjarne Corydon</Signature>
+    <Sub-Sign id="subsign" />
+    <Signature REFid="subsign">Anders Borup Christensen</Signature>
+    <PlaceOfSignature>Finansministeriet</PlaceOfSignature>
+    <JournalNumber>Finansministeriet, j.nr. 14/02288</JournalNumber>
+    <Ministry>Finansministeriet</Ministry>
+  </Meta>
+  <TitelGruppe>
+    <Titel>
+      <Linea>
+        <Char>Bekendtgørelse om satsreguleringsprocenten, tilpasningsprocenten og satstilpasningsprocenten samt puljebeløbet for finansåret 2015</Char>
+      </Linea>
+    </Titel>
+  </TitelGruppe>
+  <DokumentIndhold>
+    <Indledning>
+      <Exitus>
+        <Linea>
+          <Char>I medfør af § 6 i lov nr. 373 af 28. maj 2003 om en satsreguleringsprocent fastsættes i overensstemmelse med bekendtgørelse nr. 941 af 25. august 2014 om beregning af satsreguleringsprocenten m.v.:</Char>
+        </Linea>
+      </Exitus>
+    </Indledning>
+    <Afsnit id="Afs0">
+      <Kapitel id="Kap0">
+        <ParagrafGruppe id="Kap0_X1">
+          <Paragraf id="Par1" localId="1">
+            <Explicatus>§ 1.</Explicatus>
+            <Stk id="Par1_Stk1">
+              <Exitus>
+                <Linea>
+                  <Char>Satsreguleringsprocenten for finansåret 2015 udgør 1,5, jf. § 2 i lov om en satsreguleringsprocent.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="Par2" localId="2">
+            <Explicatus>§ 2.</Explicatus>
+            <Stk id="Par2_Stk1">
+              <Exitus>
+                <Linea>
+                  <Char>Tilpasningsprocenten for finansåret 2015 udgør -0,5, jf. § 3 i lov om en satsreguleringsprocent.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="Par3" localId="3">
+            <Explicatus>§ 3.</Explicatus>
+            <Stk id="Par3_Stk1">
+              <Exitus>
+                <Linea>
+                  <Char>Satstilpasningsprocenten for finansåret 2015 udgør -0,5, jf. § 4 i lov om en satsreguleringsprocent.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="Par4" localId="4">
+            <Explicatus>§ 4.</Explicatus>
+            <Stk id="Par4_Stk1">
+              <Exitus>
+                <Linea>
+                  <Char>Der anvendes ikke noget puljebeløb i finansåret 2015, jf. § 5 i lov om en satsreguleringsprocent.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+      </Kapitel>
+    </Afsnit>
+  </DokumentIndhold>
+  <UnderskriftGruppe>
+    <UnderskriftStedDato />
+    <Underskriver />
+  </UnderskriftGruppe>
+</Dokument>

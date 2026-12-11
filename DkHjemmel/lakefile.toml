@@ -1,0 +1,6 @@
+name = "dk_hjemmel"
+version = "0.1.0"
+defaultTargets = ["DkHjemmel"]
+
+[[lean_lib]]
+name = "DkHjemmel"

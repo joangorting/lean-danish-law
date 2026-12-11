@@ -1,0 +1,10 @@
+name = "DkRules"
+version = "0.1.0"
+defaultTargets = ["DkRules", "dkrules_eval"]
+
+[[lean_lib]]
+name = "DkRules"
+
+[[lean_exe]]
+name = "dkrules_eval"
+root = "Main"

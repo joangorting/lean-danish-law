@@ -1,0 +1,6 @@
+name = "dk_definitions"
+version = "0.1.0"
+defaultTargets = ["DkDefinitions"]
+
+[[lean_lib]]
+name = "DkDefinitions"

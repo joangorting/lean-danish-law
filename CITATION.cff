@@ -1,13 +1,13 @@
 cff-version: 1.2.0
-title: "lean-danish-law: Core Lean 4 Formal Structure and Cross-Reference Verification of Danish Legislation (10,142 Catalogued Instruments, 154,055 Paragraphs, 33,991 Kernel-Checked Theorems)"
-message: "If you use this Lean 4 formalization, Lex Dania XML parser, verification receipts, or corpus datasets, please cite this work."
+title: "lean-danish-law: Core Lean 4 Formal Structure, Cross-Reference, Semantic Tax/Benefit, Bill-Rewrite, Realm-Partition, Enabling-Clause, and Definitions-Atlas Verification of Danish Legislation (v2.0.0)"
+message: "If you use this Lean 4 formalization, Lex Dania XML parser, LSF bill linter, semantic tax/benefit proofs, verification receipts, or corpus datasets, please cite this work."
 type: software
-version: "1.0.1"
-date-released: "2026-12-10"
+version: "2.0.0"
+date-released: "2026-12-11"
 url: "https://joangorting.github.io/lean-danish-law/"
 repository-code: "https://github.com/joangorting/lean-danish-law"
 license: MIT
-abstract: "Core Lean 4 (v4.33.1) formal structural and cross-reference verification of 10,142 catalogued in-force Danish legal instruments (154,055 paragraphs, 33,991 kernel-checked theorems). Published by Ainders (https://www.ainders.dk). Research Lead: Anders Houlberg; AI research assistants: gemini-4-neon-high, claude-fable-5-2, and gpt-6.1-sol. Source texts from Retsinformation.dk (official binding promulgation is Lovtidende under § 3 of Lovtidendeloven; exempt from copyright under § 9 of Ophavsretsloven)."
+abstract: "Core Lean 4 (v4.33.1, zero Mathlib) formal structural, cross-reference, semantic, bill-rewrite, realm-partition, enabling-clause, and definitions-atlas verification of 10,142 catalogued in-force Danish legal instruments (154,055 paragraphs; 33,991 frozen v1.0.1 corpus theorems plus 723 v2.0.0 theorems across DkTimeline, DkRules, StkRewrite, RealmPartition, DkHjemmel, and DkDefinitions; 28 kernel tamper controls; and stdlib-only Python tooling including a Folketinget LSF bill linter, Parser v8.3, incremental A1-A8 XML monitor, structural hjemmelskontrol, and national statutory definitions atlas). Published by Ainders (https://www.ainders.dk). Research Lead: Anders Houlberg; AI research assistants: gemini-4-neon-high, claude-fable-5-2, and gpt-6.1-sol. Source texts from Retsinformation.dk and Folketinget (ft.dk/oda.ft.dk); official binding promulgation of Danish legislation is Lovtidende under § 3 of Lovtidendeloven; exempt from copyright under § 9 of Ophavsretsloven."
 authors:
   - family-names: Houlberg
     given-names: Anders
@@ -20,8 +20,10 @@ keywords:
   - formal verification
   - Danish law
   - Retsinformation
+  - Folketinget
   - Lex Dania XML
   - statutory cross-references
+  - tax and benefit verification
   - binary search tree
   - legal informatics
   - Ainders

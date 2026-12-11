@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Dokument id="ide4bd612c-b0fd-48e4-98f9-243d4be6b2bc" SchemaLocation="http://www.retsinformation.dk/offentlig/xml/schemas/2025/08/19/BEKH.Retsinfo.LexDania_2.1.xsd">
+  <Meta id="id5c0217a4-a0e6-4caa-a056-f1ed4f8c1607">
+    <DocumentType>BEK H#LOKDOK04</DocumentType>
+    <Rank>B</Rank>
+    <AccessionNumber>B20250105605</AccessionNumber>
+    <DocumentId>AE003356</DocumentId>
+    <UniqueDocumentId>251342</UniqueDocumentId>
+    <DocumentTitle>Bekendtgørelse om satsreguleringsprocenten, tilpasningsprocenten og satstilpasningsprocenten for finansåret 2026</DocumentTitle>
+    <Year>2025</Year>
+    <DiesSigni>2025-08-25</DiesSigni>
+    <DateOfSubmit id="submit_1" />
+    <StartDate REFid="submit_1">2025-08-27</StartDate>
+    <EndDate REFid="submit_1">2025-12-12</EndDate>
+    <Status>Valid</Status>
+    <Number>1056</Number>
+    <AnnouncedIn>Lovtidende A</AnnouncedIn>
+    <DiesEdicti>2025-08-27</DiesEdicti>
+    <Concerns id="concerns_1" />
+    <Ref_Accn REFid="concerns_1">A20200023729</Ref_Accn>
+    <Ref_Af REFid="concerns_1">2020-02-27</Ref_Af>
+    <Ref_Text REFid="concerns_1">Bekendtgørelse af lov om en satsreguleringsprocent</Ref_Text>
+    <Republished>Nej</Republished>
+    <Sign id="sign" />
+    <Signature REFid="sign">Nicolai Wammen</Signature>
+    <Sub-Sign id="subsign" />
+    <Signature REFid="subsign">Paul Lassenius Kramp</Signature>
+    <PlaceOfSignature>Finansministeriet</PlaceOfSignature>
+    <JournalNumber>Finansmin., j.nr.2025-3766</JournalNumber>
+    <Ministry>Finansministeriet</Ministry>
+  </Meta>
+  <TitelGruppe id="id73ac54c0-ae75-4299-ac73-fbc805e95762">
+    <Titel id="id227fa4f6-22f7-4568-8149-7e953f3a09e0">
+      <Linea>
+        <Char>Bekendtgørelse om satsreguleringsprocenten, tilpasningsprocenten og satstilpasningsprocenten for finansåret 2026</Char>
+      </Linea>
+    </Titel>
+  </TitelGruppe>
+  <DokumentIndhold id="idadb10a77-4838-4612-8d05-e0462cc2aa38">
+    <Indledning id="id511a0c53-2d87-4612-b205-e8a23d6fbf32">
+      <Exitus>
+        <Linea>
+          <Char>I medfør af § 6 i lov om en satsreguleringsprocent, jf. lovbekendtgørelse nr. 237 af 27. februar 2020, fastsættes i overensstemmelse med bekendtgørelse nr. 850 af 20. august 2019 om beregning af satsreguleringsprocenten m.v.:</Char>
+        </Linea>
+      </Exitus>
+    </Indledning>
+    <Afsnit id="idb8aa7ab0-98dc-42b3-8db7-3a9986247592" localId="1">
+      <Kapitel id="idc9765fad-64a8-4d59-b680-93b99b8ccff3" localId="1">
+        <ParagrafGruppe>
+          <Paragraf id="id72909457-4f33-403c-a833-94e84d4daf2d" localId="1">
+            <Explicatus>§ 1.</Explicatus>
+            <Stk id="id35615494-d07f-4244-9405-e67b54e84eb8">
+              <Exitus>
+                <Linea>
+                  <Char>Satsreguleringsprocenten for finansåret 2026 udgør 4,5, jf. § 2 i lov om en satsreguleringsprocent.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="idd5cd310c-f7e1-400d-a39c-8fa8be42c44b" localId="2">
+            <Explicatus>§ 2.</Explicatus>
+            <Stk id="id7de4a411-b0ca-4c14-b317-acf4782bf7b0">
+              <Exitus>
+                <Linea>
+                  <Char>Tilpasningsprocenten for finansåret 2026 udgør 2,8, jf. § 3 i lov om en satsreguleringsprocent.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="idb7064679-13e7-40b7-bb31-45b2f448f7e6" localId="3">
+            <Explicatus>§ 3.</Explicatus>
+            <Stk id="iddb44e8e8-761c-4ed9-afce-868379a029c3">
+              <Exitus>
+                <Linea>
+                  <Char>Satstilpasningsprocenten for finansåret 2026 udgør 2,5, jf. § 4 i lov om en satsreguleringsprocent.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id8961d682-5b32-4bf8-a394-30ab8d173b6d" localId="4">
+            <Explicatus>§ 4.</Explicatus>
+            <Stk id="id580d0ba4-1fe2-43d9-8abf-291db3b7128d">
+              <Exitus>
+                <Linea>
+                  <Char>Bekendtgørelsen træder i kraft den 31. august 2025.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+      </Kapitel>
+    </Afsnit>
+  </DokumentIndhold>
+  <UnderskriftGruppe id="idafcc94af-d8f1-4b21-bf40-7a562a02af24">
+    <UnderskriftStedDato />
+    <Underskriver />
+  </UnderskriftGruppe>
+</Dokument>

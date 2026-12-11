@@ -1,0 +1,342 @@
+{
+  "verdict": "PASS",
+  "runtime_seconds": 8.947,
+  "build_dir_mb": 0.94,
+  "gates": {
+    "Gate1_GrammarCatalogue": {
+      "pass": true,
+      "detail": {
+        "total_rykningsklausul": 39,
+        "total_stk_shifts": 33,
+        "total_nr_shifts": 6,
+        "unclassified_rykningsklausul": 0,
+        "phase_b_missed_9_shifts_found": 9,
+        "total_repeal_and_insert": 2,
+        "total_der_bliver_continuations": 25,
+        "total_der_bliver_pairs": 26,
+        "total_efter_para_stk_indsaettes": 2,
+        "by_construct": {
+          "DER_BLIVER_STK_CONTINUATION": 25,
+          "EFTER_PARA_STK_INDSAETTES": 2,
+          "NR_SHIFT_PAIR_OG": 2,
+          "NR_SHIFT_RANGE": 2,
+          "NR_SHIFT_SINGLE": 2,
+          "PARA_REPEAL_AND_INSERT": 1,
+          "STK_SHIFT_PAIR_OG": 8,
+          "STK_SHIFT_RANGE_DASH": 14,
+          "STK_SHIFT_RANGE_TIL": 1,
+          "STK_SHIFT_SINGLE": 10,
+          "UNIT_REPEAL_AND_INSERT": 1
+        },
+        "all_rykningsklausul_well_formed": true
+      }
+    },
+    "Gate2_DriftFalsePositiveDropItemLevel": {
+      "pass": true,
+      "detail": {
+        "baseline_fpr": "58.0% (29/50)",
+        "v2_fpr": "0.0% (0/21)",
+        "v2_drift_tp": 21,
+        "v2_drift_fp": 0,
+        "v2_drift_fn": 0,
+        "v2_non_drift_items_exact_match": true
+      }
+    },
+    "Gate3_IntraStatuteShiftAlertsItemLevel": {
+      "pass": true,
+      "detail": {
+        "total_alerts": 28,
+        "unique_citing_sites": 14,
+        "by_bill": {
+          "L 83": 7,
+          "L 89": 2,
+          "L 102": 1,
+          "L 103": 3,
+          "L 106": 9,
+          "L 110": 6
+        },
+        "phase_b_baseline_preserved": true,
+        "all_4_newly_caught_live_defects": true,
+        "noop_replacement_alerts": 1,
+        "missing_items": [],
+        "extra_items": []
+      }
+    },
+    "Gate4_NoFalseHighParaRepealL106_15b": {
+      "pass": true,
+      "detail": {
+        "l106_high_para_repeals": 0,
+        "total_high_para_repeals": 0,
+        "has_15b": false
+      }
+    },
+    "Gate5_AddressMapInvariants": {
+      "pass": true,
+      "detail": {
+        "sections_checked": 42,
+        "sections_passing": 42,
+        "stk_shifts_modeled": 33,
+        "der_bliver_clauses_checked": 25,
+        "der_bliver_pairs_checked": 26,
+        "der_bliver_mismatches": 0
+      }
+    },
+    "Gate6_Lean4CleanBuildAnd100PctAxioms": {
+      "pass": true,
+      "detail": {
+        "lake_clean_rc": 0,
+        "lake_build_rc": 0,
+        "axiom_check_rc": 0,
+        "lean_files_checked": 30,
+        "forbidden_tokens_checked": 15,
+        "forbidden_hits": [],
+        "total_theorems": 331,
+        "theorems_axiom_audited": 331,
+        "axiom_breakdown": {
+          "[Classical.choice, Quot.sound, propext]": 30,
+          "[Quot.sound, propext]": 33,
+          "none (pure kernel decide)": 268
+        },
+        "bad_axioms": [],
+        "clean_lean_seconds": 5.744
+      }
+    },
+    "Gate7_LeanTamperTestsFail": {
+      "pass": true,
+      "detail": {
+        "total_tampers": 9,
+        "rejected_by_kernel": 9,
+        "results": [
+          {
+            "file": "Tamper1_WrongDelta.lean",
+            "exit_code": 1,
+            "failed_as_expected": true,
+            "exact_decide_refutation": true,
+            "first_error": "StkRewrite/tamper_tests/Tamper1_WrongDelta.lean:16:2: error: Tactic `decide` proved that the proposition"
+          },
+          {
+            "file": "Tamper2_DroppedMapping.lean",
+            "exit_code": 1,
+            "failed_as_expected": true,
+            "exact_decide_refutation": true,
+            "first_error": "StkRewrite/tamper_tests/Tamper2_DroppedMapping.lean:18:2: error: Tactic `decide` proved that the proposition"
+          },
+          {
+            "file": "Tamper3_CollisionInsertWithoutShift.lean",
+            "exit_code": 1,
+            "failed_as_expected": true,
+            "exact_decide_refutation": true,
+            "first_error": "StkRewrite/tamper_tests/Tamper3_CollisionInsertWithoutShift.lean:14:2: error: Tactic `decide` proved that the proposition"
+          },
+          {
+            "file": "Tamper4_NonInjectivePairShift.lean",
+            "exit_code": 1,
+            "failed_as_expected": true,
+            "exact_decide_refutation": true,
+            "first_error": "StkRewrite/tamper_tests/Tamper4_NonInjectivePairShift.lean:16:2: error: Tactic `decide` proved that the proposition"
+          },
+          {
+            "file": "Tamper5_PureRepealMisclassification.lean",
+            "exit_code": 1,
+            "failed_as_expected": true,
+            "exact_decide_refutation": true,
+            "first_error": "StkRewrite/tamper_tests/Tamper5_PureRepealMisclassification.lean:15:2: error: Tactic `decide` proved that the proposition"
+          },
+          {
+            "file": "Tamper6_WrongCompositionOrder.lean",
+            "exit_code": 1,
+            "failed_as_expected": true,
+            "exact_decide_refutation": true,
+            "first_error": "StkRewrite/tamper_tests/Tamper6_WrongCompositionOrder.lean:20:2: error: Tactic `decide` proved that the proposition"
+          },
+          {
+            "file": "Tamper7_MalformedRangeShift.lean",
+            "exit_code": 1,
+            "failed_as_expected": true,
+            "exact_decide_refutation": true,
+            "first_error": "StkRewrite/tamper_tests/Tamper7_MalformedRangeShift.lean:11:2: error: Tactic `decide` proved that the proposition"
+          },
+          {
+            "file": "Tamper8_DuplicateBaseAddrs.lean",
+            "exit_code": 1,
+            "failed_as_expected": true,
+            "exact_decide_refutation": true,
+            "first_error": "StkRewrite/tamper_tests/Tamper8_DuplicateBaseAddrs.lean:14:2: error: Tactic `decide` proved that the proposition"
+          },
+          {
+            "file": "Tamper9_ZeroSubsectionShift.lean",
+            "exit_code": 1,
+            "failed_as_expected": true,
+            "exact_decide_refutation": true,
+            "first_error": "StkRewrite/tamper_tests/Tamper9_ZeroSubsectionShift.lean:11:2: error: Tactic `decide` proved that the proposition"
+          }
+        ]
+      }
+    },
+    "Gate8_RawXmlEvidenceVerified": {
+      "pass": true,
+      "detail": {
+        "defect_quotes": 4,
+        "fp_class_quotes": 5
+      }
+    },
+    "Gate9_AdversarialCompositionAndGrammar": {
+      "pass": true,
+      "detail": {
+        "adv1_cancelling_shifts_zero_fp": true,
+        "adv2_double_chained_pre_coords_and_dedup": true,
+        "adv3_three_item_og_list_shift": true,
+        "adv4_malformed_range_and_pair_rejected": true,
+        "adv5_der_bliver_25_exact_set_agreement": true,
+        "adv6_noop_replacement_L106_nr54_unmasked": true
+      }
+    },
+    "Gate10_RuntimeAndSizeBudget": {
+      "pass": true,
+      "detail": {
+        "runtime_s": 8.947,
+        "build_dir_mb": 0.94
+      }
+    }
+  },
+  "confusion_matrix": {
+    "INFO_POST_LBK_DRIFT_internal_issues": {
+      "baseline_phase_a": {
+        "TP": 21,
+        "FP": 29,
+        "FN": 0,
+        "FPR": 0.58,
+        "Precision": 0.42
+      },
+      "track7_lsf_linter_v2": {
+        "TP": 21,
+        "FP": 0,
+        "FN": 0,
+        "FPR": 0.0,
+        "Precision": 1.0
+      },
+      "delta_fp": -29
+    },
+    "intra_statute_shift_alerts": {
+      "baseline_phase_a": {
+        "TP": 24,
+        "FP": 0,
+        "FN": 4,
+        "Recall": 0.8571428571428571,
+        "Precision": 1.0
+      },
+      "track7_lsf_linter_v2": {
+        "TP": 28,
+        "FP": 0,
+        "FN": 0,
+        "Recall": 1.0,
+        "Precision": 1.0
+      },
+      "delta_tp": 4,
+      "delta_fn": -4
+    },
+    "stk_rykningsklausul_detection": {
+      "baseline_phase_a": {
+        "TP": 24,
+        "FP": 0,
+        "FN": 9,
+        "Recall": 0.7272727272727273,
+        "Precision": 1.0
+      },
+      "track7_lsf_linter_v2": {
+        "TP": 33,
+        "FP": 0,
+        "FN": 0,
+        "Recall": 1.0,
+        "Precision": 1.0
+      },
+      "delta_tp": 9,
+      "delta_fn": -9
+    },
+    "HIGH_PARA_REPEAL_blast_radius": {
+      "baseline_phase_a": {
+        "TP": 0,
+        "FP": 1,
+        "FN": 0
+      },
+      "track7_lsf_linter_v2": {
+        "TP": 0,
+        "FP": 0,
+        "FN": 0
+      },
+      "delta_fp": -1
+    }
+  },
+  "axiom_audit_summary": {
+    "total_theorems": 331,
+    "audited_theorems": 331,
+    "breakdown": {
+      "[Classical.choice, Quot.sound, propext]": 30,
+      "[Quot.sound, propext]": 33,
+      "none (pure kernel decide)": 268
+    },
+    "disallowed_axioms": []
+  },
+  "raw_evidence": {
+    "newly_caught_live_defects": [
+      {
+        "id": "L89_para68_stk2_nr2",
+        "bill": "L 89 § 7, nr. 6",
+        "bill_xml": "6. Efter § 93, stk. 2, indsættes som nyt stykke: Stk. 3. For en friplejeboligleverandør, hvor friplejeboligbebyggelsen er godkendt af socialtilsynet, jf. § 5, stk. 1, i lov om socialtilsyn, kan certifikationen til at levere ydelser efter lov om social service tilbagekaldes af Sun...",
+        "statute": "LBK nr 1254 af 27/10/2025 (A20250125429.xml) § 68, stk. 2, nr. 2",
+        "statute_xml": "...rtagelsesdagen, eller 2) hvis der er truffet afgørelse om tilbagekaldelse af tilsagnet om ydelsesstøtte efter § 93, stk. 3, og hvis der ikke ydes ydelsesstøtte efter overtagelsesdagen. Stk. 3. Et beløb svarende til prisnedsættelsen fradrages ..."
+      },
+      {
+        "id": "L89_para97_nr2",
+        "bill": "L 89 § 7, nr. 6",
+        "bill_xml": "6. Efter § 93, stk. 2, indsættes som nyt stykke: Stk. 3. For en friplejeboligleverandør, hvor friplejeboligbebyggelsen er godkendt af socialtilsynet, jf. § 5, stk. 1, i lov om socialtilsyn, kan certifikationen til at levere ydelser efter lov om social service tilbagekaldes af Sun...",
+        "statute": "LBK nr 1254 af 27/10/2025 (A20250125429.xml) § 97, nr. 2",
+        "statute_xml": "...ldelse af certifikation, jf. § 93, stk. 1 og 2, eller 2) tilbagekaldelse af støttetilsagn og godkendelse, jf. § 93, stk. 3, vedrørende boliger og servicearealer."
+      },
+      {
+        "id": "L106_para13_stk3",
+        "bill": "L 106 § 4, nr. 27",
+        "bill_xml": "27. § 8 a, stk. 4, ophæves. Stk. 5-7 bliver herefter stk. 4-6.",
+        "statute": "LBK nr 1539 af 18/11/2025 (A20250153929.xml) § 13, stk. 3, 2. pkt.",
+        "statute_xml": "...relser udstedt i medfør heraf. 1. pkt. finder ikke anvendelse på § 8 b og bekendtgørelser udstedt i medfør af § 8 a, stk. 6. Stk. 4. Stk. 1 er ikke til hinder for, at Finanstilsynet af egen drift videregiver fortrolige oplysninger i summarisk ..."
+      },
+      {
+        "id": "L106_para13_stk9_noop_nr54",
+        "bill": "L 106 § 4, nr. 51 & nr. 54",
+        "bill_xml": "54. I § 13, stk. 7 og 9, der bliver stk. 8 og 10, ændres »jf. stk. 6« til: »jf. stk. 7«.",
+        "statute": "LBK nr 1539 af 18/11/2025 (A20250153929.xml) § 13, stk. 9",
+        "statute_xml": "...jere administrativ myndighed eller indbringes for domstolene. Stk. 9. Videregivelse af fortrolige oplysninger i medfør af stk. 6, nr. 2, 5, 6 og 10, kan alene ske, hvis de myndigheder eller organer, som har afgivet oplysningerne, har givet deres ud..."
+      }
+    ],
+    "eliminated_fp_classes": [
+      {
+        "class": "L106_Sec4_nr61_repeal_and_insert_22_drift_FPs_and_1_HIGH_PARA_REPEAL_FP",
+        "count_drift_fps_eliminated": 22,
+        "count_high_para_repeal_fps_eliminated": 1,
+        "bill_xml": "61. §§ 15 a og 15 b ophæves og i stedet indsættes: § 15 a. Indbringes en reaktion, der offentliggøres i henhold til § 15, stk. 1, nr. 1 og 2, for Erhvervsankenævnet eller domstolene, skal dette fremgå af Finanstilsynets offentliggørelse, og det efterfølgende resultat af Erhvervsa..."
+      },
+      {
+        "class": "L106_Sec4_nr46_stk_pair_shift_3_drift_FPs",
+        "count_drift_fps_eliminated": 3,
+        "bill_xml": "46. § 12, stk. 2-5, ophæves. Stk. 6 og 7 bliver herefter stk. 2 og 3."
+      },
+      {
+        "class": "L102_Sec1_nr3_stk_wrapped_para_174a_2_drift_FPs",
+        "count_drift_fps_eliminated": 2,
+        "bill_xml": "3. Efter § 174 indsættes: § 174 a. Ansatte i politiet, der som led i deres tjeneste skal afgive vidneforklaring i en straffesag, kan afgive forklaring ved anvendelse af telekommunikation med billede, medmindre retten finder det betænkeligt, i sager, 1) hvor der forventeligt ikke ..."
+      },
+      {
+        "class": "L89_Sec1_nr3_fragment_external_context_1_drift_FP",
+        "count_drift_fps_eliminated": 1,
+        "bill_xml": "3. I § 3, stk. 1, nr. 2, ændres »§ 148 a, stk. 4« til: »§ 148 a, stk. 3«.",
+        "statute_xml": "... 8, i lov om social service og § 158, stk. 1, i barnets lov, eller fra den ansvarlige kommunalbestyrelse, jf. § 148 a, stk. 4, i lov om social service og § 157, stk. 1, i barnets lov. Stk. 2. Socialtilsynet skal efter anmodning fra den anbringen..."
+      },
+      {
+        "class": "L102_Sec1_nr6_fragment_external_context_1_drift_FP",
+        "count_drift_fps_eliminated": 1,
+        "bill_xml": "6. I § 721, stk. 1, nr. 3, ændres »§§ 10 b eller 89« til: »§ 10 b, § 61, stk. 1, eller § 89«, efter »ubetydelig« indsættes: »yderligere«, og efter »idømt,« indsættes: »at der ikke ville ske betydelige ændringer af bestemmelser om straffens fuldbyrdelse,«.",
+        "statute_xml": "...or videre forfølgning i øvrigt ikke kan ventes at føre til, at sigtede findes skyldig, 3) hvor straffelovens §§ 10 b eller 89 ville være anvendelig, hvis sigtede var at finde skyldig, når det skønnes, at ingen eller kun en ubetydelig st..."
+      }
+    ]
+  }
+}

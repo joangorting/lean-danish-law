@@ -1,0 +1,102 @@
+'DkRules.Indexation.reguleringstal2026_eq' does not depend on any axioms
+'DkRules.Indexation.reguleringstalFor?_2026' does not depend on any axioms
+'DkRules.Indexation.reguleringstalFor?_out_of_range' depends on axioms: [propext, Quot.sound]
+'DkRules.Indexation.reguleringstal2025_eq' does not depend on any axioms
+'DkRules.Indexation.reguleringstal2024_eq' does not depend on any axioms
+'DkRules.Indexation.regulate20_dvd_100' does not depend on any axioms
+'DkRules.Indexation.regulate20_mono_base' depends on axioms: [propext, Quot.sound]
+'DkRules.Indexation.regulate20_mono_reg' depends on axioms: [propext, Quot.sound]
+'DkRules.Indexation.personfradrag2026_eq' does not depend on any axioms
+'DkRules.Indexation.kapitalGr2026_eq' does not depend on any axioms
+'DkRules.Indexation.mellemskatGr2026_eq' does not depend on any axioms
+'DkRules.Indexation.topskatGr2026_eq' does not depend on any axioms
+'DkRules.Indexation.boerneAftrapGr2026_eq' does not depend on any axioms
+'DkRules.Indexation.toptopskatGr2026_eq' does not depend on any axioms
+'DkRules.Indexation.aktieGr2026_eq' does not depend on any axioms
+'DkRules.Indexation.bracket_ordering_2026' does not depend on any axioms
+'DkRules.Personskat.sub_step' depends on axioms: [propext, Quot.sound]
+'DkRules.Personskat.bracket_step' depends on axioms: [propext, Quot.sound]
+'DkRules.Personskat.totalPersonalTax_zero' depends on axioms: [propext]
+'DkRules.Personskat.effMellemPersBps_skatteloft' depends on axioms: [propext, Quot.sound]
+'DkRules.Personskat.effMellemKapBps_skatteloft' depends on axioms: [propext, Quot.sound]
+'DkRules.Personskat.skatteloft_binds_iff_2026' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DkRules.Personskat.totalPersonalTax_step' depends on axioms: [propext, Quot.sound]
+'DkRules.Personskat.totalPersonalTax_mono' depends on axioms: [propext, Quot.sound]
+'DkRules.Personskat.marginalTaxRateBps_mono' depends on axioms: [propext, Quot.sound]
+'DkRules.Personskat.marginalTaxRate_region1' depends on axioms: [propext, Quot.sound]
+'DkRules.Personskat.marginalTaxRate_region2' depends on axioms: [propext, Quot.sound]
+'DkRules.Personskat.marginalTaxRate_region3' depends on axioms: [propext, Quot.sound]
+'DkRules.Personskat.marginalTaxRate_region4' depends on axioms: [propext, Quot.sound]
+'DkRules.Personskat.marginalTaxRate_region5' depends on axioms: [propext, Quot.sound]
+'DkRules.Personskat.marginalTaxRate_bounds_general' depends on axioms: [propext, Quot.sound]
+'DkRules.Personskat.marginalTaxRate_2026_bounds' depends on axioms: [propext, Quot.sound]
+'DkRules.Personskat.personskat_no_cliff_2026' depends on axioms: [propext, Quot.sound]
+'DkRules.Personskat.kapitalMellemskatNet_zero_of_le' depends on axioms: [propext, Quot.sound]
+'DkRules.Personskat.kapitalMellemskatNet_mono_k' does not depend on any axioms
+'DkRules.Personskat.kapitalMellemskatNet_step_k_le' depends on axioms: [propext, Quot.sound]
+'DkRules.Personskat.totalCapitalMarginalRate_2026_le_4200' depends on axioms: [propext, Quot.sound]
+'DkRules.Personskat.marriedCoupleTax_le_unmarried' depends on axioms: [propext, Quot.sound]
+'DkRules.Personskat.marriedCoupleTax_eq_unmarried_of_both_ge' depends on axioms: [propext, Quot.sound]
+'DkRules.Personskat.marriedCoupleTax_step_left' depends on axioms: [propext, Quot.sound]
+'DkRules.Personskat.marriedCoupleTax_secondary_earner_first_krone' depends on axioms: [propext, Quot.sound]
+'DkRules.Boerneydelse.mod24_eliminates_split_rounding_anomaly' depends on axioms: [propext, Quot.sound]
+'DkRules.Boerneydelse.mod12_not_mod24_monthly_split_anomaly' depends on axioms: [propext, Quot.sound]
+'DkRules.Boerneydelse.mod12_not_mod24_quarterly_split_anomaly' depends on axioms: [propext, Quot.sound]
+'DkRules.Boerneydelse.base2011_age3to6_quarterly_split_anomaly' depends on axioms: [propext]
+'DkRules.Boerneydelse.ungeydelse_2025_monthly_split_anomaly' depends on axioms: [propext]
+'DkRules.Boerneydelse.boerneydelse_2026_all_dvd_24' depends on axioms: [propext]
+'DkRules.Boerneydelse.netBenefitExact_le_gross' does not depend on any axioms
+'DkRules.Boerneydelse.netBenefitExact_antitone' depends on axioms: [propext, Quot.sound]
+'DkRules.Boerneydelse.netBenefitExact_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DkRules.Boerneydelse.netBenefitExact_zero_of_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DkRules.Boerneydelse.marginal_phaseout_le_200' depends on axioms: [propext, Quot.sound]
+'DkRules.Boerneydelse.marginal_phaseout_zero_below' depends on axioms: [propext, Quot.sound]
+'DkRules.Boerneydelse.marginal_phaseout_zero_above' depends on axioms: [propext, Quot.sound]
+'DkRules.Boerneydelse.marginal_phaseout_exact_active' depends on axioms: [propext, Quot.sound]
+'DkRules.Boerneydelse.boerneydelse_exhausted_before_toptopskat_2026' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DkRules.Boerneydelse.netBenefitWithAldersopsparing_zero' depends on axioms: [propext]
+'DkRules.Boerneydelse.netBenefitWithAldersopsparing_mono_aldersopsparing' depends on axioms: [propext, Quot.sound]
+'DkRules.Boerneydelse.childAnnual2026_le_21480' does not depend on any axioms
+'DkRules.Boerneydelse.grossAnnual2026_shared_three_le_32632' depends on axioms: [propext, Quot.sound]
+'DkRules.Boligstoette.sikringIncomeThreshold_under30_comparison' depends on axioms: [propext, Quot.sound]
+'DkRules.Boligstoette.boligsikringPreCliff_le_max' depends on axioms: [propext, Quot.sound]
+'DkRules.Boligstoette.boligydelsePreCliff_le_max' depends on axioms: [propext, Quot.sound]
+'DkRules.Boligstoette.round12_dvd_12' does not depend on any axioms
+'DkRules.Boligstoette.boligsikringFinal_dvd_12' depends on axioms: [propext]
+'DkRules.Boligstoette.boligydelseFinal_dvd_12' depends on axioms: [propext]
+'DkRules.Boligstoette.boligsikringPreCliff_antitone' depends on axioms: [propext, Quot.sound]
+'DkRules.Boligstoette.boligydelsePreCliff_antitone' depends on axioms: [propext, Quot.sound]
+'DkRules.Boligstoette.round12_mono' depends on axioms: [propext, Quot.sound]
+'DkRules.Boligstoette.applySection33_mono' depends on axioms: [propext, Quot.sound]
+'DkRules.Boligstoette.boligsikringFinal_antitone' depends on axioms: [propext, Quot.sound]
+'DkRules.Boligstoette.boligydelseFinal_antitone' depends on axioms: [propext, Quot.sound]
+'DkRules.Boligstoette.boligsikringPreCliff_marginal_le_1800' depends on axioms: [propext, Quot.sound]
+'DkRules.Boligstoette.boligydelsePreCliff_marginal_le_2250' depends on axioms: [propext, Quot.sound]
+'DkRules.Boligstoette.exists_section33_cliff_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DkRules.Boligstoette.section33_cliff_exists_any_rounding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DkRules.Boligstoette.exists_mod12_minicliff_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DkRules.Boligstoette.boligsikring2026_zero_of_ge_687000' depends on axioms: [propext, Quot.sound]
+'DkRules.Boligstoette.boligydelse2026_zero_of_ge_850478' depends on axioms: [propext, Quot.sound]
+'DkRules.Boligstoette.boligsikring2026_section33_cliff_nearest' does not depend on any axioms
+'DkRules.Boligstoette.boligydelse2026_section33_cliff_nearest' does not depend on any axioms
+'DkRules.Boligstoette.boligsikring2003Base_section33_cliff_nearest' does not depend on any axioms
+'DkRules.Boligstoette.boligydelse2003Base_section33_cliff_nearest' does not depend on any axioms
+'DkRules.CombinedEMTR.emtrTaxChild_2026_piecewise_bounds' depends on axioms: [propext, Quot.sound]
+'DkRules.CombinedEMTR.emtrTaxChild_2026_non_overlap' depends on axioms: [propext, Quot.sound]
+'DkRules.CombinedEMTR.disposableTaxChild_strictly_increasing_2026' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DkRules.CombinedEMTR.emtrTaxBolig_precliff_bounds_2026' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DkRules.CombinedEMTR.combined_boligsikring_exists_cliff_any_year_any_rounding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DkRules.CombinedEMTR.combined_boligsikring_section33_cliff_2026' does not depend on any axioms
+'DkRules.CombinedEMTR.combined_boligydelse_section33_cliff_2026' does not depend on any axioms
+'DkRules.CombinedEMTR.combined_boligsikring_section24_minicliff_2026' does not depend on any axioms
+'DkRules.CombinedEMTR.emtrTripleSikring_2026_sharp_ceiling' depends on axioms: [propext, Quot.sound]
+'DkRules.CombinedEMTR.emtrTripleYdelse_2026_sharp_ceiling' depends on axioms: [propext, Quot.sound]
+'DkRules.CombinedEMTR.couple_three_children_2026_no_toptopskat_overlap' depends on axioms: [propext, Quot.sound]
+'DkRules.CombinedEMTR.marriedCouple_tax_boligsikring_first_krone_wedge_2026' does not depend on any axioms
+'DkRules.CombinedEMTR.marriedCouple_joint_boligsikring_cliff_at_zero_earner_2026' does not depend on any axioms

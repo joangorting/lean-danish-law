@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Dokument id="idecaca05b-f757-4192-85e1-80c9eb7d819b" SchemaLocation="http://www.retsinformation.dk/offentlig/xml/schemas/2015/06/22/BEKH.Retsinfo.LexDania_2.1.xsd">
+  <Meta id="idcf5a6784-cbd2-4e18-9593-9c78408cd363">
+    <DocumentType>BEK H#LOKDOK04</DocumentType>
+    <Rank>B</Rank>
+    <AccessionNumber>B20150098805</AccessionNumber>
+    <DocumentId>AE002224</DocumentId>
+    <UniqueDocumentId>174038</UniqueDocumentId>
+    <DocumentTitle>Bekendtgørelse om satsreguleringsprocenten, tilpasningsprocenten og satstilpasningsprocenten samt puljebeløbet for finansåret 2016</DocumentTitle>
+    <Year>2015</Year>
+    <DiesSigni>2015-08-24</DiesSigni>
+    <DateOfSubmit id="submit_1" />
+    <StartDate REFid="submit_1">2015-08-29</StartDate>
+    <EndDate REFid="submit_1">2020-03-20</EndDate>
+    <Status>Valid</Status>
+    <Number>988</Number>
+    <AnnouncedIn>Lovtidende A</AnnouncedIn>
+    <DiesEdicti>2015-08-29</DiesEdicti>
+    <Concerns id="concerns_1" />
+    <Ref_Accn REFid="concerns_1">A20200023729</Ref_Accn>
+    <Ref_Af REFid="concerns_1">2020-02-27</Ref_Af>
+    <Ref_Text REFid="concerns_1">Bekendtgørelse af lov om en satsreguleringsprocent</Ref_Text>
+    <Republished>Nej</Republished>
+    <Sign id="sign" />
+    <Signature REFid="sign">Claus Hjort Frederiksen</Signature>
+    <Sub-Sign id="subsign" />
+    <Signature REFid="subsign">Anders Borup Christensen</Signature>
+    <PlaceOfSignature>Finansministeriet</PlaceOfSignature>
+    <JournalNumber>Finansmin., j.nr. 15/02100</JournalNumber>
+    <Ministry>Finansministeriet</Ministry>
+  </Meta>
+  <TitelGruppe id="idb42239ec-342d-4077-b589-0ca02b43b25d">
+    <Titel id="id9f99473c-d07b-48e4-9437-455c53d2be14">
+      <Linea>
+        <Char>Bekendtgørelse om satsreguleringsprocenten, tilpasningsprocenten og satstilpasningsprocenten samt puljebeløbet for finansåret 2016</Char>
+      </Linea>
+    </Titel>
+  </TitelGruppe>
+  <DokumentIndhold id="ide0491ac4-9fb5-444b-a513-bf6ac2b05b24">
+    <Indledning id="id5c9d78a4-7f14-4f8f-b78d-fc1d28084a1c">
+      <Exitus>
+        <Linea>
+          <Char>I medfør af § 6 i lov nr. 373 af 28. maj 2003 om en satsreguleringsprocent fastsættes i overensstemmelse med bekendtgørelse nr. 986 af 24. august 2015 om beregning af satsreguleringsprocenten m.v.:</Char>
+        </Linea>
+      </Exitus>
+    </Indledning>
+    <Afsnit id="id24c98b92-6a1f-4126-8689-4b8082d96203" localId="1">
+      <Kapitel id="id2e23adf8-6d1e-467d-adc8-de080c3fe395" localId="1">
+        <ParagrafGruppe>
+          <Paragraf id="id8d2fac50-030f-41b2-8a24-47270aebebb8" localId="1">
+            <Explicatus>§ 1.</Explicatus>
+            <Stk id="idcde55287-34bb-4b33-b189-5221ec179988">
+              <Exitus>
+                <Linea>
+                  <Char>Satsreguleringsprocenten for finansåret 2016 udgør 1,4, jf. § 2 i lov om en satsreguleringsprocent.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="idb646daee-6a1c-4827-9a8c-69098f918f67" localId="2">
+            <Explicatus>§ 2.</Explicatus>
+            <Stk id="idabbef497-7f89-4d46-849e-cb1d657c7f5f">
+              <Exitus>
+                <Linea>
+                  <Char>Tilpasningsprocenten for finansåret 2016 udgør -0,6, jf. § 3 i lov om en satsreguleringsprocent.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id48501bb0-4df2-42a5-95bc-89012cb7567f" localId="3">
+            <Explicatus>§ 3.</Explicatus>
+            <Stk id="id9d6a18cd-45f9-40a2-8cf2-7877f8f5d83d">
+              <Exitus>
+                <Linea>
+                  <Char>Satstilpasningsprocenten for finansåret 2016 udgør -0,6, jf. § 4 i lov om en satsreguleringsprocent.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="idcd20841e-7ffc-4050-b2d0-e2a09cb03b1f" localId="4">
+            <Explicatus>§ 4.</Explicatus>
+            <Stk id="id4503f6ec-ee51-4422-a2d4-696a8f119420">
+              <Exitus>
+                <Linea>
+                  <Char>Der anvendes ikke noget puljebeløb i finansåret 2016, jf. § 5 i lov om en satsreguleringsprocent.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id79cbef5a-4e6f-453f-8fb6-a53143dbdda4" localId="5">
+            <Explicatus>§ 5.</Explicatus>
+            <Stk id="idb3d730a3-010f-4be4-add0-d1e5aa9c02b2">
+              <Exitus>
+                <Linea>
+                  <Char>Bekendtgørelsen træder i kraft den 31. august 2015.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+      </Kapitel>
+    </Afsnit>
+  </DokumentIndhold>
+  <UnderskriftGruppe id="id3be002fe-8698-45db-81b9-d9e9f06e87a8">
+    <UnderskriftStedDato id="id3be002fe-8698-45db-81b9-d9e9f06e87a8" />
+    <Underskriver id="id3be002fe-8698-45db-81b9-d9e9f06e87a8" />
+  </UnderskriftGruppe>
+</Dokument>

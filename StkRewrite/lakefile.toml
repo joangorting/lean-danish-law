@@ -1,0 +1,6 @@
+name = "stk_rewrite"
+version = "0.1.0"
+defaultTargets = ["StkRewrite"]
+
+[[lean_lib]]
+name = "StkRewrite"

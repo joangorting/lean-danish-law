@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Dokument id="idc4fcb3cd-e400-4223-895c-d3a16c6a272b" SchemaLocation="http://www.retsinformation.dk/offentlig/xml/schemas/2016/09/26/BEKH.Retsinfo.LexDania_2.1.xsd">
+  <Meta id="ide3292de7-5302-438c-9a70-75bfa394a8a1">
+    <DocumentType>BEK H#LOKDOK04</DocumentType>
+    <Rank>B</Rank>
+    <AccessionNumber>B20210171305</AccessionNumber>
+    <DocumentId>AE002901</DocumentId>
+    <UniqueDocumentId>224755</UniqueDocumentId>
+    <DocumentTitle>Bekendtgørelse om satsreguleringsprocenten, tilpasningsprocenten og satstilpasningsprocenten for finansåret 2022</DocumentTitle>
+    <Year>2021</Year>
+    <DiesSigni>2021-08-20</DiesSigni>
+    <DateOfSubmit id="submit_1" />
+    <StartDate REFid="submit_1">2021-08-23</StartDate>
+    <EndDate REFid="submit_1">2025-02-06</EndDate>
+    <Status>Historic</Status>
+    <Number>1713</Number>
+    <AnnouncedIn>Lovtidende A</AnnouncedIn>
+    <DiesEdicti>2025-02-06</DiesEdicti>
+    <DateOfHistoricMark>2025-02-05</DateOfHistoricMark>
+    <Concerns id="concerns_1" />
+    <Ref_Accn REFid="concerns_1">A20200023729</Ref_Accn>
+    <Ref_Af REFid="concerns_1">2020-02-27</Ref_Af>
+    <Ref_Text REFid="concerns_1">Bekendtgørelse af lov om en satsreguleringsprocent</Ref_Text>
+    <Republished>Nej</Republished>
+    <Sign id="sign" />
+    <Signature REFid="sign">Nicolai Wammen</Signature>
+    <Sub-Sign id="subsign" />
+    <Signature REFid="subsign">Paul Lassenius Kramp</Signature>
+    <PlaceOfSignature>Finansministeriet</PlaceOfSignature>
+    <JournalNumber>Finansmin., j.nr. 2021-5322</JournalNumber>
+    <Ministry>Finansministeriet</Ministry>
+  </Meta>
+  <TitelGruppe id="idd976bd75-c072-4900-a631-218df64c1764">
+    <Titel id="idb2dd0019-74b6-4c9d-8762-f98958af0fe6">
+      <Linea>
+        <Char>Bekendtgørelse om satsreguleringsprocenten, tilpasningsprocenten og satstilpasningsprocenten for finansåret 2022</Char>
+      </Linea>
+    </Titel>
+  </TitelGruppe>
+  <DokumentIndhold id="idc60e306f-050a-4c33-ab88-7e741d9e78d7">
+    <Indledning id="iddb6322f0-857c-4b16-91c1-b2a70d4d5267">
+      <Exitus>
+        <Linea>
+          <Char>I medfør af § 6 i lov om en satsreguleringsprocent, jf. lovbekendtgørelse nr. 237 af 27. februar 2020, fastsættes i overensstemmelse med bekendtgørelse nr. 850 af 20. august 2019 om beregning af satsreguleringsprocenten m.v.:</Char>
+        </Linea>
+      </Exitus>
+    </Indledning>
+    <Afsnit id="id17d5efef-22da-4301-b2c5-c550d65fae45" localId="1">
+      <Kapitel id="idf011cb4b-9d9d-4489-80cd-4ac287191fe6" localId="1">
+        <ParagrafGruppe>
+          <Paragraf id="id0a359748-0e8a-499e-9242-a61a8ca5a520" localId="1">
+            <Explicatus>§ 1.</Explicatus>
+            <Stk id="id09326905-c7d3-4148-9461-0f69cf246095">
+              <Exitus>
+                <Linea>
+                  <Char>Satsreguleringsprocenten for finansåret 2022 udgør 1,2, jf. § 2 i lov om en satsreguleringsprocent.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id7354d751-c43c-4cd9-9510-e638f11cb469" localId="2">
+            <Explicatus>§ 2.</Explicatus>
+            <Stk id="id70e75463-bccb-440e-a3e9-a9e2abbf9445">
+              <Exitus>
+                <Linea>
+                  <Char>Tilpasningsprocenten for finansåret 2022 udgør -0,8, jf. § 3 i lov om en satsreguleringsprocent.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id41861392-eccc-4e69-a684-f99e28dc3e99" localId="3">
+            <Explicatus>§ 3.</Explicatus>
+            <Stk id="id80c1c9ca-af7c-466d-973b-c4647cb38cd0">
+              <Exitus>
+                <Linea>
+                  <Char>Satstilpasningsprocenten for finansåret 2022 udgør -0,8, jf. § 4 i lov om en satsreguleringsprocent.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id8efe8de3-0108-43e3-9afc-3b19b195f631" localId="4">
+            <Explicatus>§ 4.</Explicatus>
+            <Stk id="ide7e63df5-6ff8-4828-a9a3-b412ce276fd5">
+              <Exitus>
+                <Linea>
+                  <Char>Bekendtgørelsen træder i kraft den 31. august 2021.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+      </Kapitel>
+    </Afsnit>
+  </DokumentIndhold>
+  <UnderskriftGruppe id="id514f35a9-9f5c-4bf7-b708-617c3850ddbc">
+    <UnderskriftStedDato id="idc824ca05-6862-4cc2-a672-70f03cda5fbd" />
+    <Underskriver id="id81fb433f-af6f-4717-8eae-454c64974361" />
+  </UnderskriftGruppe>
+</Dokument>

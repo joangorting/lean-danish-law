@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Dokument id="id24b33e6c-1859-4f8b-9b26-ecb414951a41" SchemaLocation="http://www.retsinformation.dk/offentlig/xml/schemas/2016/09/26/BEKH.Retsinfo.LexDania_2.1.xsd">
+  <Meta id="idbfe66e35-c2ed-46c3-a3c8-9b5da74e794f">
+    <DocumentType>BEK H#LOKDOK04</DocumentType>
+    <Rank>B</Rank>
+    <AccessionNumber>B20220120405</AccessionNumber>
+    <DocumentId>AE002999</DocumentId>
+    <UniqueDocumentId>232627</UniqueDocumentId>
+    <DocumentTitle>Bekendtgørelse om satsreguleringsprocenten, tilpasningsprocenten og satstilpasningsprocenten for finansåret 2023</DocumentTitle>
+    <Year>2022</Year>
+    <DiesSigni>2022-08-16</DiesSigni>
+    <DateOfSubmit id="submit_1" />
+    <StartDate REFid="submit_1">2022-08-30</StartDate>
+    <EndDate REFid="submit_1">2025-02-06</EndDate>
+    <Status>Historic</Status>
+    <Number>1204</Number>
+    <AnnouncedIn>Lovtidende A</AnnouncedIn>
+    <DiesEdicti>2025-02-06</DiesEdicti>
+    <DateOfHistoricMark>2025-02-05</DateOfHistoricMark>
+    <Concerns id="concerns_1" />
+    <Ref_Accn REFid="concerns_1">A20200023729</Ref_Accn>
+    <Ref_Af REFid="concerns_1">2020-02-27</Ref_Af>
+    <Ref_Text REFid="concerns_1">Bekendtgørelse af lov om en satsreguleringsprocent</Ref_Text>
+    <Republished>Nej</Republished>
+    <Sign id="sign" />
+    <Signature REFid="sign">Nicolai Wammen</Signature>
+    <Sub-Sign id="subsign" />
+    <Signature REFid="subsign">Mark Strøm Kristoffersen</Signature>
+    <PlaceOfSignature>Finansministeriet</PlaceOfSignature>
+    <JournalNumber>Finansmin., j.nr. 2022 - 4121</JournalNumber>
+    <Ministry>Finansministeriet</Ministry>
+    <AdministrativeAuthority>Finansministeriet, Departementet</AdministrativeAuthority>
+  </Meta>
+  <TitelGruppe id="idb21e43bd-ff7d-43f1-931f-2f582148d330">
+    <Titel id="id9d1d5f72-7962-4765-b0c5-c77ff3a14417">
+      <Linea>
+        <Char>Bekendtgørelse om satsreguleringsprocenten, tilpasningsprocenten og satstilpasningsprocenten for finansåret 2023</Char>
+      </Linea>
+    </Titel>
+  </TitelGruppe>
+  <DokumentIndhold id="id9954a7fd-8665-4517-af35-85f7959fa133">
+    <Indledning id="id076bd258-a701-4471-b47f-5f625dc94e8f">
+      <Exitus>
+        <Linea>
+          <Char>I medfør af § 6 i lov om en satsreguleringsprocent, jf. lovbekendtgørelse nr. 237 af 27. februar 2020, fastsættes i overensstemmelse med bekendtgørelse nr. 850 af 20. august 2019 om beregning af satsreguleringsprocenten m.v.:</Char>
+        </Linea>
+      </Exitus>
+    </Indledning>
+    <Afsnit id="id44f6f59c-ca9e-4293-a070-51ec73c10f49" localId="1">
+      <Kapitel id="idde019cf9-c811-404d-83a0-e42d78ee1c80" localId="1">
+        <ParagrafGruppe>
+          <Rubrica id="id9760eae2-3b79-4f3e-8db5-c0205d02fd74">
+            <Linea>
+              <Char>Procenter for 2023</Char>
+            </Linea>
+          </Rubrica>
+          <Paragraf id="id548b165a-fe16-4228-8c02-523913374270" localId="1">
+            <Explicatus>§ 1.</Explicatus>
+            <Stk id="id848889f9-b054-4ffb-afdf-3d877096595b">
+              <Exitus>
+                <Linea>
+                  <Char>Satsreguleringsprocenten for finansåret 2023 udgør 2,7, jf. § 2 i lov om en satsreguleringsprocent.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="idd41b8483-c88e-463b-9fc2-4b5aed13e5c9" localId="2">
+            <Explicatus>§ 2.</Explicatus>
+            <Stk id="id37618741-401b-4186-8f19-3a3d099bfa07">
+              <Exitus>
+                <Linea>
+                  <Char>Tilpasningsprocenten for finansåret 2023 udgør 1,0, jf. § 3 i lov om en satsreguleringsprocent.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="idcbd00189-0900-486e-8b97-a22cf016679b" localId="3">
+            <Explicatus>§ 3.</Explicatus>
+            <Stk id="id6bf33ffe-5c42-4632-99c7-9107611d3525">
+              <Exitus>
+                <Linea>
+                  <Char>Satstilpasningsprocenten for finansåret 2023 udgør 0,7, jf. § 4 i lov om en satsreguleringsprocent.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+        <ParagrafGruppe>
+          <Rubrica id="id3046e52f-5701-4be6-84f1-b9b5beebbfdd">
+            <Linea>
+              <Char>Ikrafttræden</Char>
+            </Linea>
+          </Rubrica>
+          <Paragraf id="id53bd3907-a9c3-43ad-8b3c-6e94f6f60d9c" localId="4">
+            <Explicatus>§ 4.</Explicatus>
+            <Stk id="id56d804c0-5b00-42bb-bfb3-0bf5b40b3caa">
+              <Exitus>
+                <Linea>
+                  <Char>Bekendtgørelsen træder i kraft den 31. august 2022.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+      </Kapitel>
+    </Afsnit>
+  </DokumentIndhold>
+  <UnderskriftGruppe id="id185a4b80-c7ba-4fa5-ba7f-cecaf1c853f5">
+    <UnderskriftStedDato id="idb52a45a7-e884-4603-8867-950d1b214855" />
+    <Underskriver id="idc91b5675-491f-47d1-8872-9b0abedf9c1a" />
+  </UnderskriftGruppe>
+</Dokument>

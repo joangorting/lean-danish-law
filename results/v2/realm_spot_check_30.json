@@ -1,0 +1,869 @@
+{
+  "generated_utc": "2026-12-11T09:37:49Z",
+  "random_seed": 20261211,
+  "population_reclassified_gl_fo": 925,
+  "sample_size": 30,
+  "gl_in_sample": 13,
+  "fo_in_sample": 17,
+  "samples": [
+    {
+      "sample_index": 1,
+      "accn": "B19950025005",
+      "shortName": "BEK nr 250 af 10/04/1995",
+      "docType": "BEKH",
+      "assigned_jurisdiction": "GL",
+      "ruleId": "R1_HTML_GEOID_GL",
+      "classifier_evidence_snippet": "geografiskDaekningId=20; <DocumentTitle>Bekendtgørelse for Grønland om anmeldelse af husdyrsygdomme</DocumentTitle>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/B19950025005.xml",
+        "html_fallback_file": "data/html_fallback/B19950025005.json",
+        "geografiskDaekningId": 20,
+        "html_has_retsinfo_gl_fo_notice": true,
+        "html_preamble_excerpt": "Dokumentet vedrører Færøerne og/eller Grønland og er derfor ikke tilgængeligt på retsinformation.dk. Dokumentet er kundgjort før 1. januar 2008 og findes derfor kun i den trykte udgave af Lovtidende A. Dokumenter, der vedrører Færøerne og/eller Grønland, er ikke sædvanlige dokumenter på retsinformation.dk, og dokumente",
+        "xml_DocumentType": "Bekendtgørelse",
+        "xml_DocumentTitle": "Bekendtgørelse for Grønland om anmeldelse af husdyrsygdomme",
+        "xml_Ministry": "Fødevareministeriet",
+        "xml_AdministrativeAuthority": "",
+        "xml_Subjects": [],
+        "xml_Concerns": [],
+        "xml_Indledning_excerpt": "",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 2,
+      "accn": "B19990089405",
+      "shortName": "BEK nr 894 af 08/12/1999",
+      "docType": "BEKH",
+      "assigned_jurisdiction": "FO",
+      "ruleId": "R1_HTML_GEOID_FO",
+      "classifier_evidence_snippet": "geografiskDaekningId=10; <DocumentTitle>Bekendtgørelse for Færøerne om begravelse og ligbrænding</DocumentTitle>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/B19990089405.xml",
+        "html_fallback_file": "data/html_fallback/B19990089405.json",
+        "geografiskDaekningId": 10,
+        "html_has_retsinfo_gl_fo_notice": true,
+        "html_preamble_excerpt": "Dokumentet vedrører Færøerne og/eller Grønland og er derfor ikke tilgængeligt på retsinformation.dk. Dokumentet er kundgjort før 1. januar 2008 og findes derfor kun i den trykte udgave af Lovtidende A. Dokumenter, der vedrører Færøerne og/eller Grønland, er ikke sædvanlige dokumenter på retsinformation.dk, og dokumente",
+        "xml_DocumentType": "Bekendtgørelse",
+        "xml_DocumentTitle": "Bekendtgørelse for Færøerne om begravelse og ligbrænding",
+        "xml_Ministry": "By-, Land- og Kirkeministeriet",
+        "xml_AdministrativeAuthority": "",
+        "xml_Subjects": [],
+        "xml_Concerns": [],
+        "xml_Indledning_excerpt": "",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 3,
+      "accn": "B20020004405",
+      "shortName": "BEK nr 44 af 25/01/2002",
+      "docType": "BEKH",
+      "assigned_jurisdiction": "FO",
+      "ruleId": "R1_HTML_GEOID_FO",
+      "classifier_evidence_snippet": "geografiskDaekningId=10; <DocumentTitle>Bekendtgørelse for Færøerne om kirkelig vielse uden for folkekirken</DocumentTitle>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/B20020004405.xml",
+        "html_fallback_file": "data/html_fallback/B20020004405.json",
+        "geografiskDaekningId": 10,
+        "html_has_retsinfo_gl_fo_notice": true,
+        "html_preamble_excerpt": "Dokumentet vedrører Færøerne og/eller Grønland og er derfor ikke tilgængeligt på retsinformation.dk. Dokumentet er kundgjort før 1. januar 2008 og findes derfor kun i den trykte udgave af Lovtidende A. Dokumenter, der vedrører Færøerne og/eller Grønland, er ikke sædvanlige dokumenter på retsinformation.dk, og dokumente",
+        "xml_DocumentType": "Bekendtgørelse",
+        "xml_DocumentTitle": "Bekendtgørelse for Færøerne om kirkelig vielse uden for folkekirken",
+        "xml_Ministry": "By-, Land- og Kirkeministeriet",
+        "xml_AdministrativeAuthority": "",
+        "xml_Subjects": [],
+        "xml_Concerns": [],
+        "xml_Indledning_excerpt": "",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 4,
+      "accn": "B20020004505",
+      "shortName": "BEK nr 45 af 25/01/2002",
+      "docType": "BEKH",
+      "assigned_jurisdiction": "FO",
+      "ruleId": "R1_HTML_GEOID_FO",
+      "classifier_evidence_snippet": "geografiskDaekningId=10; <DocumentTitle>Bekendtgørelse for Færøerne om mægling i sager om separation og skilsmisse</DocumentTitle>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/B20020004505.xml",
+        "html_fallback_file": "data/html_fallback/B20020004505.json",
+        "geografiskDaekningId": 10,
+        "html_has_retsinfo_gl_fo_notice": true,
+        "html_preamble_excerpt": "Dokumentet vedrører Færøerne og/eller Grønland og er derfor ikke tilgængeligt på retsinformation.dk. Dokumentet er kundgjort før 1. januar 2008 og findes derfor kun i den trykte udgave af Lovtidende A. Dokumenter, der vedrører Færøerne og/eller Grønland, er ikke sædvanlige dokumenter på retsinformation.dk, og dokumente",
+        "xml_DocumentType": "Bekendtgørelse",
+        "xml_DocumentTitle": "Bekendtgørelse for Færøerne om mægling i sager om separation og skilsmisse",
+        "xml_Ministry": "By-, Land- og Kirkeministeriet",
+        "xml_AdministrativeAuthority": "",
+        "xml_Subjects": [],
+        "xml_Concerns": [],
+        "xml_Indledning_excerpt": "",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 5,
+      "accn": "B20020010405",
+      "shortName": "BEK nr 104 af 26/02/2002",
+      "docType": "BEKH",
+      "assigned_jurisdiction": "GL",
+      "ruleId": "R1_HTML_GEOID_GL",
+      "classifier_evidence_snippet": "geografiskDaekningId=20; <DocumentTitle>Bekendtgørelse om forretningsorden for Dommerudnævnelsesrådet for Grønland</DocumentTitle>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/B20020010405.xml",
+        "html_fallback_file": "data/html_fallback/B20020010405.json",
+        "geografiskDaekningId": 20,
+        "html_has_retsinfo_gl_fo_notice": true,
+        "html_preamble_excerpt": "Dokumentet vedrører Færøerne og/eller Grønland og er derfor ikke tilgængeligt på retsinformation.dk. Dokumentet er kundgjort før 1. januar 2008 og findes derfor kun i den trykte udgave af Lovtidende A. Dokumenter, der vedrører Færøerne og/eller Grønland, er ikke sædvanlige dokumenter på retsinformation.dk, og dokumente",
+        "xml_DocumentType": "Bekendtgørelse",
+        "xml_DocumentTitle": "Bekendtgørelse om forretningsorden for Dommerudnævnelsesrådet for Grønland",
+        "xml_Ministry": "Justitsministeriet",
+        "xml_AdministrativeAuthority": "Domstolsstyrelsen",
+        "xml_Subjects": [],
+        "xml_Concerns": [],
+        "xml_Indledning_excerpt": "",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 6,
+      "accn": "B20050005505",
+      "shortName": "BEK nr 55 af 17/01/2005",
+      "docType": "BEKH",
+      "assigned_jurisdiction": "GL",
+      "ruleId": "R1_HTML_GEOID_GL",
+      "classifier_evidence_snippet": "geografiskDaekningId=20; <DocumentTitle>Bekendtgørelse for Grønland om kongruens og lokalisering</DocumentTitle>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/B20050005505.xml",
+        "html_fallback_file": "data/html_fallback/B20050005505.json",
+        "geografiskDaekningId": 20,
+        "html_has_retsinfo_gl_fo_notice": true,
+        "html_preamble_excerpt": "Dokumentet vedrører Færøerne og/eller Grønland og er derfor ikke tilgængeligt på retsinformation.dk. Dokumentet er kundgjort før 1. januar 2008 og findes derfor kun i den trykte udgave af Lovtidende A. Dokumenter, der vedrører Færøerne og/eller Grønland, er ikke sædvanlige dokumenter på retsinformation.dk, og dokumente",
+        "xml_DocumentType": "Bekendtgørelse",
+        "xml_DocumentTitle": "Bekendtgørelse for Grønland om kongruens og lokalisering",
+        "xml_Ministry": "Erhvervsministeriet",
+        "xml_AdministrativeAuthority": "Finanstilsynet",
+        "xml_Subjects": [],
+        "xml_Concerns": [],
+        "xml_Indledning_excerpt": "",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 7,
+      "accn": "B20050017405",
+      "shortName": "BEK nr 174 af 17/03/2005",
+      "docType": "BEKH",
+      "assigned_jurisdiction": "GL",
+      "ruleId": "R1_HTML_GEOID_GL",
+      "classifier_evidence_snippet": "geografiskDaekningId=20; <DocumentTitle>Bekendtgørelse for Grønland om tilladelse til livsforsikringsselskaber</DocumentTitle>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/B20050017405.xml",
+        "html_fallback_file": "data/html_fallback/B20050017405.json",
+        "geografiskDaekningId": 20,
+        "html_has_retsinfo_gl_fo_notice": true,
+        "html_preamble_excerpt": "Dokumentet vedrører Færøerne og/eller Grønland og er derfor ikke tilgængeligt på retsinformation.dk. Dokumentet er kundgjort før 1. januar 2008 og findes derfor kun i den trykte udgave af Lovtidende A. Dokumenter, der vedrører Færøerne og/eller Grønland, er ikke sædvanlige dokumenter på retsinformation.dk, og dokumente",
+        "xml_DocumentType": "Bekendtgørelse",
+        "xml_DocumentTitle": "Bekendtgørelse for Grønland om tilladelse til livsforsikringsselskaber",
+        "xml_Ministry": "Erhvervsministeriet",
+        "xml_AdministrativeAuthority": "Finanstilsynet",
+        "xml_Subjects": [],
+        "xml_Concerns": [],
+        "xml_Indledning_excerpt": "",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 8,
+      "accn": "B20050021105",
+      "shortName": "BEK nr 211 af 29/03/2005",
+      "docType": "BEKH",
+      "assigned_jurisdiction": "GL",
+      "ruleId": "R1_HTML_GEOID_GL",
+      "classifier_evidence_snippet": "geografiskDaekningId=20; <DocumentTitle>Bekendtgørelse for Grønland om henlæggelse af visse beføjelser til Søfartsstyrelsen og om klageadgang mv.</DocumentTitle>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/B20050021105.xml",
+        "html_fallback_file": "data/html_fallback/B20050021105.json",
+        "geografiskDaekningId": 20,
+        "html_has_retsinfo_gl_fo_notice": true,
+        "html_preamble_excerpt": "Dokumentet vedrører Færøerne og/eller Grønland og er derfor ikke tilgængeligt på retsinformation.dk. Dokumentet er kundgjort før 1. januar 2008 og findes derfor kun i den trykte udgave af Lovtidende A. Dokumenter, der vedrører Færøerne og/eller Grønland, er ikke sædvanlige dokumenter på retsinformation.dk, og dokumente",
+        "xml_DocumentType": "Bekendtgørelse",
+        "xml_DocumentTitle": "Bekendtgørelse for Grønland om henlæggelse af visse beføjelser til Søfartsstyrelsen og om klageadgang mv.",
+        "xml_Ministry": "Erhvervsministeriet",
+        "xml_AdministrativeAuthority": "Søfartsstyrelsen",
+        "xml_Subjects": [],
+        "xml_Concerns": [],
+        "xml_Indledning_excerpt": "",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 9,
+      "accn": "B20070138205",
+      "shortName": "BEK nr 1382 af 11/12/2007",
+      "docType": "BEKH",
+      "assigned_jurisdiction": "FO",
+      "ruleId": "R3_TITLE_FOR_FO",
+      "classifier_evidence_snippet": "<DocumentTitle>Bekendtgørelse for Færøerne om anmeldelse, registrering og offentliggørelse m.v. hos den færøske registreringsmyndighed (Anmeldelsesbekendtgørelsen)</DocumentTitle>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/B20070138205.xml",
+        "html_fallback_file": null,
+        "geografiskDaekningId": null,
+        "html_has_retsinfo_gl_fo_notice": false,
+        "html_preamble_excerpt": "",
+        "xml_DocumentType": "BEK H#LOKDOK04",
+        "xml_DocumentTitle": "Bekendtgørelse for Færøerne om anmeldelse, registrering og offentliggørelse m.v. hos den færøske registreringsmyndighed (Anmeldelsesbekendtgørelsen)",
+        "xml_Ministry": "Erhvervsministeriet",
+        "xml_AdministrativeAuthority": "",
+        "xml_Subjects": [],
+        "xml_Concerns": [
+          {
+            "refId": "concerns_1",
+            "targetAccn": "B20070111403",
+            "refText": "Anordning om ikrafttræden for Færøerne af lov om visse erhvervsdrivende virksomheder"
+          },
+          {
+            "refId": "concerns_2",
+            "targetAccn": "B20100017205",
+            "refText": "Bekendtgørelse om delvis ikrafttræden af lov om aktieselskaber og anpartsselskaber (selskabsloven)"
+          },
+          {
+            "refId": "concerns_3",
+            "targetAccn": "B20100017205",
+            "refText": "Bekendtgørelse om delvis ikrafttræden af lov om aktieselskaber og anpartsselskaber (selskabsloven)"
+          },
+          {
+            "refId": "concerns_4",
+            "targetAccn": "B20100098503",
+            "refText": "Anordning om ikrafttræden for Færøerne af lov om investeringsforeninger og specialforeninger samt andre kollektive investeringsordninger m.v."
+          },
+          {
+            "refId": "concerns_5",
+            "targetAccn": "A20250032129",
+            "refText": "Bekendtgørelse af lov om erhvervsdrivende fonde"
+          }
+        ],
+        "xml_Indledning_excerpt": "I medfør af § 154, stk. 4-6, og § 161, stk. 5, i kongelig anordning nr. 1356 af 9. december 2007 om ikrafttræden for Færøerne af lov om aktieselskaber, § 69, stk. 3 og 5, og § 79, stk. 2, i kongelig anordning nr. 1111 af 20. september 2007 om ikrafttræden for Færøerne af lov om anpartsselskaber, § 2, stk. 3, 3. pkt., §",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 10,
+      "accn": "B20070138405",
+      "shortName": "BEK nr 1384 af 11/12/2007",
+      "docType": "BEKH",
+      "assigned_jurisdiction": "FO",
+      "ruleId": "R3_TITLE_FOR_FO",
+      "classifier_evidence_snippet": "<DocumentTitle>Bekendtgørelse for Færøerne om udarbejdelse af delårsrapporter for børsnoterede virksomheder omfattet af kongelig anordning om ikrafttræden for Færøerne af årsregnskabsloven(Delårsrapportbekendtgørelsen)</DocumentTitle>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/B20070138405.xml",
+        "html_fallback_file": null,
+        "geografiskDaekningId": null,
+        "html_has_retsinfo_gl_fo_notice": false,
+        "html_preamble_excerpt": "",
+        "xml_DocumentType": "BEK H#LOKDOK04",
+        "xml_DocumentTitle": "Bekendtgørelse for Færøerne om udarbejdelse af delårsrapporter for børsnoterede virksomheder omfattet af kongelig anordning om ikrafttræden for Færøerne af årsregnskabsloven(Delårsrapportbekendtgørelsen)",
+        "xml_Ministry": "Erhvervsministeriet",
+        "xml_AdministrativeAuthority": "",
+        "xml_Subjects": [],
+        "xml_Concerns": [
+          {
+            "refId": "concerns_1",
+            "targetAccn": "B20070135503",
+            "refText": "Anordning om ikrafttræden for Færøerne af årsregnskabsloven"
+          }
+        ],
+        "xml_Indledning_excerpt": "I medfør af § 134 a og § 164, stk. 4, i kongelig anordning nr. 1355 af 9. december 2007 om ikrafttræden for Færøerne af årsregnskabsloven fastsættes:",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 11,
+      "accn": "B20090095905",
+      "shortName": "BEK nr 959 af 07/10/2009",
+      "docType": "BEKH",
+      "assigned_jurisdiction": "FO",
+      "ruleId": "R3_TITLE_FOR_FO",
+      "classifier_evidence_snippet": "<DocumentTitle>Bekendtgørelse for Færøerne om fremgangsmåden ved gennemførelse af tvangsindlæggelser</DocumentTitle>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/B20090095905.xml",
+        "html_fallback_file": null,
+        "geografiskDaekningId": null,
+        "html_has_retsinfo_gl_fo_notice": false,
+        "html_preamble_excerpt": "",
+        "xml_DocumentType": "BEK H#LOKDOK04",
+        "xml_DocumentTitle": "Bekendtgørelse for Færøerne om fremgangsmåden ved gennemførelse af tvangsindlæggelser",
+        "xml_Ministry": "Sundheds- og Kirkeministeriet",
+        "xml_AdministrativeAuthority": "",
+        "xml_Subjects": [],
+        "xml_Concerns": [
+          {
+            "refId": "concerns_1",
+            "targetAccn": "B20090018503",
+            "refText": "Anordning om ikrafttræden for Færøerne af lov om anvendelse af tvang i psykiatrien"
+          }
+        ],
+        "xml_Indledning_excerpt": "I medfør af § 9, stk. 3, i lov om anvendelse af tvang i psykiatrien, jf. anordning nr. 185 af 13. marts 2009 om ikrafttræden for Færøerne af lov om anvendelse af tvang i psykiatrien, fastsættes:",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 12,
+      "accn": "B20090116505",
+      "shortName": "BEK nr 1165 af 07/12/2009",
+      "docType": "BEKH",
+      "assigned_jurisdiction": "GL",
+      "ruleId": "R4_XML_ADMIN_AUTHORITY_GL",
+      "classifier_evidence_snippet": "<AdministrativeAuthority>Kriminalforsorgen i Grønland</AdministrativeAuthority>; <DocumentTitle>Bekendtgørelse om behandlingen af sager om konfiskation i kriminalforsorgens institutioner (konfiskationsbekendtgørelsen)</DocumentTitle>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/B20090116505.xml",
+        "html_fallback_file": null,
+        "geografiskDaekningId": null,
+        "html_has_retsinfo_gl_fo_notice": false,
+        "html_preamble_excerpt": "",
+        "xml_DocumentType": "BEK H#LOKDOK04",
+        "xml_DocumentTitle": "Bekendtgørelse om behandlingen af sager om konfiskation i kriminalforsorgens institutioner (konfiskationsbekendtgørelsen)",
+        "xml_Ministry": "Justitsministeriet",
+        "xml_AdministrativeAuthority": "Kriminalforsorgen i Grønland",
+        "xml_Subjects": [
+          "Kriminallov",
+          "Grønland",
+          "konfiskation"
+        ],
+        "xml_Concerns": [
+          {
+            "refId": "concerns_1",
+            "targetAccn": "A20080030630",
+            "refText": "Kriminallov for Grønland"
+          }
+        ],
+        "xml_Indledning_excerpt": "I medfør af § 229, stk. 2, og § 245, stk. 4, i kriminallov for Grønland, jf. lov nr. 306 af 30. april 2008, fastsættes:",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 13,
+      "accn": "B20100165205",
+      "shortName": "BEK nr 1652 af 15/12/2010",
+      "docType": "BEKH",
+      "assigned_jurisdiction": "FO",
+      "ruleId": "R3_TITLE_FOR_FO",
+      "classifier_evidence_snippet": "<DocumentTitle>Bekendtgørelse for Færøerne om de organisatoriske krav til og betingelserne for drift af virksomhed som værdipapirhandler</DocumentTitle>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/B20100165205.xml",
+        "html_fallback_file": null,
+        "geografiskDaekningId": null,
+        "html_has_retsinfo_gl_fo_notice": false,
+        "html_preamble_excerpt": "",
+        "xml_DocumentType": "BEK H#LOKDOK04",
+        "xml_DocumentTitle": "Bekendtgørelse for Færøerne om de organisatoriske krav til og betingelserne for drift af virksomhed som værdipapirhandler",
+        "xml_Ministry": "Erhvervsministeriet",
+        "xml_AdministrativeAuthority": "Finanstilsynet",
+        "xml_Subjects": [],
+        "xml_Concerns": [
+          {
+            "refId": "concerns_1",
+            "targetAccn": "B20090083003",
+            "refText": "Anordning om ikrafttræden for Færøerne af lov om finansiel virksomhed"
+          }
+        ],
+        "xml_Indledning_excerpt": "I medfør af § 72, stk. 5, og § 373, stk. 4, i lov om finansiel virksomhed, som sat i kraft for Færøerne ved kongelig anordning nr. 830 af 30. august 2009, fastsættes:",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 14,
+      "accn": "B20110095805",
+      "shortName": "BEK nr 958 af 14/09/2011",
+      "docType": "BEKH",
+      "assigned_jurisdiction": "FO",
+      "ruleId": "R3_TITLE_FOR_FO",
+      "classifier_evidence_snippet": "<DocumentTitle>Bekendtgørelse for Færøerne om revisionens gennemførelse i finansielle virksomheder m.v. samt finansielle koncerner</DocumentTitle>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/B20110095805.xml",
+        "html_fallback_file": null,
+        "geografiskDaekningId": null,
+        "html_has_retsinfo_gl_fo_notice": false,
+        "html_preamble_excerpt": "",
+        "xml_DocumentType": "BEK H#LOKDOK04",
+        "xml_DocumentTitle": "Bekendtgørelse for Færøerne om revisionens gennemførelse i finansielle virksomheder m.v. samt finansielle koncerner",
+        "xml_Ministry": "Erhvervsministeriet",
+        "xml_AdministrativeAuthority": "Finanstilsynet",
+        "xml_Subjects": [],
+        "xml_Concerns": [
+          {
+            "refId": "concerns_1",
+            "targetAccn": "B20090083003",
+            "refText": "Anordning om ikrafttræden for Færøerne af lov om finansiel virksomhed"
+          },
+          {
+            "refId": "concerns_2",
+            "targetAccn": "B20100098503",
+            "refText": "Anordning om ikrafttræden for Færøerne af lov om investeringsforeninger og specialforeninger samt andre kollektive investeringsordninger m.v."
+          }
+        ],
+        "xml_Indledning_excerpt": "I medfør af § 199, stk. 11, og § 373, stk. 4, i lov om finansiel virksomhed, som sat i kraft for Færøerne ved kongelig anordning nr. 830 af 30. august 2009, og § 71, stk. 10, § 114 g og § 132, stk. 3, i lov om investeringsforeninger og specialforeninger samt andre kollektive investeringsordninger m.v., som sat i kraft ",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 15,
+      "accn": "B20130057305",
+      "shortName": "BEK nr 573 af 31/05/2013",
+      "docType": "BEKH",
+      "assigned_jurisdiction": "GL",
+      "ruleId": "R4b_PREAMBLE_EXCLUSIVE_GL",
+      "classifier_evidence_snippet": "<Indledning>I medfør af § 5, stk. 1-5, § 8, § 56, stk. 2, og § 72 b, i færdselslov for Grønland, jf. lovbekendtgørelse nr. 995 af 26. oktober 2009, fastsættes:</Indledning>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/B20130057305.xml",
+        "html_fallback_file": null,
+        "geografiskDaekningId": null,
+        "html_has_retsinfo_gl_fo_notice": false,
+        "html_preamble_excerpt": "",
+        "xml_DocumentType": "BEK H#LOKDOK04",
+        "xml_DocumentTitle": "Bekendtgørelse om registrering af køretøjer i Grønland",
+        "xml_Ministry": "Skatte- og Vækstministeriet",
+        "xml_AdministrativeAuthority": "Skatteministeriet",
+        "xml_Subjects": [],
+        "xml_Concerns": [
+          {
+            "refId": "concerns_1",
+            "targetAccn": "A20090099529",
+            "refText": "Bekendtgørelse af færdselslov for Grønland"
+          }
+        ],
+        "xml_Indledning_excerpt": "I medfør af § 5, stk. 1-5, § 8, § 56, stk. 2, og § 72 b, i færdselslov for Grønland, jf. lovbekendtgørelse nr. 995 af 26. oktober 2009, fastsættes:",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 16,
+      "accn": "B20150082605",
+      "shortName": "BEK nr 826 af 02/07/2015",
+      "docType": "BEKH",
+      "assigned_jurisdiction": "GL",
+      "ruleId": "R3_TITLE_FOR_GL",
+      "classifier_evidence_snippet": "<DocumentTitle>Bekendtgørelse for Grønland om mærkning m.v. af visse fødevarer</DocumentTitle>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/B20150082605.xml",
+        "html_fallback_file": null,
+        "geografiskDaekningId": null,
+        "html_has_retsinfo_gl_fo_notice": false,
+        "html_preamble_excerpt": "",
+        "xml_DocumentType": "BEK H#LOKDOK04",
+        "xml_DocumentTitle": "Bekendtgørelse for Grønland om mærkning m.v. af visse fødevarer",
+        "xml_Ministry": "Ministeriet for Fødevarer, Landbrug og Fiskeri",
+        "xml_AdministrativeAuthority": "Fødevarestyrelsen",
+        "xml_Subjects": [
+          "mærkning"
+        ],
+        "xml_Concerns": [
+          {
+            "refId": "concerns_1",
+            "targetAccn": "B20040052303",
+            "refText": "Anordning om ikrafttræden for Grønland af lov om fødevarer m.m."
+          }
+        ],
+        "xml_Indledning_excerpt": "I medfør af § 20, stk. 2, § 22, § 24, stk. 1 og 2, §§ 25-26 og § 69, stk. 3 og 4, i anordning nr. 523 af 8. juni 2004 om ikrafttræden for Grønland af lov om fødevarer m.m. fastsættes efter bemyndigelse:",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 17,
+      "accn": "B20150090005",
+      "shortName": "BEK nr 900 af 13/07/2015",
+      "docType": "BEKH",
+      "assigned_jurisdiction": "FO",
+      "ruleId": "R3_TITLE_FOR_FO",
+      "classifier_evidence_snippet": "<DocumentTitle>Bekendtgørelse for Færøerne om opgørelse af risikoeksponeringer, kapitalgrundlag og solvensbehov</DocumentTitle>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/B20150090005.xml",
+        "html_fallback_file": null,
+        "geografiskDaekningId": null,
+        "html_has_retsinfo_gl_fo_notice": false,
+        "html_preamble_excerpt": "",
+        "xml_DocumentType": "BEK H#LOKDOK04",
+        "xml_DocumentTitle": "Bekendtgørelse for Færøerne om opgørelse af risikoeksponeringer, kapitalgrundlag og solvensbehov",
+        "xml_Ministry": "Erhvervsministeriet",
+        "xml_AdministrativeAuthority": "Finanstilsynet",
+        "xml_Subjects": [],
+        "xml_Concerns": [
+          {
+            "refId": "concerns_1",
+            "targetAccn": "B20140096903",
+            "refText": "Bekendtgørelse af anordning om ikrafttræden for Færøerne af lov om finansiel virksomhed"
+          },
+          {
+            "refId": "concerns_2",
+            "targetAccn": "A20150064830",
+            "refText": "Lov for Færøerne om kapitalkrav og tilsynsmæssige krav for kreditinstitutter og investeringsselskaber"
+          }
+        ],
+        "xml_Indledning_excerpt": "I medfør af § 124, stk. 7, § 128, stk. 3, § 128 a, § 142, stk. 1, § 143, stk. 1, nr. 2, 3, 5, 7 og 8, og § 373, stk. 4, i lov om finansiel virksomhed, som sat i kraft for Færøerne ved kongelig anordning, jf. anordningsbekendtgørelse nr. 969 af 27. august 2014, som ændret ved anordning nr. 693 af 22. maj 2015, samt arti",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 18,
+      "accn": "B20150159705",
+      "shortName": "BEK nr 1597 af 14/12/2015",
+      "docType": "BEKH",
+      "assigned_jurisdiction": "GL",
+      "ruleId": "R5_TITLE_SCOPE_GL",
+      "classifier_evidence_snippet": "<DocumentTitle>Bekendtgørelse om gebyrer i forbindelse med anvendelse af radiofrekvenser i Grønland</DocumentTitle>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/B20150159705.xml",
+        "html_fallback_file": null,
+        "geografiskDaekningId": null,
+        "html_has_retsinfo_gl_fo_notice": false,
+        "html_preamble_excerpt": "",
+        "xml_DocumentType": "BEK H#LOKDOK04",
+        "xml_DocumentTitle": "Bekendtgørelse om gebyrer i forbindelse med anvendelse af radiofrekvenser i Grønland",
+        "xml_Ministry": "Klima-, Energi- og Forsyningsministeriet",
+        "xml_AdministrativeAuthority": "Energistyrelsen",
+        "xml_Subjects": [],
+        "xml_Concerns": [],
+        "xml_Indledning_excerpt": "I medfør af § 37 i anordning nr. 38 af 23. januar 2004 om ikrafttræden for Grønland af lov om radiofrekvenser fastsættes:",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 19,
+      "accn": "B20190164005",
+      "shortName": "BEK nr 1640 af 27/12/2019",
+      "docType": "BEKH",
+      "assigned_jurisdiction": "GL",
+      "ruleId": "R3_TITLE_FOR_GL",
+      "classifier_evidence_snippet": "<DocumentTitle>Bekendtgørelse om ophævelse af bekendtgørelse for Grønland om regulering af beløb i henhold til anordning om ikrafttræden for Grønland af udlændingeloven</DocumentTitle>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/B20190164005.xml",
+        "html_fallback_file": null,
+        "geografiskDaekningId": null,
+        "html_has_retsinfo_gl_fo_notice": false,
+        "html_preamble_excerpt": "",
+        "xml_DocumentType": "BEK H#LOKDOK04",
+        "xml_DocumentTitle": "Bekendtgørelse om ophævelse af bekendtgørelse for Grønland om regulering af beløb i henhold til anordning om ikrafttræden for Grønland af udlændingeloven",
+        "xml_Ministry": "Udlændinge- og Integrationsministeriet",
+        "xml_AdministrativeAuthority": "",
+        "xml_Subjects": [],
+        "xml_Concerns": [],
+        "xml_Indledning_excerpt": "",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 20,
+      "accn": "B20200192305",
+      "shortName": "BEK nr 1923 af 30/11/2020",
+      "docType": "BEKH",
+      "assigned_jurisdiction": "FO",
+      "ruleId": "R3_TITLE_FOR_FO",
+      "classifier_evidence_snippet": "<DocumentTitle>Bekendtgørelse for Færøerne om Garantiformuens dækning af indskydere og investorer</DocumentTitle>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/B20200192305.xml",
+        "html_fallback_file": null,
+        "geografiskDaekningId": null,
+        "html_has_retsinfo_gl_fo_notice": false,
+        "html_preamble_excerpt": "",
+        "xml_DocumentType": "BEK H#LOKDOK04",
+        "xml_DocumentTitle": "Bekendtgørelse for Færøerne om Garantiformuens dækning af indskydere og investorer",
+        "xml_Ministry": "Erhvervsministeriet",
+        "xml_AdministrativeAuthority": "",
+        "xml_Subjects": [],
+        "xml_Concerns": [],
+        "xml_Indledning_excerpt": "I medfør af § 9, stk. 7, § 15, stk. 3, og § 16, stk. 6, i lov om en indskyder- og investorgarantiordning, som sat i kraft for Færøerne ved kongelig anordning, jf. anordningsbekendtgørelse nr. 1373 af 7. december 2012, som ændret ved anordning nr. 64 af 29. januar 2013, anordning nr. 1587 af 19. december 2017, anordning",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 21,
+      "accn": "B20200204105",
+      "shortName": "BEK nr 2041 af 16/12/2020",
+      "docType": "BEKH",
+      "assigned_jurisdiction": "FO",
+      "ruleId": "R3_TITLE_FOR_FO",
+      "classifier_evidence_snippet": "<DocumentTitle>Bekendtgørelse for Færøerne om politiets og anklagemyndighedens pligt til at vejlede og orientere forurettede i straffesager og til at udpege en kontaktperson for forurettede</DocumentTitle>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/B20200204105.xml",
+        "html_fallback_file": null,
+        "geografiskDaekningId": null,
+        "html_has_retsinfo_gl_fo_notice": false,
+        "html_preamble_excerpt": "",
+        "xml_DocumentType": "BEK H#LOKDOK04",
+        "xml_DocumentTitle": "Bekendtgørelse for Færøerne om politiets og anklagemyndighedens pligt til at vejlede og orientere forurettede i straffesager og til at udpege en kontaktperson for forurettede",
+        "xml_Ministry": "Justitsministeriet",
+        "xml_AdministrativeAuthority": "Rigsadvokaten",
+        "xml_Subjects": [],
+        "xml_Concerns": [],
+        "xml_Indledning_excerpt": "I medfør af § 754, stk. 2, i retsplejelov for Færøerne, lov nr. 964 af 26. juni 2020, fastsættes efter bemyndigelse:",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 22,
+      "accn": "B20210025405",
+      "shortName": "BEK nr 254 af 22/02/2021",
+      "docType": "BEKH",
+      "assigned_jurisdiction": "FO",
+      "ruleId": "R3_TITLE_FOR_FO",
+      "classifier_evidence_snippet": "<DocumentTitle>Bekendtgørelse for Færøerne om sikkerhedsforanstaltninger til beskyttelse af oplysninger om fysiske og juridiske personer, som behandles for Politiets Efterretningstjeneste</DocumentTitle>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/B20210025405.xml",
+        "html_fallback_file": null,
+        "geografiskDaekningId": null,
+        "html_has_retsinfo_gl_fo_notice": false,
+        "html_preamble_excerpt": "",
+        "xml_DocumentType": "BEK H#LOKDOK04",
+        "xml_DocumentTitle": "Bekendtgørelse for Færøerne om sikkerhedsforanstaltninger til beskyttelse af oplysninger om fysiske og juridiske personer, som behandles for Politiets Efterretningstjeneste",
+        "xml_Ministry": "Justitsministeriet",
+        "xml_AdministrativeAuthority": "",
+        "xml_Subjects": [],
+        "xml_Concerns": [],
+        "xml_Indledning_excerpt": "I medfør af § 7, stk. 2, og § 8, stk. 2, i anordning nr. 1623 af 17. november 2020 om ikrafttræden for Færøerne af lov om Politiets Efterretningstjeneste (PET) fastsættes:",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 23,
+      "accn": "B20210212805",
+      "shortName": "BEK nr 2128 af 25/11/2021",
+      "docType": "BEKH",
+      "assigned_jurisdiction": "GL",
+      "ruleId": "R4b_PREAMBLE_EXCLUSIVE_GL",
+      "classifier_evidence_snippet": "<Indledning>I medfør af § 84, stk. 3 og 4, i retsplejelov for Grønland, jf. lovbekendtgørelse nr. 1581 af 13. december 2016, fastsættes:</Indledning>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/B20210212805.xml",
+        "html_fallback_file": null,
+        "geografiskDaekningId": null,
+        "html_has_retsinfo_gl_fo_notice": false,
+        "html_preamble_excerpt": "",
+        "xml_DocumentType": "BEK H#LOKDOK04",
+        "xml_DocumentTitle": "Bekendtgørelse om retshjælp ved advokater i Grønland",
+        "xml_Ministry": "Justitsministeriet",
+        "xml_AdministrativeAuthority": "",
+        "xml_Subjects": [],
+        "xml_Concerns": [],
+        "xml_Indledning_excerpt": "I medfør af § 84, stk. 3 og 4, i retsplejelov for Grønland, jf. lovbekendtgørelse nr. 1581 af 13. december 2016, fastsættes:",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 24,
+      "accn": "B20230050805",
+      "shortName": "BEK nr 508 af 16/05/2023",
+      "docType": "BEKH",
+      "assigned_jurisdiction": "FO",
+      "ruleId": "R3_TITLE_FOR_FO",
+      "classifier_evidence_snippet": "<DocumentTitle>Bekendtgørelse for Færøerne om landfogedens (politidirektørens) og statsadvokaternes adgang til at frafalde tiltale</DocumentTitle>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/B20230050805.xml",
+        "html_fallback_file": null,
+        "geografiskDaekningId": null,
+        "html_has_retsinfo_gl_fo_notice": false,
+        "html_preamble_excerpt": "",
+        "xml_DocumentType": "BEK H#LOKDOK04",
+        "xml_DocumentTitle": "Bekendtgørelse for Færøerne om landfogedens (politidirektørens) og statsadvokaternes adgang til at frafalde tiltale",
+        "xml_Ministry": "Justitsministeriet",
+        "xml_AdministrativeAuthority": "Rigsadvokaten",
+        "xml_Subjects": [],
+        "xml_Concerns": [],
+        "xml_Indledning_excerpt": "I medfør af § 725, stk. 1, nr. 7, og stk. 3, i retsplejelov for Færøerne, lov nr. 964 af 26. juni 2020, fastsættes efter bemyndigelse:",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 25,
+      "accn": "B20230089305",
+      "shortName": "BEK nr 893 af 22/06/2023",
+      "docType": "BEKH",
+      "assigned_jurisdiction": "FO",
+      "ruleId": "R3_TITLE_FOR_FO",
+      "classifier_evidence_snippet": "<DocumentTitle>Bekendtgørelse for Færøerne om fotografering og optagelse af fingeraftryk af indsatte i Færøerne Arrest (fotobekendtgørelsen)</DocumentTitle>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/B20230089305.xml",
+        "html_fallback_file": null,
+        "geografiskDaekningId": null,
+        "html_has_retsinfo_gl_fo_notice": false,
+        "html_preamble_excerpt": "",
+        "xml_DocumentType": "BEK H#LOKDOK04",
+        "xml_DocumentTitle": "Bekendtgørelse for Færøerne om fotografering og optagelse af fingeraftryk af indsatte i Færøerne Arrest (fotobekendtgørelsen)",
+        "xml_Ministry": "Justitsministeriet",
+        "xml_AdministrativeAuthority": "Styrelsen for Danmarks Fængsler",
+        "xml_Subjects": [
+          "dømte",
+          "varetægtsarrestanter",
+          "Straffuldbyrdelse"
+        ],
+        "xml_Concerns": [
+          {
+            "refId": "concerns_1",
+            "targetAccn": "A20200096430",
+            "refText": "Retsplejelov for Færøerne"
+          },
+          {
+            "refId": "concerns_2",
+            "targetAccn": "A20230071930",
+            "refText": "Lov for Færøerne om fuldbyrdelse af straf m.v."
+          }
+        ],
+        "xml_Indledning_excerpt": "I medfør af § 61, stk. 2, § 67, nr. 8, og § 105, stk. 2, i lov nr. 719 af 23. juni 2023 for Færøerne om fuldbyrdelse af straf m.v. og § 809 a, stk. 2, i retsplejelov for Færøerne, lov nr. 964 af 26. juni 2020, som ændret ved lov nr. 740 af 13. juni 2023, fastsættes:",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 26,
+      "accn": "B20230090705",
+      "shortName": "BEK nr 907 af 22/06/2023",
+      "docType": "BEKH",
+      "assigned_jurisdiction": "FO",
+      "ruleId": "R3_TITLE_FOR_FO",
+      "classifier_evidence_snippet": "<DocumentTitle>Bekendtgørelse for Færøerne om beregning af straffetiden m.v. (strafberegningsbekendtgørelsen)</DocumentTitle>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/B20230090705.xml",
+        "html_fallback_file": null,
+        "geografiskDaekningId": null,
+        "html_has_retsinfo_gl_fo_notice": false,
+        "html_preamble_excerpt": "",
+        "xml_DocumentType": "BEK H#LOKDOK04",
+        "xml_DocumentTitle": "Bekendtgørelse for Færøerne om beregning af straffetiden m.v. (strafberegningsbekendtgørelsen)",
+        "xml_Ministry": "Justitsministeriet",
+        "xml_AdministrativeAuthority": "Styrelsen for Danmarks Fængsler",
+        "xml_Subjects": [
+          "Straffuldbyrdelse",
+          "straffesagsbehandling"
+        ],
+        "xml_Concerns": [
+          {
+            "refId": "concerns_1",
+            "targetAccn": "A20230071930",
+            "refText": "Lov for Færøerne om fuldbyrdelse af straf m.v."
+          }
+        ],
+        "xml_Indledning_excerpt": "I medfør af § 19, § 75, stk. 2, og § 111, stk. 3, i lov nr. 719 af 13. juni 2023 for Færøerne om fuldbyrdelse af straf m.v. fastsættes:",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 27,
+      "accn": "B20230092605",
+      "shortName": "BEK nr 926 af 22/06/2023",
+      "docType": "BEKH",
+      "assigned_jurisdiction": "FO",
+      "ruleId": "R3_TITLE_FOR_FO",
+      "classifier_evidence_snippet": "<DocumentTitle>Bekendtgørelse for Færøerne om anbringelse og overførsel af personer, som skal udstå fængselsstraf eller forvaring (anbringelses- og overførselsbekendtgørelsen)</DocumentTitle>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/B20230092605.xml",
+        "html_fallback_file": null,
+        "geografiskDaekningId": null,
+        "html_has_retsinfo_gl_fo_notice": false,
+        "html_preamble_excerpt": "",
+        "xml_DocumentType": "BEK H#LOKDOK04",
+        "xml_DocumentTitle": "Bekendtgørelse for Færøerne om anbringelse og overførsel af personer, som skal udstå fængselsstraf eller forvaring (anbringelses- og overførselsbekendtgørelsen)",
+        "xml_Ministry": "Justitsministeriet",
+        "xml_AdministrativeAuthority": "Styrelsen for Danmarks Fængsler",
+        "xml_Subjects": [
+          "dømte",
+          "Straffuldbyrdelse"
+        ],
+        "xml_Concerns": [
+          {
+            "refId": "concerns_1",
+            "targetAccn": "A20230071930",
+            "refText": "Lov for Færøerne om fuldbyrdelse af straf m.v."
+          }
+        ],
+        "xml_Indledning_excerpt": "I medfør af § 26, § 27, § 105, stk. 2, og § 111, stk. 3, i lov nr. 719 af 13. juni 2023 for Færøerne om fuldbyrdelse af straf m.v. fastsættes:",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 28,
+      "accn": "B20240069905",
+      "shortName": "BEK nr 699 af 12/06/2024",
+      "docType": "BEKH",
+      "assigned_jurisdiction": "GL",
+      "ruleId": "R4b_PREAMBLE_EXCLUSIVE_GL",
+      "classifier_evidence_snippet": "<Indledning>I medfør af § 38 og § 39 stk. 1 i lov om arbejdsskadesikring i Grønland, jf. lovbekendtgørelse nr. 75 af 16. januar 2017, og efter forhandling med Grønlands Selvstyre, fastsættes:</Indledning>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/B20240069905.xml",
+        "html_fallback_file": null,
+        "geografiskDaekningId": null,
+        "html_has_retsinfo_gl_fo_notice": false,
+        "html_preamble_excerpt": "",
+        "xml_DocumentType": "BEK H#LOKDOK04",
+        "xml_DocumentTitle": "Bekendtgørelse om anmeldelse af erhvervssygdomme efter lov om arbejdsskadesikring i Grønland",
+        "xml_Ministry": "Beskæftigelses- og Ligestillingsministeriet",
+        "xml_AdministrativeAuthority": "Arbejdstilsynet",
+        "xml_Subjects": [
+          "arbejdsskade",
+          "Arbejdsskadesikring",
+          "Grønland",
+          "Erhvervssygdomme",
+          "Anmeldelse"
+        ],
+        "xml_Concerns": [
+          {
+            "refId": "concerns_1",
+            "targetAccn": "A20260064429",
+            "refText": "Bekendtgørelse af lov om arbejdsskadesikring i Grønland"
+          }
+        ],
+        "xml_Indledning_excerpt": "I medfør af § 38 og § 39 stk. 1 i lov om arbejdsskadesikring i Grønland, jf. lovbekendtgørelse nr. 75 af 16. januar 2017, og efter forhandling med Grønlands Selvstyre, fastsættes:",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 29,
+      "accn": "B20240079505",
+      "shortName": "BEK nr 795 af 24/06/2024",
+      "docType": "BEKH",
+      "assigned_jurisdiction": "FO",
+      "ruleId": "R3_TITLE_FOR_FO",
+      "classifier_evidence_snippet": "<DocumentTitle>Bekendtgørelse for Færøerne om National Enhed for Særlig Kriminalitets kompetenceområde og det operative samarbejdes behandling af andre kriminalitetsområder end hvidvask og terrorfinansiering</DocumentTitle>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/B20240079505.xml",
+        "html_fallback_file": null,
+        "geografiskDaekningId": null,
+        "html_has_retsinfo_gl_fo_notice": false,
+        "html_preamble_excerpt": "",
+        "xml_DocumentType": "BEK H#LOKDOK04",
+        "xml_DocumentTitle": "Bekendtgørelse for Færøerne om National Enhed for Særlig Kriminalitets kompetenceområde og det operative samarbejdes behandling af andre kriminalitetsområder end hvidvask og terrorfinansiering",
+        "xml_Ministry": "Justitsministeriet",
+        "xml_AdministrativeAuthority": "",
+        "xml_Subjects": [],
+        "xml_Concerns": [],
+        "xml_Indledning_excerpt": "I medfør af § 143 a, stk. 2, og § 143 b, stk. 8, i retsplejelov for Færøerne, lov nr. 964 af 26. juni 2020, som ændret ved lov nr. 660 af 11. juni 2024, fastsættes:",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 30,
+      "accn": "B20250137105",
+      "shortName": "BEK nr 1371 af 25/11/2025",
+      "docType": "BEKH",
+      "assigned_jurisdiction": "GL",
+      "ruleId": "R4b_PREAMBLE_EXCLUSIVE_GL",
+      "classifier_evidence_snippet": "<Indledning>I medfør af § 9, stk. 2, § 9 a, stk. 2, § 57, stk. 1, og § 57 a i lov om arbejdsmiljø i Grønland, jf. lovbekendtgørelse nr. 1048 af 26. oktober 2005, som ændret ved lov nr. 1382 af 23. december 2012 og lov nr. 724 af 13. juni 2023, fastsætt</Indledning>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/B20250137105.xml",
+        "html_fallback_file": null,
+        "geografiskDaekningId": null,
+        "html_has_retsinfo_gl_fo_notice": false,
+        "html_preamble_excerpt": "",
+        "xml_DocumentType": "BEK H#LOKDOK04",
+        "xml_DocumentTitle": "Bekendtgørelse om obligatoriske arbejdsmiljøuddannelser i Grønland",
+        "xml_Ministry": "Beskæftigelses- og Ligestillingsministeriet",
+        "xml_AdministrativeAuthority": "Arbejdstilsynet",
+        "xml_Subjects": [
+          "Arbejdsmiljø",
+          "Arbejdsmiljøuddannelse",
+          "Grønland"
+        ],
+        "xml_Concerns": [],
+        "xml_Indledning_excerpt": "I medfør af § 9, stk. 2, § 9 a, stk. 2, § 57, stk. 1, og § 57 a i lov om arbejdsmiljø i Grønland, jf. lovbekendtgørelse nr. 1048 af 26. oktober 2005, som ændret ved lov nr. 1382 af 23. december 2012 og lov nr. 724 af 13. juni 2023, fastsættes efter bemyndigelse:",
+        "operative_territorial_exclusion_clause": ""
+      }
+    }
+  ]
+}

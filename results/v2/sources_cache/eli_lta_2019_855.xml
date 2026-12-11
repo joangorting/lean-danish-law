@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Dokument id="idfc332d79-ade1-476b-8c34-44bcd2e6d68a" SchemaLocation="http://www.retsinformation.dk/offentlig/xml/schemas/2016/09/26/BEKH.Retsinfo.LexDania_2.1.xsd">
+  <Meta id="idff696b75-9039-4379-b6c3-aba592ff37bf">
+    <DocumentType>BEK H#LOKDOK04</DocumentType>
+    <Rank>B</Rank>
+    <AccessionNumber>B20190085505</AccessionNumber>
+    <DocumentId>AE002707</DocumentId>
+    <UniqueDocumentId>210046</UniqueDocumentId>
+    <DocumentTitle>Bekendtgørelse om satsreguleringsprocenten, tilpasningsprocenten og satstilpasningsprocenten for finansåret 2020</DocumentTitle>
+    <Year>2019</Year>
+    <DiesSigni>2019-08-20</DiesSigni>
+    <DateOfSubmit id="submit_1" />
+    <StartDate REFid="submit_1">2019-08-27</StartDate>
+    <EndDate REFid="submit_1">2020-03-20</EndDate>
+    <Status>Valid</Status>
+    <Number>855</Number>
+    <AnnouncedIn>Lovtidende A</AnnouncedIn>
+    <DiesEdicti>2019-08-27</DiesEdicti>
+    <Concerns id="concerns_1" />
+    <Ref_Accn REFid="concerns_1">A20200023729</Ref_Accn>
+    <Ref_Af REFid="concerns_1">2020-02-27</Ref_Af>
+    <Ref_Text REFid="concerns_1">Bekendtgørelse af lov om en satsreguleringsprocent</Ref_Text>
+    <Republished>Nej</Republished>
+    <Sign id="sign" />
+    <Signature REFid="sign">Nicolai Wammen</Signature>
+    <Sub-Sign id="subsign" />
+    <Signature REFid="subsign">Christina Knudsen</Signature>
+    <PlaceOfSignature>Finansministeriet</PlaceOfSignature>
+    <JournalNumber>Finansmin., j.nr. 2019-3005</JournalNumber>
+    <Ministry>Finansministeriet</Ministry>
+  </Meta>
+  <TitelGruppe id="id11e7776f-7d93-4804-a45c-0d7b2e916865">
+    <Titel id="ida4a8d500-642d-4cc0-8120-249a4375ae2e">
+      <Linea>
+        <Char>Bekendtgørelse om satsreguleringsprocenten, tilpasningsprocenten og satstilpasningsprocenten for finansåret 2020</Char>
+      </Linea>
+    </Titel>
+  </TitelGruppe>
+  <DokumentIndhold id="idff7d4a08-b649-453e-aad9-1f58d4d16bab">
+    <Indledning id="id670d98e2-47a3-43cf-9164-05d1bbd8ec56">
+      <Exitus>
+        <Linea>
+          <Char>I medfør af § 6 i lov nr. 373 af 28. maj 2003 om en satsreguleringsprocent fastsættes i overensstemmelse med bekendtgørelse nr. 850 af 20. august 2019 om beregning af satsreguleringsprocenten m.v.:</Char>
+        </Linea>
+      </Exitus>
+    </Indledning>
+    <Afsnit id="ida8ad770b-9e85-4261-9c23-47150b3880c1" localId="1">
+      <Kapitel id="id2ba40969-32eb-45e3-9428-e3c3ccc9fa99" localId="1">
+        <ParagrafGruppe>
+          <Paragraf id="idc0031ca1-cc5d-4729-a6a7-4a6296af19b0" localId="1">
+            <Explicatus>§ 1.</Explicatus>
+            <Stk id="idb2ce6fae-ec1f-4cf3-996a-6a2985e69dcb">
+              <Exitus>
+                <Linea>
+                  <Char>Satsreguleringsprocenten for finansåret 2020 udgør 2,0, jf. § 2 i lov om en satsreguleringsprocent.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="idd968bacd-02ef-4a05-990a-946aa4b6a527" localId="2">
+            <Explicatus>§ 2.</Explicatus>
+            <Stk id="id9754616e-ab9a-492a-880d-4205d7222632">
+              <Exitus>
+                <Linea>
+                  <Char>Tilpasningsprocenten for finansåret 2020 udgør 0,2, jf. § 3 i lov om en satsreguleringsprocent.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="idd478ec7b-dbd5-4548-8a9b-6c74e079aa49" localId="3">
+            <Explicatus>§ 3.</Explicatus>
+            <Stk id="id0e1883de-c616-4473-9731-a3ec05774de6">
+              <Exitus>
+                <Linea>
+                  <Char>Satstilpasningsprocenten for finansåret 2020 udgør 0,0, jf. § 4 i lov om en satsreguleringsprocent.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id0d78450f-fae3-470a-854c-2d02d9fa3053" localId="4">
+            <Explicatus>§ 4.</Explicatus>
+            <Stk id="id190259dc-cccd-4c59-92f3-aced85391407">
+              <Exitus>
+                <Linea>
+                  <Char>Bekendtgørelsen træder i kraft den 31. august 2019.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+      </Kapitel>
+    </Afsnit>
+  </DokumentIndhold>
+  <UnderskriftGruppe id="id2968d689-54ab-4cdf-80d4-9458b346b9ca">
+    <UnderskriftStedDato id="idf469d667-15d2-4851-9b8f-4b96834ffab4" />
+    <Underskriver id="idb07c011b-45c0-4112-bf20-30c7717d625c" />
+  </UnderskriftGruppe>
+</Dokument>

@@ -1,0 +1,378 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Dokument id="id3025aea4-7f7f-4f39-9be3-62fa8ac22249" SchemaLocation="http://www.retsinformation.dk/offentlig/xml/schemas/2025/08/19/BEKH.Retsinfo.LexDania_2.1.xsd">
+  <Meta id="id94e9a667-0792-43d5-a01e-92016016d9ff">
+    <DocumentType>BEK H#LOKDOK04</DocumentType>
+    <Rank>B</Rank>
+    <AccessionNumber>B20250109405</AccessionNumber>
+    <DocumentId>AN017010</DocumentId>
+    <UniqueDocumentId>251411</UniqueDocumentId>
+    <DocumentTitle>Bekendtgørelse om forskudsregistrering og beregning af indeholdelsesprocent for indkomståret 2026</DocumentTitle>
+    <Year>2025</Year>
+    <DiesSigni>2025-09-10</DiesSigni>
+    <DateOfSubmit id="submit_1" />
+    <StartDate REFid="submit_1">2025-09-11</StartDate>
+    <EndDate REFid="submit_1">2026-06-24</EndDate>
+    <Status>Valid</Status>
+    <Number>1094</Number>
+    <AnnouncedIn>Lovtidende A</AnnouncedIn>
+    <DiesEdicti>2025-09-11</DiesEdicti>
+    <Concerns id="concerns_1" />
+    <Ref_Accn REFid="concerns_1">A20240046029</Ref_Accn>
+    <Ref_Af REFid="concerns_1">2024-05-03</Ref_Af>
+    <Ref_Text REFid="concerns_1">Bekendtgørelse af kildeskatteloven</Ref_Text>
+    <Change id="change_1" />
+    <Ref_Accn REFid="change_1">B20250182805</Ref_Accn>
+    <Ref_Af REFid="change_1">2025-12-29</Ref_Af>
+    <Ref_Text REFid="change_1">Bekendtgørelse om ændring af bekendtgørelse om forskudsregistrering og beregning af indeholdelsesprocent for indkomståret 2026</Ref_Text>
+    <Republished>Nej</Republished>
+    <Sign id="sign" />
+    <Signature REFid="sign">Rasmus Stoklund</Signature>
+    <Sub-Sign id="subsign" />
+    <Signature REFid="subsign">Rikke Kure Vendel </Signature>
+    <PlaceOfSignature>Skatteministeriet</PlaceOfSignature>
+    <JournalNumber>Skattemin., j.nr. 2025-65</JournalNumber>
+    <Ministry>Skatte- og Vækstministeriet</Ministry>
+    <AdministrativeAuthority>Skatteforvaltningen</AdministrativeAuthority>
+  </Meta>
+  <TitelGruppe id="id3c40d7c5-5b7e-472c-81cd-73281b55b49c">
+    <Titel id="iddadac6cb-f8f5-4534-b8fb-5f4665f23d14">
+      <Linea>
+        <Char>Bekendtgørelse om forskudsregistrering og beregning af indeholdelsesprocent for indkomståret 2026</Char>
+      </Linea>
+    </Titel>
+  </TitelGruppe>
+  <DokumentIndhold id="id1f721b89-851a-407e-8a7f-deeb2710e1fa">
+    <Indledning id="id5cb1b02a-bb26-43af-84ac-cbd343449c65">
+      <Exitus>
+        <Linea>
+          <Char>I medfør af § 48, stk. 5, § 52, stk. 4, § 54 og § 55 A i kildeskatteloven, jf. lovbekendtgørelse nr. 460 af 3. maj 2024, fastsættes:</Char>
+        </Linea>
+      </Exitus>
+    </Indledning>
+    <Afsnit id="id8e4401e4-d2ea-4af6-af10-6e7d392194af" localId="1">
+      <Kapitel id="id4b0f986d-ac9d-4bc2-b781-454187624a6d" localId="1">
+        <Explicatus>Kapitel 1</Explicatus>
+        <Rubrica id="idb7750688-d3a5-43b7-bc53-40d8ed2a6fba">
+          <Linea>
+            <Char formaChar="Italic">Forskudsregistreringen for indkomståret 2026</Char>
+          </Linea>
+        </Rubrica>
+        <ParagrafGruppe>
+          <Paragraf id="ide1202f2f-f8f6-4653-bf4d-d954773cd983" localId="1">
+            <Explicatus>§ 1.</Explicatus>
+            <Stk id="id9190393a-4975-4310-a73d-38e03594a4e1">
+              <Exitus>
+                <Linea>
+                  <Char>Ved forskudsregistreringen for indkomståret 2026, der foretages på grundlag af oplysninger om indkomsten i et tidligere år, anvendes en af følgende 3 procentreguleringer, jf. dog stk. 2-5 samt §§ 2-5:</Char>
+                </Linea>
+              </Exitus>
+              <Exitus id="id19bbfc9c-8652-48a7-b722-b6fe41129566">
+                <Index>
+                  <Indentatio id="id30757eca-a368-46b4-883a-a9e689900756" formaInd="Nummer">
+                    <Explicatus>1)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>Indkomstbeløbet, der indgår i slutligningen for indkomståret 2024, forhøjes ved forskudsregistreringen for 2026 med 6,5 pct.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="id4ac096f2-c8ee-4a74-b8f5-7f1976cbd1a8" formaInd="Nummer">
+                    <Explicatus>2)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>Indkomstbeløbet, der indgår i forskudsregistreringen for indkomståret 2025, forhøjes ved forskudsregistreringen for 2026 med 3,0 pct.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="id4a3ec716-c116-45ad-8d91-ecb6679c0009" formaInd="Nummer">
+                    <Explicatus>3)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>Indkomstbeløbet, der indgår i indkomstregistret for indkomståret 2025,</Char>
+                        <Char formaChar="Bold"></Char>
+                        <Char>forhøjes ved forskudsregistreringen for indkomståret 2026 med 3,0 pct.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                </Index>
+              </Exitus>
+            </Stk>
+            <Stk id="id19f65bdb-403d-484a-9a30-6fcaca560e58">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Posterne ”ejendomsværdiskat” og ”grundskyld” ansættes ved forskudsregistreringen for 2026</Char>
+                  <Char formaChar="Bold"></Char>
+                  <Char>på grundlag af en almindelig vurdering eller omvurdering af ejendomsværdien og grundværdien efter ejendomsvurderingslovens §§‍ ‍5 og 6 eller efter en foreløbig vurdering efter ejendomsvurderingslovens §§ 89 b-89 d, såfremt en endelig vurdering endnu ikke er foretaget.</Char>
+                </Linea>
+                <Linea>
+                  <Char>For ejendomme med et foreløbigt beskatningsgrundlag efter ejendomsskattelovens § 13, stk. 5, eller § 31, stk. 3, anvendes dette ved ansættelsen af ejendomsværdiskatten.</Char>
+                </Linea>
+                <Linea>
+                  <Char>For ejendomme, hvor det ikke er muligt maskinelt at beregne ejendomsværdiskatten eller grundskylden, ansættes posterne ”ejendomsværdiskat” eller ”grundskyld” ved forskudsregistreringen for indkomståret 2026</Char>
+                  <Char formaChar="Bold"></Char>
+                  <Char>til den ejendomsværdiskat eller grundskyld, der indgår i slutligningen for indkomståret 2024, eller til den ejendomsværdiskat eller grundskyld, der indgår i forskudsregistreringen for indkomståret 2025.</Char>
+                </Linea>
+                <Linea>
+                  <Char>For udenlandske ejendomme ansættes posten ”ejendomsværdiskat” ved forskudsregistreringen for indkomståret 2026 til den ejendomsværdiskat, der indgår i slutligningen for indkomståret 2024, eller til den ejendomsværdiskat, der indgår i forskudsregistreringen for indkomståret 2025.</Char>
+                </Linea>
+                <Linea>
+                  <Char>For ejendomme med et foreløbigt beskatningsgrundlag efter ejendomsskattelovens § 17, stk. 4 og 5, eller § 31, stk. 3, anvendes dette ved ansættelsen af grundskylden.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id67c3e41d-bacd-456a-9eba-b5c13fde023b">
+              <Explicatus>Stk. 3.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Ved forskudsregistreringen for indkomståret 2026, der foretages på grundlag af oplysninger om indkomsten i et tidligere indkomstår, anvendes i de i stk. 4 nævnte tilfælde en af følgende 3 procentreguleringer, jf. dog §§ 2-5, og der foretages ikke regulering efter stk. 1:</Char>
+                </Linea>
+              </Exitus>
+              <Exitus id="id00d68bdd-7fec-49fe-818d-e2ff37f9e6eb">
+                <Index>
+                  <Indentatio id="id4445b132-f2c2-4997-b13e-fecce509ea2b" formaInd="Nummer">
+                    <Explicatus>1)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>Indkomstbeløb, der indgår i slutligningen for indkomståret 2024, forhøjes ved forskudsregistreringen for indkomståret 2026</Char>
+                        <Char formaChar="Bold"></Char>
+                        <Char>med 8,3 pct.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="id65c4336e-2d7c-42a8-986e-8feed12945ed" formaInd="Nummer">
+                    <Explicatus>2)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>Indkomstbeløb, der indgår i forskudsregistreringen for indkomståret 2025, forhøjes ved forskudsregistreringen for indkomståret 2026 med 4,5 pct.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="id9040938b-fb9a-424f-8a75-0c5a44488225" formaInd="Nummer">
+                    <Explicatus>3)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>Indkomstbeløb, der indgår i indkomstregistret for</Char>
+                        <Char formaChar="Bold"></Char>
+                        <Char>indkomståret 2025,</Char>
+                        <Char formaChar="Bold"></Char>
+                        <Char>forhøjes ved forskudsregistreringen for indkomståret 2026 med 4,5 pct.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                </Index>
+              </Exitus>
+            </Stk>
+            <Stk id="id98655cfe-1996-4d8a-b275-4b21dd94735e">
+              <Explicatus>Stk. 4.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Stk. 3 finder anvendelse ved forskudsregistreringen for indkomståret 2026 af</Char>
+                </Linea>
+              </Exitus>
+              <Exitus id="id405db24b-6aa0-412c-8d31-0abcb3bcbd45">
+                <Index>
+                  <Indentatio id="id7a521199-d5d9-483c-8b69-a30f16e11658" formaInd="Nummer">
+                    <Explicatus>1)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>skattepligtige udbetalinger efter lov om delpension, lov om social service, lov om aktiv socialpolitik, lov om fleksydelse og lov om en aktiv beskæftigelsesindsats, lov om højeste, mellemste, forhøjet almindelig og almindelig førtidspension m.v.,</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="idca354dbc-4294-4b98-8fa5-1178920a91af" formaInd="Nummer">
+                    <Explicatus>2)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>efterløn, dagpenge og overgangsydelser efter lov om arbejdsløshedsforsikring m.v.,</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="id7722711f-093a-4e3b-9d22-6a91cbb06f23" formaInd="Nummer">
+                    <Explicatus>3)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>dagpenge efter lov om dagpenge ved sygdom eller fødsel, og</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="idd38f54cb-902e-48bb-865d-5b62774e9909" formaInd="Nummer">
+                    <Explicatus>4)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>kommunale og amtskommunale tjenestemandspensioner og private pensioner såsom udbetalinger fra pensionsordninger med løbende udbetalinger, rateforsikringer i pensionsøjemed og rateopsparinger i pensionsøjemed.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                </Index>
+              </Exitus>
+            </Stk>
+            <Stk id="id30550f34-e63d-4b78-b0b6-428800428552">
+              <Explicatus>Stk. 5.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Renteindtægter reguleres ikke efter stk. 1.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="ide60679a0-9357-4389-a53a-a808294f7c3e" localId="2">
+            <Explicatus>§ 2.</Explicatus>
+            <Stk id="id58f0e798-d9f8-408e-bcaa-9e97694593ef">
+              <Exitus>
+                <Linea>
+                  <Char>Sociale pensioner efter lov om social pension ansættes ved forskudsregistreringen for indkomståret 2026 på grundlag af oplysninger fra Pensionsregistret.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Der foretages ikke regulering efter § 1.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id97ab93ca-5742-4fd8-b23e-4cf04e09dac7" localId="3">
+            <Explicatus>§ 3.</Explicatus>
+            <Stk id="id980cc7fd-6276-412a-9f09-84dad6d30ac5">
+              <Exitus>
+                <Linea>
+                  <Char>Skattepligtige stipendier, der udbetales i henhold til SU-loven, ansættes ved forskudsregistreringen for indkomståret 2026 på grundlag af oplysninger fra Uddannelses- og Forskningsstyrelsen.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Der foretages ikke regulering efter § ‍1.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id0ca9430b-b15e-4f35-8af2-2de31cc145d5" localId="4">
+            <Explicatus>§ 4.</Explicatus>
+            <Stk id="id4dd984c8-a6b8-4b71-808e-4aebd6babbc7">
+              <Exitus>
+                <Linea>
+                  <Char>Skattepligtige pensioner og lignende ydelser, der udbetales af Statens Pensionssystem, ansættes ved forskudsregistreringen for indkomståret 2026 på grundlag af oplysninger fra Økonomistyrelsen.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Der foretages ikke regulering efter § 1.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="idc47fbf82-c7c2-436b-b07c-afa6a908c422" localId="5">
+            <Explicatus>§ 5.</Explicatus>
+            <Stk id="id61a11ee1-8123-4db9-9f9f-eeb026e008a8">
+              <Exitus>
+                <Linea>
+                  <Char>Skattepligtige pensioner, der udbetales af Arbejdsmarkedets Tillægspension (ATP), ansættes ved forskudsregistreringen for indkomståret 2026 på grundlag af oplysninger modtaget fra ATPs register for udbetaling af atp, jf. § 2, stk. 3, nr. 10, i</Char>
+                  <Char formaChar="Bold"></Char>
+                  <Char>bekendtgørelse nr. 839 af 24. juni 2025 om kildeskat.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Det omregnede helårsbeløb forhøjes ikke, og der foretages ikke regulering efter § 1.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+      </Kapitel>
+      <Kapitel id="idc5491cd7-c379-4138-bf67-9482385e4b25" localId="2">
+        <Explicatus>Kapitel 2</Explicatus>
+        <Rubrica id="id2685ef8e-afd4-4bdd-8230-fcded3432df2">
+          <Linea>
+            <Char formaChar="Italic">Beregning af indeholdelsesprocentsatsen for indkomståret 2026</Char>
+          </Linea>
+        </Rubrica>
+        <ParagrafGruppe>
+          <Paragraf id="id5cb76f08-d00b-4766-94bd-7287fa476df3" localId="6">
+            <Explicatus>§ 6.</Explicatus>
+            <Stk id="id71ccbcd6-a467-45ea-b4c6-209bfa895e3b">
+              <Exitus>
+                <Linea>
+                  <Char>Indeholdelsesprocentsatsen på skattekortet for indkomståret 2026</Char>
+                  <Char formaChar="Bold"></Char>
+                  <Char>beregnes som summen af følgende procentsatser, der er større end 0:</Char>
+                </Linea>
+              </Exitus>
+              <Exitus id="idc26c4f50-b0a5-4e8d-946c-d7c8262c21c0">
+                <Index>
+                  <Indentatio id="idec4bc3a8-f366-4de5-89b8-1e4e76cc54a0" formaInd="Nummer">
+                    <Explicatus>1)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>Skattekommunens laveste skatteprocentsats, der opgøres som summen af den kommunale skatteprocentsats, kirkeskatteprocentsatsen for medlemmer af folkekirken og bundskatten efter personskattelovens § 6.</Char>
+                      </Linea>
+                      <Linea>
+                        <Char>I stedet for den kommunale skatteprocentsats anvendes for begrænset skattepligtige satsen for skat svarende til kommunal indkomstskat efter personskattelovens § 8 c.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="idd9448064-90d6-4d28-a84e-ef82b76625c5" formaInd="Nummer">
+                    <Explicatus>2)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>En procentsats beregnet som mellemskat efter personskattelovens § 7 og nedsat efter personskattelovens § ‍19, opgjort uden nedsættelse for personfradrag, delt med den personlige indkomst og med tillæg af positiv nettokapitalindkomst over kapitalindkomstbundgrænsen, og ganget med 100.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="id2829ade6-bbce-472f-9449-02e1ba325069" formaInd="Nummer">
+                    <Explicatus>3)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>En procentsats beregnet som topskat efter personskattelovens § 7 a, opgjort uden nedsættelse for personfradrag, delt med den personlige indkomst og ganget med 100.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="id1bd3c528-f2de-4a80-af83-2a09704e44dd" formaInd="Nummer">
+                    <Explicatus>4)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>En procentsats beregnet som toptopskat efter personskattelovens § 8, opgjort uden nedsættelse for personfradrag, delt med den personlige indkomst og ganget med 100.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                </Index>
+              </Exitus>
+            </Stk>
+            <Stk id="idd6c68911-5d2d-4866-9145-08759f018ff5">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Procentsatserne efter stk. 1 beregnes med 2 decimaler.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="idafcc88f2-a9a0-4912-92c3-38ba13475900">
+              <Explicatus>Stk. 3.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Forhøjelse af indeholdelsesprocentsatsen sker efter reglerne i § 12 i bekendtgørelse nr. 839 af 24. juni 2025 om kildeskat.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+      </Kapitel>
+      <Kapitel id="id9d420476-553f-4d3a-a50a-28ac93e53584" localId="3">
+        <Explicatus>Kapitel 3</Explicatus>
+        <Rubrica id="idd98a3221-ae74-49e5-9f17-0b7f2229e332">
+          <Linea>
+            <Char formaChar="Italic">Ikrafttrædelse</Char>
+          </Linea>
+        </Rubrica>
+        <ParagrafGruppe>
+          <Paragraf id="idbed78a82-adf6-4a4a-9b11-555d39146254" localId="7">
+            <Explicatus>§ 7.</Explicatus>
+            <Stk id="idbd7dce76-23fc-48b8-856e-284c44f71e03">
+              <Exitus>
+                <Linea>
+                  <Char>Bekendtgørelsen træder i kraft den 15. september 2025.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+      </Kapitel>
+    </Afsnit>
+  </DokumentIndhold>
+  <UnderskriftGruppe id="id37f86aeb-032f-49e6-a169-44407a5e475b">
+    <UnderskriftStedDato />
+    <Underskriver />
+  </UnderskriftGruppe>
+</Dokument>

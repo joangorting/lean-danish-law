@@ -1,0 +1,101 @@
+ressort_a,ressort_b,divergent_term_count,low_overlap_pair_count
+"Klima-, Energi- og Forsyningsministeriet",Miljøministeriet,41,130
+Erhvervsministeriet,"Klima-, Energi- og Forsyningsministeriet",39,178
+Erhvervsministeriet,Miljøministeriet,34,173
+"Ministeriet for Fødevarer, Landbrug og Fiskeri",Ministeriet for Natur og Dyrevelfærd,25,140
+"By-, Land- og Transportministeriet",Erhvervsministeriet,20,109
+Erhvervsministeriet,Sundheds- og Kirkeministeriet,20,88
+Miljøministeriet,"Ministeriet for Fødevarer, Landbrug og Fiskeri",19,110
+Beskæftigelses- og Ligestillingsministeriet,Erhvervsministeriet,19,66
+"By-, Land- og Transportministeriet",Miljøministeriet,18,39
+"By-, Land- og Transportministeriet","Klima-, Energi- og Forsyningsministeriet",17,87
+Erhvervsministeriet,"Forsknings-, Uddannelses- og Digitaliseringsministeriet",17,53
+Erhvervsministeriet,"Ministeriet for Fødevarer, Landbrug og Fiskeri",17,240
+"Klima-, Energi- og Forsyningsministeriet","Ministeriet for Fødevarer, Landbrug og Fiskeri",17,210
+Beskæftigelses- og Ligestillingsministeriet,"Klima-, Energi- og Forsyningsministeriet",16,75
+"Klima-, Energi- og Forsyningsministeriet",Sundheds- og Kirkeministeriet,15,48
+Erhvervsministeriet,Justitsministeriet,13,45
+Miljøministeriet,Sundheds- og Kirkeministeriet,12,31
+"Klima-, Energi- og Forsyningsministeriet",Ministeriet for Natur og Dyrevelfærd,12,64
+"Ministeriet for Fødevarer, Landbrug og Fiskeri",Sundheds- og Kirkeministeriet,12,62
+Erhvervsministeriet,Skatte- og Vækstministeriet,11,24
+Beskæftigelses- og Ligestillingsministeriet,Miljøministeriet,11,35
+"Klima-, Energi- og Forsyningsministeriet",Ministeriet for Samfundssikkerhed og Beredskab,10,33
+"Forsknings-, Uddannelses- og Digitaliseringsministeriet","Klima-, Energi- og Forsyningsministeriet",10,35
+"By-, Land- og Transportministeriet",Ministeriet for Samfundssikkerhed og Beredskab,9,23
+Miljøministeriet,Ministeriet for Natur og Dyrevelfærd,9,13
+"Forsknings-, Uddannelses- og Digitaliseringsministeriet",Miljøministeriet,9,25
+Justitsministeriet,Miljøministeriet,9,17
+Erhvervsministeriet,Ministeriet for Samfundssikkerhed og Beredskab,8,25
+Miljøministeriet,Ministeriet for Samfundssikkerhed og Beredskab,8,25
+"Klima-, Energi- og Forsyningsministeriet",Skatte- og Vækstministeriet,7,17
+Miljøministeriet,Skatte- og Vækstministeriet,7,21
+Beskæftigelses- og Ligestillingsministeriet,"Ministeriet for Fødevarer, Landbrug og Fiskeri",7,44
+"By-, Land- og Transportministeriet","Ministeriet for Fødevarer, Landbrug og Fiskeri",7,44
+"By-, Land- og Transportministeriet",Justitsministeriet,7,12
+Beskæftigelses- og Ligestillingsministeriet,"By-, Land- og Transportministeriet",6,11
+Justitsministeriet,"Klima-, Energi- og Forsyningsministeriet",6,13
+Erhvervsministeriet,Kulturministeriet,6,19
+"Klima-, Energi- og Forsyningsministeriet",Kulturministeriet,6,17
+"By-, Land- og Transportministeriet",Sundheds- og Kirkeministeriet,6,12
+"Forsknings-, Uddannelses- og Digitaliseringsministeriet","Ministeriet for Fødevarer, Landbrug og Fiskeri",6,26
+Beskæftigelses- og Ligestillingsministeriet,Sundheds- og Kirkeministeriet,5,13
+"By-, Land- og Transportministeriet",Ministeriet for Natur og Dyrevelfærd,5,14
+Erhvervsministeriet,Ministeriet for Natur og Dyrevelfærd,5,18
+Justitsministeriet,Sundheds- og Kirkeministeriet,5,14
+"By-, Land- og Transportministeriet","Forsknings-, Uddannelses- og Digitaliseringsministeriet",5,9
+Ministeriet for Natur og Dyrevelfærd,Sundheds- og Kirkeministeriet,5,15
+"Forsknings-, Uddannelses- og Digitaliseringsministeriet",Sundheds- og Kirkeministeriet,4,8
+Justitsministeriet,"Ministeriet for Fødevarer, Landbrug og Fiskeri",4,6
+"Forsknings-, Uddannelses- og Digitaliseringsministeriet",Ministeriet for Samfundssikkerhed og Beredskab,4,7
+Beskæftigelses- og Ligestillingsministeriet,Skatte- og Vækstministeriet,4,4
+Beskæftigelses- og Ligestillingsministeriet,"Forsknings-, Uddannelses- og Digitaliseringsministeriet",4,6
+Beskæftigelses- og Ligestillingsministeriet,Kulturministeriet,4,6
+Beskæftigelses- og Ligestillingsministeriet,Ministeriet for Samfundssikkerhed og Beredskab,3,4
+Beskæftigelses- og Ligestillingsministeriet,Forsvarsministeriet,3,4
+Beskæftigelses- og Ligestillingsministeriet,Justitsministeriet,3,3
+"Klima-, Energi- og Forsyningsministeriet",Social- og Boligministeriet,3,8
+Kulturministeriet,Sundheds- og Kirkeministeriet,3,3
+"Ministeriet for Fødevarer, Landbrug og Fiskeri",Social- og Boligministeriet,3,9
+"Ministeriet for Fødevarer, Landbrug og Fiskeri",Skatte- og Vækstministeriet,3,17
+"Forsknings-, Uddannelses- og Digitaliseringsministeriet",Justitsministeriet,3,3
+"Forsknings-, Uddannelses- og Digitaliseringsministeriet",Kulturministeriet,3,4
+Erhvervsministeriet,Udlændinge- og Integrationsministeriet,2,5
+Beskæftigelses- og Ligestillingsministeriet,Ministeriet for Natur og Dyrevelfærd,2,3
+Erhvervsministeriet,Finansministeriet,2,2
+Erhvervsministeriet,Social- og Boligministeriet,2,6
+Kulturministeriet,"Ministeriet for Fødevarer, Landbrug og Fiskeri",2,18
+Justitsministeriet,Ministeriet for Samfundssikkerhed og Beredskab,2,2
+Kulturministeriet,Miljøministeriet,2,2
+Justitsministeriet,Skatte- og Vækstministeriet,2,3
+"By-, Land- og Transportministeriet",Skatte- og Vækstministeriet,2,2
+Ministeriet for Samfundssikkerhed og Beredskab,Sundheds- og Kirkeministeriet,2,5
+Justitsministeriet,Udlændinge- og Integrationsministeriet,2,2
+"Forsknings-, Uddannelses- og Digitaliseringsministeriet",Skatte- og Vækstministeriet,2,4
+"Ministeriet for Fødevarer, Landbrug og Fiskeri",Ministeriet for Samfundssikkerhed og Beredskab,2,10
+Ministeriet for Samfundssikkerhed og Beredskab,Skatte- og Vækstministeriet,2,4
+Skatte- og Vækstministeriet,Social- og Boligministeriet,1,1
+"By-, Land- og Transportministeriet",Udlændinge- og Integrationsministeriet,1,4
+"Klima-, Energi- og Forsyningsministeriet",Udlændinge- og Integrationsministeriet,1,3
+Miljøministeriet,Udlændinge- og Integrationsministeriet,1,2
+Ministeriet for Natur og Dyrevelfærd,Ministeriet for Samfundssikkerhed og Beredskab,1,1
+Ministeriet for Natur og Dyrevelfærd,Udlændinge- og Integrationsministeriet,1,1
+Ministeriet for Samfundssikkerhed og Beredskab,Udlændinge- og Integrationsministeriet,1,1
+Erhvervsministeriet,Udenrigsministeriet,1,1
+"Ministeriet for Fødevarer, Landbrug og Fiskeri",Udenrigsministeriet,1,1
+Forsvarsministeriet,"Klima-, Energi- og Forsyningsministeriet",1,1
+Forsvarsministeriet,"Ministeriet for Fødevarer, Landbrug og Fiskeri",1,1
+Forsvarsministeriet,Sundheds- og Kirkeministeriet,1,6
+Kulturministeriet,Social- og Boligministeriet,1,1
+Social- og Boligministeriet,Sundheds- og Kirkeministeriet,1,1
+"Forsknings-, Uddannelses- og Digitaliseringsministeriet",Social- og Boligministeriet,1,1
+Ministeriet for Natur og Dyrevelfærd,Skatte- og Vækstministeriet,1,3
+Kulturministeriet,Skatte- og Vækstministeriet,1,1
+Børne- og Undervisningsministeriet,Erhvervsministeriet,1,1
+Børne- og Undervisningsministeriet,"Klima-, Energi- og Forsyningsministeriet",1,1
+Kulturministeriet,Ministeriet for Samfundssikkerhed og Beredskab,1,1
+Erhvervsministeriet,Forsvarsministeriet,1,2
+Miljøministeriet,Social- og Boligministeriet,1,1
+Social- og Boligministeriet,Udlændinge- og Integrationsministeriet,1,108
+Sundheds- og Kirkeministeriet,Udlændinge- og Integrationsministeriet,1,6
+"By-, Land- og Transportministeriet",Kulturministeriet,1,2

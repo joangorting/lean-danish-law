@@ -1,0 +1,782 @@
+{
+  "generated_utc": "2026-12-11T09:37:51Z",
+  "random_seed": 20261212,
+  "stratum_description": "DK instruments whose <DocumentTitle> or <Indledning> mentions grønl|færø|vagar|vágar",
+  "population_high_risk_dk": 176,
+  "sample_size": 25,
+  "samples": [
+    {
+      "sample_index": 1,
+      "accn": "A19722111730",
+      "shortName": "LOV nr 21117 af 11/10/1972",
+      "docType": "LOVH",
+      "assigned_jurisdiction": "DK",
+      "ruleId": "R0_HTML_GEOID_DK",
+      "classifier_evidence_snippet": "geografiskDaekningId=0; <DocumentTitle>Lov om Danmarks tiltrædelse af De europæiske Fællesskaber (Tiltrædelsesloven) Bilag 1 til loven: Akt vedrørende tiltrædelsesvilkårene og tilpasningerne af traktaterne (Tiltrædelses</DocumentTitle>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/A19722111730.xml",
+        "html_fallback_file": "data/html_fallback/A19722111730.json",
+        "geografiskDaekningId": 0,
+        "html_has_retsinfo_gl_fo_notice": false,
+        "html_preamble_excerpt": "Den fulde tekst Lov om Danmarks tiltrædelse af De europæiske Fællesskaber Bilag 1 til loven: Akt vedrørende tiltrædelsesvilkårene og tilpasningerne af traktaterne Protokoller til Tiltrædelsesakten Protokol nr. 4 om Grønland (* 1) (Tiltrædelsesloven) (Tiltrædelsesakten) Protokol nr. 4 om Grønland Artikel 1 Danmark er be",
+        "xml_DocumentType": "Lov",
+        "xml_DocumentTitle": "Lov om Danmarks tiltrædelse af De europæiske Fællesskaber (Tiltrædelsesloven) Bilag 1 til loven: Akt vedrørende tiltrædelsesvilkårene og tilpasningerne af traktaterne (Tiltrædelsesakten) Protokoller til Tiltrædelsesakten Protokol nr. 4 om Grønland (* 1)",
+        "xml_Ministry": "Udenrigsministeriet",
+        "xml_AdministrativeAuthority": "Udenrigsministeriet",
+        "xml_Subjects": [],
+        "xml_Concerns": [],
+        "xml_Indledning_excerpt": "",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 2,
+      "accn": "A20090047330",
+      "shortName": "LOV nr 473 af 12/06/2009",
+      "docType": "LOVH",
+      "assigned_jurisdiction": "DK",
+      "ruleId": "R0_DEFAULT_DK",
+      "classifier_evidence_snippet": "<DocumentTitle>Lov om Grønlands Selvstyre</DocumentTitle>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/A20090047330.xml",
+        "html_fallback_file": null,
+        "geografiskDaekningId": null,
+        "html_has_retsinfo_gl_fo_notice": false,
+        "html_preamble_excerpt": "",
+        "xml_DocumentType": "LOV H#LOKDOK01",
+        "xml_DocumentTitle": "Lov om Grønlands Selvstyre",
+        "xml_Ministry": "Statsministeriet",
+        "xml_AdministrativeAuthority": "",
+        "xml_Subjects": [],
+        "xml_Concerns": [],
+        "xml_Indledning_excerpt": "",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 3,
+      "accn": "A20120122730",
+      "shortName": "LOV nr 1227 af 18/12/2012",
+      "docType": "LOVH",
+      "assigned_jurisdiction": "DK",
+      "ruleId": "R0_DEFAULT_DK",
+      "classifier_evidence_snippet": "<DocumentTitle>Lov om indgåelse af tillægsaftaler til den dansk-grønlandske dobbeltbeskatningsaftale</DocumentTitle>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/A20120122730.xml",
+        "html_fallback_file": null,
+        "geografiskDaekningId": null,
+        "html_has_retsinfo_gl_fo_notice": false,
+        "html_preamble_excerpt": "",
+        "xml_DocumentType": "LOV H#LOKDOK01",
+        "xml_DocumentTitle": "Lov om indgåelse af tillægsaftaler til den dansk-grønlandske dobbeltbeskatningsaftale",
+        "xml_Ministry": "Skatte- og Vækstministeriet",
+        "xml_AdministrativeAuthority": "Skatteministeriet",
+        "xml_Subjects": [],
+        "xml_Concerns": [],
+        "xml_Indledning_excerpt": "",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 4,
+      "accn": "A20240164930",
+      "shortName": "LOV nr 1649 af 30/12/2024",
+      "docType": "LOVH",
+      "assigned_jurisdiction": "DK",
+      "ruleId": "R0_DEFAULT_DK",
+      "classifier_evidence_snippet": "<DocumentTitle>Lov om gennemførelse af tillægsaftaler til den dansk-grønlandske dobbeltbeskatningsaftale</DocumentTitle>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/A20240164930.xml",
+        "html_fallback_file": null,
+        "geografiskDaekningId": null,
+        "html_has_retsinfo_gl_fo_notice": false,
+        "html_preamble_excerpt": "",
+        "xml_DocumentType": "LOV H#LOKDOK 01",
+        "xml_DocumentTitle": "Lov om gennemførelse af tillægsaftaler til den dansk-grønlandske dobbeltbeskatningsaftale",
+        "xml_Ministry": "Skatte- og Vækstministeriet",
+        "xml_AdministrativeAuthority": "Skatteforvaltningen",
+        "xml_Subjects": [],
+        "xml_Concerns": [],
+        "xml_Indledning_excerpt": "",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 5,
+      "accn": "B19730042605",
+      "shortName": "BEK nr 426 af 02/07/1973",
+      "docType": "BEKH",
+      "assigned_jurisdiction": "DK",
+      "ruleId": "R0_HTML_GEOID_DK",
+      "classifier_evidence_snippet": "geografiskDaekningId=0; <DocumentTitle>Bekendtgørelse om ændringer i ministeriernes forretningsområder\\n(Sager vedrørende kriminalloven for Grønland)</DocumentTitle>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/B19730042605.xml",
+        "html_fallback_file": "data/html_fallback/B19730042605.json",
+        "geografiskDaekningId": 0,
+        "html_has_retsinfo_gl_fo_notice": false,
+        "html_preamble_excerpt": "Den fulde tekst Bekendtgørelse om ændringer i ministeriernes forretningsområder (Sager vedrørende kriminalloven for Grønland) På statsministeriets derom nedlagte forestilling har Hendes Majestæt Dronningen den 27. juni 1973 bestemt, at sager vedrørende kriminalloven for Grønland fra den 1. juli 1973 at regne overføres ",
+        "xml_DocumentType": "Bekendtgørelse",
+        "xml_DocumentTitle": "Bekendtgørelse om ændringer i ministeriernes forretningsområder\\n(Sager vedrørende kriminalloven for Grønland)",
+        "xml_Ministry": "Statsministeriet",
+        "xml_AdministrativeAuthority": "",
+        "xml_Subjects": [],
+        "xml_Concerns": [],
+        "xml_Indledning_excerpt": "",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 6,
+      "accn": "B20050004405",
+      "shortName": "BEK nr 44 af 05/01/2005",
+      "docType": "BEKH",
+      "assigned_jurisdiction": "DK",
+      "ruleId": "R0_HTML_GEOID_DK",
+      "classifier_evidence_snippet": "geografiskDaekningId=0; <DocumentTitle>Bekendtgørelse af tillægsaftale af 17. juni 2004 til den dansk-grønlandske dobbeltbeskatningsaftale</DocumentTitle>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/B20050004405.xml",
+        "html_fallback_file": "data/html_fallback/B20050004405.json",
+        "geografiskDaekningId": 0,
+        "html_has_retsinfo_gl_fo_notice": false,
+        "html_preamble_excerpt": "Oversigt (indholdsfortegnelse) Artikel 1 Artikel 2 Artikel 3 Den fulde tekst Bekendtgørelse af tillægsaftale af 17. juni 2004 til den dansk-grønlandske dobbeltbeskatningsaftale Den 17. juni 2004 blev der i København underskrevet en tillægsaftale til den dansk-grønlandske dobbeltbeskatningsaftale af 18. oktober 1979, jf",
+        "xml_DocumentType": "Bekendtgørelse",
+        "xml_DocumentTitle": "Bekendtgørelse af tillægsaftale af 17. juni 2004 til den dansk-grønlandske dobbeltbeskatningsaftale",
+        "xml_Ministry": "Skatte- og Vækstministeriet",
+        "xml_AdministrativeAuthority": "",
+        "xml_Subjects": [],
+        "xml_Concerns": [
+          {
+            "refId": "concerns_1",
+            "targetAccn": "A20040137730",
+            "refText": "Lov om indgåelse af tillægsaftale til den dansk-grønlandske dobbeltbeskatningsaftale"
+          }
+        ],
+        "xml_Indledning_excerpt": "",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 7,
+      "accn": "B20100094605",
+      "shortName": "BEK nr 946 af 17/06/2010",
+      "docType": "BEKH",
+      "assigned_jurisdiction": "DK",
+      "ruleId": "R0_DEFAULT_DK",
+      "classifier_evidence_snippet": "<DocumentTitle>Bekendtgørelse om ansættelse og bedømmelse af videnskabelige medarbejdere ved De Nationale Geologiske Undersøgelser for Danmark og Grønland</DocumentTitle>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/B20100094605.xml",
+        "html_fallback_file": null,
+        "geografiskDaekningId": null,
+        "html_has_retsinfo_gl_fo_notice": false,
+        "html_preamble_excerpt": "",
+        "xml_DocumentType": "BEK H#LOKDOK04",
+        "xml_DocumentTitle": "Bekendtgørelse om ansættelse og bedømmelse af videnskabelige medarbejdere ved De Nationale Geologiske Undersøgelser for Danmark og Grønland",
+        "xml_Ministry": "Klima-, Energi- og Forsyningsministeriet",
+        "xml_AdministrativeAuthority": "De Nationale Geologiske Undersøgelser for Danmark og Grønland (GEUS)",
+        "xml_Subjects": [],
+        "xml_Concerns": [
+          {
+            "refId": "concerns_1",
+            "targetAccn": "A20070053630",
+            "refText": "Lov om De Nationale Geologiske Undersøgelser for Danmark og Grønland"
+          }
+        ],
+        "xml_Indledning_excerpt": "I medfør af § 9 i lov nr. 536 af 6. juni 2007 om De Nationale Geologiske Undersøgelser for Danmark og Grønland fastsættes:",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 8,
+      "accn": "B20110032905",
+      "shortName": "BEK nr 329 af 11/04/2011",
+      "docType": "BEKH",
+      "assigned_jurisdiction": "DK",
+      "ruleId": "R0_DEFAULT_DK",
+      "classifier_evidence_snippet": "<DocumentTitle>Bekendtgørelse om teknisk forskrift om opfyldelse af kravene til flagstater</DocumentTitle>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/B20110032905.xml",
+        "html_fallback_file": null,
+        "geografiskDaekningId": null,
+        "html_has_retsinfo_gl_fo_notice": false,
+        "html_preamble_excerpt": "",
+        "xml_DocumentType": "BEK H#LOKDOK04",
+        "xml_DocumentTitle": "Bekendtgørelse om teknisk forskrift om opfyldelse af kravene til flagstater",
+        "xml_Ministry": "Erhvervsministeriet",
+        "xml_AdministrativeAuthority": "Søfartsstyrelsen",
+        "xml_Subjects": [],
+        "xml_Concerns": [
+          {
+            "refId": "concerns_1",
+            "targetAccn": "A20220022129",
+            "refText": "Bekendtgørelse af lov om sikkerhed til søs"
+          }
+        ],
+        "xml_Indledning_excerpt": "I medfør af § 3, stk. 1, § 16, stk. 2 og § 20, stk. 1, i lov om sikkerhed til søs, jf. lovbekendtgørelse nr. 654 af 15. juni 2010, og § 3, stk. 1, § 16, stk. 2 og § 20, stk. 1, i anordning nr. 882 af 25. august 2008 om ikrafttræden for Grønland af lov om sikkerhed til søs, fastsættes efter samråd med Grønlands Selvstyr",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 9,
+      "accn": "B20130018805",
+      "shortName": "BEK nr 188 af 26/02/2013",
+      "docType": "BEKH",
+      "assigned_jurisdiction": "DK",
+      "ruleId": "R0_DEFAULT_DK",
+      "classifier_evidence_snippet": "<DocumentTitle>Bekendtgørelse om betaling af social pension til personer visiteret til behandlingsophold i Danmark af grønlandske sociale myndigheder</DocumentTitle>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/B20130018805.xml",
+        "html_fallback_file": null,
+        "geografiskDaekningId": null,
+        "html_has_retsinfo_gl_fo_notice": false,
+        "html_preamble_excerpt": "",
+        "xml_DocumentType": "BEK H#LOKDOK04",
+        "xml_DocumentTitle": "Bekendtgørelse om betaling af social pension til personer visiteret til behandlingsophold i Danmark af grønlandske sociale myndigheder",
+        "xml_Ministry": "Beskæftigelses- og Ligestillingsministeriet",
+        "xml_AdministrativeAuthority": "",
+        "xml_Subjects": [],
+        "xml_Concerns": [
+          {
+            "refId": "concerns_1",
+            "targetAccn": "A20260089729",
+            "refText": "Bekendtgørelse af lov om højeste, mellemste, forhøjet almindelig og almindelig førtidspension m.v."
+          },
+          {
+            "refId": "concerns_2",
+            "targetAccn": "A20260097029",
+            "refText": "Bekendtgørelse af lov om social pension"
+          }
+        ],
+        "xml_Indledning_excerpt": "I medfør af § 54, stk. 1, i lov om social pension, jf. lovbekendtgørelse nr. 783 af 9. juli 2012, og § 52, stk. 1, i lov om højeste, mellemste, forhøjet almindelig og almindelig førtidspension m.v., jf. lovbekendtgørelse nr. 1006 af 19. august 2010, og efter aftale med Grønlands Selvstyre, fastsættes:",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 10,
+      "accn": "B20130114105",
+      "shortName": "BEK nr 1141 af 24/09/2013",
+      "docType": "BEKH",
+      "assigned_jurisdiction": "DK",
+      "ruleId": "R0_DEFAULT_DK",
+      "classifier_evidence_snippet": "<DocumentTitle>Bekendtgørelse om godkendelse af offshore containere og transportable enheder til håndtering på åbent hav</DocumentTitle>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/B20130114105.xml",
+        "html_fallback_file": null,
+        "geografiskDaekningId": null,
+        "html_has_retsinfo_gl_fo_notice": false,
+        "html_preamble_excerpt": "",
+        "xml_DocumentType": "BEK H#LOKDOK04",
+        "xml_DocumentTitle": "Bekendtgørelse om godkendelse af offshore containere og transportable enheder til håndtering på åbent hav",
+        "xml_Ministry": "Erhvervsministeriet",
+        "xml_AdministrativeAuthority": "Søfartsstyrelsen",
+        "xml_Subjects": [],
+        "xml_Concerns": [
+          {
+            "refId": "concerns_1",
+            "targetAccn": "A20220022129",
+            "refText": "Bekendtgørelse af lov om sikkerhed til søs"
+          }
+        ],
+        "xml_Indledning_excerpt": "I medfør af § 1, § 3, stk. 1, § 4, stk. 1 og 2, og § 28 i lov om sikkerhed til søs, jf. lovbekendtgørelse nr. 654 af 15. juni 2010, som sat i kraft ved anordning nr. 71 af 29. januar 2013 om ikrafttræden for Grønland af lov om sikkerhed til søs, og efter samråd med Grønlands Selvstyre fastsættes:",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 11,
+      "accn": "B20170169405",
+      "shortName": "BEK nr 1694 af 14/12/2017",
+      "docType": "BEKH",
+      "assigned_jurisdiction": "DK",
+      "ruleId": "R0_DEFAULT_DK",
+      "classifier_evidence_snippet": "<DocumentTitle>Bekendtgørelse om mobile offshoreenheder</DocumentTitle>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/B20170169405.xml",
+        "html_fallback_file": null,
+        "geografiskDaekningId": null,
+        "html_has_retsinfo_gl_fo_notice": false,
+        "html_preamble_excerpt": "",
+        "xml_DocumentType": "BEK H#LOKDOK04",
+        "xml_DocumentTitle": "Bekendtgørelse om mobile offshoreenheder",
+        "xml_Ministry": "Erhvervsministeriet",
+        "xml_AdministrativeAuthority": "Søfartsstyrelsen",
+        "xml_Subjects": [],
+        "xml_Concerns": [
+          {
+            "refId": "concerns_1",
+            "targetAccn": "A20220022129",
+            "refText": "Bekendtgørelse af lov om sikkerhed til søs"
+          }
+        ],
+        "xml_Indledning_excerpt": "I medfør af § 1, stk. 2, § 3, stk. 1, nr. 1-10, og § 32, stk. 8, i lov om sikkerhed til søs, jf. lovbekendtgørelse nr. 72 af 17. januar 2014, og § 1, stk. 2, § 3, nr. 1-10, og § 32, stk. 2, i lov om sikkerhed til søs, som sat i kraft for Grønland ved anordning nr. 71 af 29. januar 2013, fastsættes efter bemyndigelse:",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 12,
+      "accn": "B20180015805",
+      "shortName": "BEK nr 158 af 27/02/2018",
+      "docType": "BEKH",
+      "assigned_jurisdiction": "DK",
+      "ruleId": "R0_DEFAULT_DK",
+      "classifier_evidence_snippet": "<DocumentTitle>Bekendtgørelse om arbejde med stoffer og materialer på luftfartsområdet</DocumentTitle>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/B20180015805.xml",
+        "html_fallback_file": null,
+        "geografiskDaekningId": null,
+        "html_has_retsinfo_gl_fo_notice": false,
+        "html_preamble_excerpt": "",
+        "xml_DocumentType": "BEK H#LOKDOK04",
+        "xml_DocumentTitle": "Bekendtgørelse om arbejde med stoffer og materialer på luftfartsområdet",
+        "xml_Ministry": "By-, Land- og Transportministeriet",
+        "xml_AdministrativeAuthority": "Trafik-, Bygge- og Boligstyrelsen",
+        "xml_Subjects": [
+          "Arbejdsmiljø",
+          "Luftfartøj"
+        ],
+        "xml_Concerns": [
+          {
+            "refId": "concerns_1",
+            "targetAccn": "A20250057029",
+            "refText": "Bekendtgørelse af lov om luftfart"
+          }
+        ],
+        "xml_Indledning_excerpt": "I medfør af § 40 g, stk. 1 og 2, og § 149, stk. 10, i lov om luftfart, jf. lovbekendtgørelse nr. 1149 af 13. oktober 2017, og som sat i kraft for Færøerne ved kongelig anordning, jf. anordningsbekendtgørelse nr. 1373 af 4. december 2013, som ændret ved anordning nr. 996 af 25. august 2017, og som sat i kraft for Grønla",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 13,
+      "accn": "B20190151905",
+      "shortName": "BEK nr 1519 af 13/12/2019",
+      "docType": "BEKH",
+      "assigned_jurisdiction": "DK",
+      "ruleId": "R0_DEFAULT_DK",
+      "classifier_evidence_snippet": "<DocumentTitle>Bekendtgørelse om kost og drikkevand m.v. i handelsskibe</DocumentTitle>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/B20190151905.xml",
+        "html_fallback_file": null,
+        "geografiskDaekningId": null,
+        "html_has_retsinfo_gl_fo_notice": false,
+        "html_preamble_excerpt": "",
+        "xml_DocumentType": "BEK H#LOKDOK04",
+        "xml_DocumentTitle": "Bekendtgørelse om kost og drikkevand m.v. i handelsskibe",
+        "xml_Ministry": "Erhvervsministeriet",
+        "xml_AdministrativeAuthority": "Søfartsstyrelsen",
+        "xml_Subjects": [],
+        "xml_Concerns": [
+          {
+            "refId": "concerns_1",
+            "targetAccn": "A20220022129",
+            "refText": "Bekendtgørelse af lov om sikkerhed til søs"
+          },
+          {
+            "refId": "concerns_2",
+            "targetAccn": "A20240033529",
+            "refText": "Bekendtgørelse af lov om søfarendes ansættelsesforhold m.v."
+          }
+        ],
+        "xml_Indledning_excerpt": "I medfør af § 55, stk. 1, og § 70, stk. 1, i lov om søfarendes ansættelsesforhold m.v., jf. lovbekendtgørelse nr. 1662 af 17. december 2018, § 3, stk. 1, nr. 6, § 4, stk. 1, § 5, stk. 1, og § 32, stk. 9, i lov om sikkerhed til søs, jf. lovbekendtgørelse nr. 1629 af 17. december 2018, og § 3, stk. 1, nr. 6, § 4, stk. 1,",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 14,
+      "accn": "B20210146705",
+      "shortName": "BEK nr 1467 af 29/06/2021",
+      "docType": "BEKH",
+      "assigned_jurisdiction": "DK",
+      "ruleId": "R0_DEFAULT_DK",
+      "classifier_evidence_snippet": "<DocumentTitle>Bekendtgørelse om beskyttelse af søfarende og fiskere mod farerne ved at være udsat for biologiske agenser under arbejdet (Arbejdsmiljø i skibe)</DocumentTitle>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/B20210146705.xml",
+        "html_fallback_file": null,
+        "geografiskDaekningId": null,
+        "html_has_retsinfo_gl_fo_notice": false,
+        "html_preamble_excerpt": "",
+        "xml_DocumentType": "BEK H#LOKDOK04",
+        "xml_DocumentTitle": "Bekendtgørelse om beskyttelse af søfarende og fiskere mod farerne ved at være udsat for biologiske agenser under arbejdet (Arbejdsmiljø i skibe)",
+        "xml_Ministry": "Erhvervsministeriet",
+        "xml_AdministrativeAuthority": "Søfartsstyrelsen",
+        "xml_Subjects": [],
+        "xml_Concerns": [
+          {
+            "refId": "concerns_1",
+            "targetAccn": "A20220022129",
+            "refText": "Bekendtgørelse af lov om sikkerhed til søs"
+          }
+        ],
+        "xml_Indledning_excerpt": "I medfør af § 1, stk. 2 og 3, § 3, stk. 1, nr. 6 og 7, og § 32, stk. 9, i lov om sikkerhed til søs, jf. lovbekendtgørelse nr. 1629 af 17. december 2018, og § 1, stk. 2 og 3, § 3, stk. 1, nr. 6 og 7, og § 32, stk. 2, i anordning om ikrafttræden for Grønland af lov om sikkerhed til søs, jf. anordningsbekendtgørelse nr. 1",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 15,
+      "accn": "B20220959405",
+      "shortName": "BEK nr 9594 af 31/05/2022",
+      "docType": "BEKH",
+      "assigned_jurisdiction": "DK",
+      "ruleId": "R0_DEFAULT_DK",
+      "classifier_evidence_snippet": "<DocumentTitle>BL 3-4 Bestemmelser om vurdering og rapportering af baneoverfladetilstanden i henhold til det globale rapporteringsformat (GRF) på IMC-flyvepladser, der er åbne for offentligheden (1. udgave af 31. maj 2022)</DocumentTitle>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/B20220959405.xml",
+        "html_fallback_file": null,
+        "geografiskDaekningId": null,
+        "html_has_retsinfo_gl_fo_notice": false,
+        "html_preamble_excerpt": "",
+        "xml_DocumentType": "BEK H#LOKDOK04",
+        "xml_DocumentTitle": "BL 3-4 Bestemmelser om vurdering og rapportering af baneoverfladetilstanden i henhold til det globale rapporteringsformat (GRF) på IMC-flyvepladser, der er åbne for offentligheden (1. udgave af 31. maj 2022)",
+        "xml_Ministry": "By-, Land- og Transportministeriet",
+        "xml_AdministrativeAuthority": "",
+        "xml_Subjects": [],
+        "xml_Concerns": [
+          {
+            "refId": "concerns_1",
+            "targetAccn": "A20250057029",
+            "refText": "Bekendtgørelse af lov om luftfart"
+          }
+        ],
+        "xml_Indledning_excerpt": "I medfør af § 52, stk. 2, § 149, stk. 10, og § 153 a, stk. 1, i lov om luftfart, jf. lovbekendtgørelse nr. 1149 af 13. oktober 2017, som ændret ved lov nr. 2073 af 21. december 2020, og som sat i kraft for Færøerne ved kongelig anordning, jf. anordningsbekendtgørelse nr. 1373 af 4. december 2013 og kongelig anordning n",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 16,
+      "accn": "B20221039605",
+      "shortName": "BEK nr 10396 af 16/12/2022",
+      "docType": "BEKH",
+      "assigned_jurisdiction": "DK",
+      "ruleId": "R0_DEFAULT_DK",
+      "classifier_evidence_snippet": "<DocumentTitle>BL 7-21 Bestemmelser om etablering af lufttrafiktjeneste (Udgave 6, 16. december 2022)</DocumentTitle>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/B20221039605.xml",
+        "html_fallback_file": null,
+        "geografiskDaekningId": null,
+        "html_has_retsinfo_gl_fo_notice": false,
+        "html_preamble_excerpt": "",
+        "xml_DocumentType": "BEK H#LOKDOK04",
+        "xml_DocumentTitle": "BL 7-21 Bestemmelser om etablering af lufttrafiktjeneste (Udgave 6, 16. december 2022)",
+        "xml_Ministry": "By-, Land- og Transportministeriet",
+        "xml_AdministrativeAuthority": "",
+        "xml_Subjects": [
+          "Lufttrafiktjeneste"
+        ],
+        "xml_Concerns": [
+          {
+            "refId": "concerns_1",
+            "targetAccn": "A20250057029",
+            "refText": "Bekendtgørelse af lov om luftfart"
+          }
+        ],
+        "xml_Indledning_excerpt": "I medfør af § 54 og § 149, stk. 10, i lov om luftfart, jf. lovbekendtgørelse nr. 1149 af 13. oktober 2017, som ændret ved lov nr. 2073 af 21. december 2020, og som sat i kraft for Færøerne ved kongelig anordning, jf. anordningsbekendtgørelse nr. 1373 af 4. december 2013, som senest ændret ved anordning nr. 723 af 24. m",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 17,
+      "accn": "B20230091605",
+      "shortName": "BEK nr 916 af 23/06/2023",
+      "docType": "BEKH",
+      "assigned_jurisdiction": "DK",
+      "ruleId": "R0_DEFAULT_DK",
+      "classifier_evidence_snippet": "<DocumentTitle>Bekendtgørelse om fravigelse af kvalifikationskrav og besætningsregler efter lov om skibes besætning</DocumentTitle>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/B20230091605.xml",
+        "html_fallback_file": null,
+        "geografiskDaekningId": null,
+        "html_has_retsinfo_gl_fo_notice": false,
+        "html_preamble_excerpt": "",
+        "xml_DocumentType": "BEK H#LOKDOK04",
+        "xml_DocumentTitle": "Bekendtgørelse om fravigelse af kvalifikationskrav og besætningsregler efter lov om skibes besætning",
+        "xml_Ministry": "Erhvervsministeriet",
+        "xml_AdministrativeAuthority": "Søfartsstyrelsen",
+        "xml_Subjects": [],
+        "xml_Concerns": [
+          {
+            "refId": "concerns_1",
+            "targetAccn": "A20250100129",
+            "refText": "Bekendtgørelse af lov om skibes besætning"
+          }
+        ],
+        "xml_Indledning_excerpt": "I medfør af § 18, stk. 2, nr. 2, litra a-d, i lov om skibes besætning, jf. lovbekendtgørelse nr. 74 af 17. januar 2014, og § 18, stk. 2, nr. 2, litra a-d, i anordning nr. 608 af 25. juni 2001 om ikrafttræden for Grønland af lov om skibes besætning, fastsættes:",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 18,
+      "accn": "B20240076505",
+      "shortName": "BEK nr 765 af 20/06/2024",
+      "docType": "BEKH",
+      "assigned_jurisdiction": "DK",
+      "ruleId": "R0_DEFAULT_DK",
+      "classifier_evidence_snippet": "<DocumentTitle>Bekendtgørelse om sikkerhed ved sejlads med fritidsfartøjer samt sikkerhedskrav til fritidsfartøjer over 24 meter i længde</DocumentTitle>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/B20240076505.xml",
+        "html_fallback_file": null,
+        "geografiskDaekningId": null,
+        "html_has_retsinfo_gl_fo_notice": false,
+        "html_preamble_excerpt": "",
+        "xml_DocumentType": "BEK H#LOKDOK04",
+        "xml_DocumentTitle": "Bekendtgørelse om sikkerhed ved sejlads med fritidsfartøjer samt sikkerhedskrav til fritidsfartøjer over 24 meter i længde",
+        "xml_Ministry": "Erhvervsministeriet",
+        "xml_AdministrativeAuthority": "Søfartsstyrelsen",
+        "xml_Subjects": [],
+        "xml_Concerns": [
+          {
+            "refId": "concerns_1",
+            "targetAccn": "A20220022129",
+            "refText": "Bekendtgørelse af lov om sikkerhed til søs"
+          }
+        ],
+        "xml_Indledning_excerpt": "I medfør af § 1, stk. 2, § 3, stk. 1, § 4, stk. 1, og § 32, stk. stk. 10, i lov om sikkerhed til søs, jf. lovbekendtgørelse nr. 221 af 11. februar 2022, som ændret ved lov nr. 1773 af 28. december 2023, og § 1, stk. 2, § 3, stk. 1, § 4, stk. 1, og § 32, stk. 2, i anordning om ikrafttræden for Grønland af lov om sikkerh",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 19,
+      "accn": "B20240094105",
+      "shortName": "BEK nr 941 af 26/07/2024",
+      "docType": "BEKH",
+      "assigned_jurisdiction": "DK",
+      "ruleId": "R0_DEFAULT_DK",
+      "classifier_evidence_snippet": "<DocumentTitle>Bekendtgørelse om tilskud til retshjælp på grønlandsk til grønlændere i Danmark</DocumentTitle>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/B20240094105.xml",
+        "html_fallback_file": null,
+        "geografiskDaekningId": null,
+        "html_has_retsinfo_gl_fo_notice": false,
+        "html_preamble_excerpt": "",
+        "xml_DocumentType": "BEK H#LOKDOK04",
+        "xml_DocumentTitle": "Bekendtgørelse om tilskud til retshjælp på grønlandsk til grønlændere i Danmark",
+        "xml_Ministry": "Justitsministeriet",
+        "xml_AdministrativeAuthority": "",
+        "xml_Subjects": [],
+        "xml_Concerns": [
+          {
+            "refId": "concerns_1",
+            "targetAccn": "A20251024916",
+            "refText": "Tekstanmærkninger til finansloven for finansåret 2026"
+          }
+        ],
+        "xml_Indledning_excerpt": "I medfør af tekstanmærkning nr. 127 ad 11.11.06 til § 11 på finansloven for finansåret 2024 fastsættes:",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 20,
+      "accn": "B20250086205",
+      "shortName": "BEK nr 862 af 19/06/2025",
+      "docType": "BEKH",
+      "assigned_jurisdiction": "DK",
+      "ruleId": "R0_DEFAULT_DK",
+      "classifier_evidence_snippet": "<DocumentTitle>Bekendtgørelse om døgnophold i tilbud i Danmark og Grønland</DocumentTitle>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/B20250086205.xml",
+        "html_fallback_file": null,
+        "geografiskDaekningId": null,
+        "html_has_retsinfo_gl_fo_notice": false,
+        "html_preamble_excerpt": "",
+        "xml_DocumentType": "BEK H#LOKDOK04",
+        "xml_DocumentTitle": "Bekendtgørelse om døgnophold i tilbud i Danmark og Grønland",
+        "xml_Ministry": "Social- og Boligministeriet",
+        "xml_AdministrativeAuthority": "",
+        "xml_Subjects": [],
+        "xml_Concerns": [
+          {
+            "refId": "concerns_1",
+            "targetAccn": "A20240165130",
+            "refText": "Ældrelov"
+          },
+          {
+            "refId": "concerns_2",
+            "targetAccn": "A20260064129",
+            "refText": "Bekendtgørelse af lov om social service"
+          },
+          {
+            "refId": "concerns_3",
+            "targetAccn": "A20260064229",
+            "refText": "Bekendtgørelse af barnets lov"
+          },
+          {
+            "refId": "concerns_4",
+            "targetAccn": "A20260068029",
+            "refText": "Bekendtgørelse af lov om retssikkerhed og administration på det sociale område"
+          }
+        ],
+        "xml_Indledning_excerpt": "I medfør af § 196, stk. 2, i lov om social service, jf. lovbekendtgørelse nr. 155 af 11. februar 2025, § 214, stk. 3, i barnets lov, jf. lovbekendtgørelse nr. 282 af 17. marts 2025, § 90, stk. 2, i lov om retssikkerhed og administration på det sociale område, jf. lovbekendtgørelse nr. 354 af 2. april 2025, som ændret v",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 21,
+      "accn": "B20250148305",
+      "shortName": "BEK nr 1483 af 03/12/2025",
+      "docType": "BEKH",
+      "assigned_jurisdiction": "DK",
+      "ruleId": "R0_DEFAULT_DK",
+      "classifier_evidence_snippet": "<DocumentTitle>Bekendtgørelse om fortegnelse over erhvervssygdomme anmeldt fra 1. januar 2005</DocumentTitle>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/B20250148305.xml",
+        "html_fallback_file": null,
+        "geografiskDaekningId": null,
+        "html_has_retsinfo_gl_fo_notice": false,
+        "html_preamble_excerpt": "",
+        "xml_DocumentType": "BEK H#LOKDOK04",
+        "xml_DocumentTitle": "Bekendtgørelse om fortegnelse over erhvervssygdomme anmeldt fra 1. januar 2005",
+        "xml_Ministry": "Beskæftigelses- og Ligestillingsministeriet",
+        "xml_AdministrativeAuthority": "Arbejdstilsynet",
+        "xml_Subjects": [
+          "arbejdsskade",
+          "Arbejdsmiljø",
+          "Erhvervssygdomme",
+          "Fortegnelse"
+        ],
+        "xml_Concerns": [
+          {
+            "refId": "concerns_1",
+            "targetAccn": "A20260064429",
+            "refText": "Bekendtgørelse af lov om arbejdsskadesikring i Grønland"
+          },
+          {
+            "refId": "concerns_2",
+            "targetAccn": "A20260066729",
+            "refText": "Bekendtgørelse af lov om arbejdsskadesikring"
+          }
+        ],
+        "xml_Indledning_excerpt": "I medfør af § 7, stk. 1, nr. 1, i lov om arbejdsskadesikring, jf. lovbekendtgørelse nr. 1279 af 4. november 2025, og § 7, stk. 1, nr. 1, i lov om arbejdsskadesikring i Grønland, jf. lovbekendtgørelse nr. 75 af 16. januar 2017, og efter indstilling fra Erhvervssygdomsudvalget, fastsættes:",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 22,
+      "accn": "B20251003105",
+      "shortName": "BEK nr 10031 af 22/10/2025",
+      "docType": "BEKH",
+      "assigned_jurisdiction": "DK",
+      "ruleId": "R0_DEFAULT_DK",
+      "classifier_evidence_snippet": "<DocumentTitle>BL 7-23 Bestemmelser om automatisk rekordering af kommunikation og data (Udgave 3, 22. oktober 2025)</DocumentTitle>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/B20251003105.xml",
+        "html_fallback_file": null,
+        "geografiskDaekningId": null,
+        "html_has_retsinfo_gl_fo_notice": false,
+        "html_preamble_excerpt": "",
+        "xml_DocumentType": "BEK H#LOKDOK04",
+        "xml_DocumentTitle": "BL 7-23 Bestemmelser om automatisk rekordering af kommunikation og data (Udgave 3, 22. oktober 2025)",
+        "xml_Ministry": "By-, Land- og Transportministeriet",
+        "xml_AdministrativeAuthority": "Trafikstyrelsen",
+        "xml_Subjects": [
+          "Luftfart",
+          "Rekordering"
+        ],
+        "xml_Concerns": [
+          {
+            "refId": "concerns_1",
+            "targetAccn": "B20240014103",
+            "refText": "Bekendtgørelse af anordning om ikrafttræden for Færøerne af lov om luftfart"
+          },
+          {
+            "refId": "concerns_2",
+            "targetAccn": "A20250057029",
+            "refText": "Bekendtgørelse af lov om luftfart"
+          },
+          {
+            "refId": "concerns_3",
+            "targetAccn": "A20250064229",
+            "refText": "Bekendtgørelse for Grønland af lov om luftfart"
+          }
+        ],
+        "xml_Indledning_excerpt": "I medfør af § 52, stk. 2, § 54 og § 149, stk. 10, i lov om luftfart, jf. lovbekendtgørelse nr. 570 af 19. maj 2025, og § 52, stk. 2, § 54 og § 149, stk. 10, i anordning om ikrafttræden for Færøerne af lov om luftfart, jf. anordningsbekendtgørelse nr. 141 af 6. februar 2024, og for Grønland § 52, stk. 2, § 54 og § 149, ",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 23,
+      "accn": "B20260002605",
+      "shortName": "BEK nr 26 af 09/01/2026",
+      "docType": "BEKH",
+      "assigned_jurisdiction": "DK",
+      "ruleId": "R0_DEFAULT_DK",
+      "classifier_evidence_snippet": "<DocumentTitle>Bekendtgørelse om arbejdsløshedsforsikring ved arbejde m.v. inden for EØS, Færøerne og i det øvrige udland</DocumentTitle>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/B20260002605.xml",
+        "html_fallback_file": null,
+        "geografiskDaekningId": null,
+        "html_has_retsinfo_gl_fo_notice": false,
+        "html_preamble_excerpt": "",
+        "xml_DocumentType": "BEK H#LOKDOK04",
+        "xml_DocumentTitle": "Bekendtgørelse om arbejdsløshedsforsikring ved arbejde m.v. inden for EØS, Færøerne og i det øvrige udland",
+        "xml_Ministry": "Beskæftigelses- og Ligestillingsministeriet",
+        "xml_AdministrativeAuthority": "Styrelsen for Arbejdsmarked og Rekruttering",
+        "xml_Subjects": [],
+        "xml_Concerns": [
+          {
+            "refId": "concerns_1",
+            "targetAccn": "A20260080829",
+            "refText": "Bekendtgørelse af lov om arbejdsløshedsforsikring m.v."
+          }
+        ],
+        "xml_Indledning_excerpt": "I medfør af § 41, stk. 7, § 53, stk. 19, og § 95 i lov om arbejdsløshedsforsikring m.v., jf. lovbekendtgørelse nr. 1077 af 28. august 2025, fastsættes efter bemyndigelse:",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 24,
+      "accn": "B20260078905",
+      "shortName": "BEK nr 789 af 11/09/2026",
+      "docType": "BEKH",
+      "assigned_jurisdiction": "DK",
+      "ruleId": "R0_DEFAULT_DK",
+      "classifier_evidence_snippet": "<DocumentTitle>Bekendtgørelse om ansøgningspuljen til civilsamfundsindsatser målrettet ældre herboende grønlændere</DocumentTitle>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/B20260078905.xml",
+        "html_fallback_file": null,
+        "geografiskDaekningId": null,
+        "html_has_retsinfo_gl_fo_notice": false,
+        "html_preamble_excerpt": "",
+        "xml_DocumentType": "BEK H#LOKDOK04",
+        "xml_DocumentTitle": "Bekendtgørelse om ansøgningspuljen til civilsamfundsindsatser målrettet ældre herboende grønlændere",
+        "xml_Ministry": "Socialministeriet",
+        "xml_AdministrativeAuthority": "Social- og Boligstyrelsen",
+        "xml_Subjects": [],
+        "xml_Concerns": [
+          {
+            "refId": "concerns_1",
+            "targetAccn": "A20251024916",
+            "refText": "Tekstanmærkninger til finansloven for finansåret 2026"
+          }
+        ],
+        "xml_Indledning_excerpt": "I medfør af tekstanmærkning nr. 100, stk. 1, ad 18.21.84. til § 18 på finansloven for finansåret 2026 fastsættes efter bemyndigelse i henhold til § 2, nr. 1 og 2, i bekendtgørelse nr. 510 af 16. maj 2023 om delegation af ældreministerens beføjelser i lov om udlodning af overskud fra lotteri og visse beføjelser i finans",
+        "operative_territorial_exclusion_clause": ""
+      }
+    },
+    {
+      "sample_index": 25,
+      "accn": "B20260097105",
+      "shortName": "BEK nr 971 af 28/10/2026",
+      "docType": "BEKH",
+      "assigned_jurisdiction": "DK",
+      "ruleId": "R0_DEFAULT_DK",
+      "classifier_evidence_snippet": "<DocumentTitle>Bekendtgørelse om certifikater til bekræftelse af forsikring eller anden garanti til dækning af det civilretlige ansvar for forureningsskader forårsaget af bunkersolie fra skibe</DocumentTitle>",
+      "raw_xml_verification": {
+        "xml_file": "data/xml_cache/B20260097105.xml",
+        "html_fallback_file": null,
+        "geografiskDaekningId": null,
+        "html_has_retsinfo_gl_fo_notice": false,
+        "html_preamble_excerpt": "",
+        "xml_DocumentType": "BEK H#LOKDOK04",
+        "xml_DocumentTitle": "Bekendtgørelse om certifikater til bekræftelse af forsikring eller anden garanti til dækning af det civilretlige ansvar for forureningsskader forårsaget af bunkersolie fra skibe",
+        "xml_Ministry": "Erhvervsministeriet",
+        "xml_AdministrativeAuthority": "Søfartsstyrelsen",
+        "xml_Subjects": [],
+        "xml_Concerns": [
+          {
+            "refId": "concerns_1",
+            "targetAccn": "A20250077629",
+            "refText": "Bekendtgørelse af søloven"
+          }
+        ],
+        "xml_Indledning_excerpt": "I medfør af § 186, stk. 4, 5 og 7, § 229 a, stk. 3, og § 514 a i søloven, jf. lovbekendtgørelse nr. 776 af 18. juni 2025, og § 186, stk. 4, 5 og 7, § 229 a, stk. 3, og § 514 a i søloven, som sat i kraft for Grønland ved anordning om ikrafttræden for Grønland af søloven, jf. anordningsbekendtgørelse nr. 827 af 15. augus",
+        "operative_territorial_exclusion_clause": ""
+      }
+    }
+  ]
+}

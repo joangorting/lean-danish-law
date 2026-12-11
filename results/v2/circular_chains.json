@@ -1,0 +1,3655 @@
+{
+  "generated_utc": "2026-12-11T00:02:30Z",
+  "summary": {
+    "L2_raw_nontrivial_sccs": 14,
+    "L2_raw_largest_scc_size": 282,
+    "L2_cleaned_nontrivial_sccs": 14,
+    "L2_cleaned_largest_scc_size": 280,
+    "L2_raw_mutual_2_cycles": 402,
+    "L2_cleaned_mutual_2_cycles": 401,
+    "L1_concerns_nontrivial_sccs": 0,
+    "L1_all_nontrivial_sccs": 5,
+    "raw_xml_verified_genuine_L2_cycles": 12,
+    "raw_xml_verified_L2_cycles_all_para_semantics_active": 11,
+    "raw_xml_verified_L2_cycles_with_stale_para_drift": 1,
+    "raw_xml_verified_L1_meta_cycles": 1,
+    "excluded_parser_artifact_cycles_documented": 1,
+    "cleaned_parser_misattribution_edges_documented": 2
+  },
+  "raw_xml_verified_top_cycles": [
+    {
+      "id": "CYCLE-01",
+      "title": "4-Statute Ecclesiastical Governance Cycle (Folkekirken)",
+      "layer": "L2_extRefs",
+      "category": "isolated_statute_scc_size_4",
+      "raw_xml_verified": true,
+      "document_level_cycle_genuine": true,
+      "all_verified_targets_active": true,
+      "paragraph_semantics_all_active": true,
+      "semantic_drift_caveats": [],
+      "note": "Self-contained 4-statute SCC outside the giant core: church finances, church buildings/cemeteries, parish councils (shared articulation hub A20260067529), and parish council elections mutually reference each other's statutory organs and funding.",
+      "edges": [
+        {
+          "src_accn": "A20230042429",
+          "src_docType": "LBKH",
+          "src_shortName": "LBK nr 424 af 19/04/2023",
+          "src_title": "Bekendtgørelse af lov om folkekirkens økonomi",
+          "dst_accn": "A20160115629",
+          "dst_docType": "LBKH",
+          "dst_shortName": "LBK nr 1156 af 01/09/2016",
+          "dst_title": "Bekendtgørelse af lov om folkekirkens kirkebygninger og kirkegårde",
+          "total_citations_on_edge": 6,
+          "raw_citations_on_edge": 6,
+          "excluded_parser_misattributions": 0,
+          "verified_site": "§ 11, stk. 2",
+          "target_para": "8",
+          "target_stk": 2,
+          "target_para_status": "active",
+          "raw_xml_verbatim_quote": "...r vedrører lokale kirkelige aktiviteter, herunder: 1) Forsikrings- og skadesudgifter. 2) Udgifter til de særlige sagkyndige, der er nævnt i lov om folkekirkens kirkebygninger og kirkegårde § 8, stk. 2. 3) Udgifter til det særlige syn, der er nævnt i lov om folkekirkens kirkebygninger og kirkegårde § 33. 4) Udgifter til den sagkyndige medvirken samt registrering og afregistrerin..."
+        },
+        {
+          "src_accn": "A20160115629",
+          "src_docType": "LBKH",
+          "src_shortName": "LBK nr 1156 af 01/09/2016",
+          "src_title": "Bekendtgørelse af lov om folkekirkens kirkebygninger og kirkegårde",
+          "dst_accn": "A20260067529",
+          "dst_docType": "LBKH",
+          "dst_shortName": "LBK nr 675 af 13/07/2026",
+          "dst_title": "Bekendtgørelse af lov om menighedsråd",
+          "total_citations_on_edge": 1,
+          "raw_citations_on_edge": 1,
+          "excluded_parser_misattributions": 0,
+          "verified_site": "§ 42",
+          "target_para": "17",
+          "target_stk": 0,
+          "target_para_status": "active",
+          "raw_xml_verbatim_quote": "Det udvalg, der er nævnt i § 17 i lov om menighedsråd, skal være til stede ved syn over kirken og kirkegården, jf. § 24, § 26 og § 33."
+        },
+        {
+          "src_accn": "A20260067529",
+          "src_docType": "LBKH",
+          "src_shortName": "LBK nr 675 af 13/07/2026",
+          "src_title": "Bekendtgørelse af lov om menighedsråd",
+          "dst_accn": "A20200001229",
+          "dst_docType": "LBKH",
+          "dst_shortName": "LBK nr 12 af 08/01/2020",
+          "dst_title": "Bekendtgørelse af lov om valg til menighedsråd",
+          "total_citations_on_edge": 2,
+          "raw_citations_on_edge": 2,
+          "excluded_parser_misattributions": 0,
+          "verified_site": "§ 6, stk. 2",
+          "target_para": "3",
+          "target_stk": 0,
+          "target_para_status": "active",
+          "raw_xml_verbatim_quote": "Stk. 2. Spørgsmålet, om en kandidat har mistet sin valgbarhed på grund af straf, jf. § 3 i lov om valg til menighedsråd, afgøres på dette møde."
+        },
+        {
+          "src_accn": "A20200001229",
+          "src_docType": "LBKH",
+          "src_shortName": "LBK nr 12 af 08/01/2020",
+          "src_title": "Bekendtgørelse af lov om valg til menighedsråd",
+          "dst_accn": "A20260067529",
+          "dst_docType": "LBKH",
+          "dst_shortName": "LBK nr 675 af 13/07/2026",
+          "dst_title": "Bekendtgørelse af lov om menighedsråd",
+          "total_citations_on_edge": 2,
+          "raw_citations_on_edge": 2,
+          "excluded_parser_misattributions": 0,
+          "verified_site": "§ 3, stk. 8",
+          "target_para": "6",
+          "target_stk": 0,
+          "target_para_status": "active",
+          "raw_xml_verbatim_quote": "Stk. 8. Indsigelse mod en valgt kandidats valgbarhed på grund af straf skal fremsættes på menighedsrådets konstituerende møde, jf. lov om menighedsråd § 6."
+        },
+        {
+          "src_accn": "A20260067529",
+          "src_docType": "LBKH",
+          "src_shortName": "LBK nr 675 af 13/07/2026",
+          "src_title": "Bekendtgørelse af lov om menighedsråd",
+          "dst_accn": "A20230042429",
+          "dst_docType": "LBKH",
+          "dst_shortName": "LBK nr 424 af 19/04/2023",
+          "dst_title": "Bekendtgørelse af lov om folkekirkens økonomi",
+          "total_citations_on_edge": 8,
+          "raw_citations_on_edge": 8,
+          "excluded_parser_misattributions": 0,
+          "verified_site": "§ 42 a, stk. 1",
+          "target_para": "2",
+          "target_stk": 0,
+          "target_para_status": "active",
+          "raw_xml_verbatim_quote": "To eller flere menighedsråd kan indgå aftale om samarbejde om løsning af de opgaver, der finansieres af kirkekassen i medfør af § 2 i lov om folkekirkens økonomi. Samarbejderne kan oprettes som selvstændige juridiske enheder, hvis de opfylder betingelserne i § 1, stk. 2, i lov om folkekirkens økonomi. Selvstændige juridiske enheder kan ikke benytte en fællesbestyrelse, jf..."
+        }
+      ],
+      "topology_notation": "A20230042429 -> A20160115629 -> A20260067529 -> A20230042429 (3-cycle) plus A20260067529 <-> A20200001229 (2-cycle); A20260067529 is the shared articulation hub (no direct A20200001229 -> A20230042429 edge)"
+    },
+    {
+      "id": "CYCLE-02",
+      "title": "Cross-Tier 4-Instrument Danish Welfare Life-Cycle Loop (Adoption -> Child -> Elder Care -> Pension -> Adoption)",
+      "layer": "L2_extRefs",
+      "category": "cross_tier_statute_order_loop",
+      "raw_xml_verified": true,
+      "document_level_cycle_genuine": true,
+      "all_verified_targets_active": true,
+      "paragraph_semantics_all_active": true,
+      "semantic_drift_caveats": [
+        "Minor statutory drafting nuance: A20260097029 § 26 m, stk. 1 cites § 1, nr. 2-6, 8 og 12 of B20240175505; in B20240175505 § 1, nr. 8 actually defines 'Afgiverland eller oprindelsesland' rather than an adoption category."
+      ],
+      "note": "Genuine cross-tier loop spanning executive order and three major welfare statutes: Lov om social pension § 26 m, stk. 1 directly cites specific numbered definitions (§ 1, nr. 2-6, 8 og 12) in Bekendtgørelse om adoption (B20240175505).",
+      "edges": [
+        {
+          "src_accn": "B20240175505",
+          "src_docType": "BEKH",
+          "src_shortName": "BEK nr 1755 af 30/12/2024",
+          "src_title": "Adoptionsbekendtgørelsen",
+          "dst_accn": "A20260064229",
+          "dst_docType": "LBKH",
+          "dst_shortName": "LBK nr 642 af 01/07/2026",
+          "dst_title": "Bekendtgørelse af barnets lov",
+          "total_citations_on_edge": 2,
+          "raw_citations_on_edge": 2,
+          "excluded_parser_misattributions": 0,
+          "verified_site": "§ 1",
+          "target_para": "58",
+          "target_stk": 0,
+          "target_para_status": "active",
+          "raw_xml_verbatim_quote": "...barn, hvor ansøgeren har en sådan tilknytning til barnet, at ansøgeren vil kunne godkendes som netværksplejefamilie for barnet efter § 58 i barnets lov, dog uden krav om gennemførelse af grundkursus i at være plejefamilie. 4) Fremmedadoption: En adoption, hvor ansøgeren adopterer et barn under 18 år, og hvor det er en betingelse for adoptionen, at ansøgeren godkendes som adopta..."
+        },
+        {
+          "src_accn": "A20260064229",
+          "src_docType": "LBKH",
+          "src_shortName": "LBK nr 642 af 01/07/2026",
+          "src_title": "Bekendtgørelse af barnets lov",
+          "dst_accn": "A20240165130",
+          "dst_docType": "LOVH",
+          "dst_shortName": "LOV nr 1651 af 30/12/2024",
+          "dst_title": "Ældreloven",
+          "total_citations_on_edge": 2,
+          "raw_citations_on_edge": 2,
+          "excluded_parser_misattributions": 0,
+          "verified_site": "§ 80, stk. 3",
+          "target_para": "23",
+          "target_stk": 0,
+          "target_para_status": "active",
+          "raw_xml_verbatim_quote": "...ettelægges i sammenhæng med de øvrige tilbud og indsatser efter denne lov, lov om social service, jf. § 90, stk. 1, i denne lov, §§ 23-26 i ældreloven eller anden relevant lovgivning."
+        },
+        {
+          "src_accn": "A20240165130",
+          "src_docType": "LOVH",
+          "src_shortName": "LOV nr 1651 af 30/12/2024",
+          "src_title": "Ældreloven",
+          "dst_accn": "A20260097029",
+          "dst_docType": "LBKH",
+          "dst_shortName": "LBK nr 970 af 06/11/2026",
+          "dst_title": "Pensionsloven",
+          "total_citations_on_edge": 1,
+          "raw_citations_on_edge": 1,
+          "excluded_parser_misattributions": 0,
+          "verified_site": "§ 2, stk. 1",
+          "target_para": "1 a",
+          "target_stk": 0,
+          "target_para_status": "active",
+          "raw_xml_verbatim_quote": "Loven finder anvendelse for personer, som opholder sig lovligt her i landet, og som har nået folkepensionsalderen, jf. § 1 a i lov om social pension, og har behov for pleje og omsorg til varetagelsen af den daglige livsførelse på grund af nedsat funktionsevne, der er opstået i forbindelse med personens aldring, jf. dog stk. 2 og 4 og §§ 4, 6, 8, 16, 23-26, 34-37 og..."
+        },
+        {
+          "src_accn": "A20260097029",
+          "src_docType": "LBKH",
+          "src_shortName": "LBK nr 970 af 06/11/2026",
+          "src_title": "Pensionsloven",
+          "dst_accn": "B20240175505",
+          "dst_docType": "BEKH",
+          "dst_shortName": "BEK nr 1755 af 30/12/2024",
+          "dst_title": "Adoptionsbekendtgørelsen",
+          "total_citations_on_edge": 1,
+          "raw_citations_on_edge": 1,
+          "excluded_parser_misattributions": 0,
+          "verified_site": "§ 26 m, stk. 1",
+          "target_para": "1",
+          "target_stk": 0,
+          "target_para_status": "active",
+          "raw_xml_verbatim_quote": "Begge forældre, herunder en medmor, optjener 52 ugers anciennitet for hver fødsel eller adoption, jf. § 1, nr. 2-6, 8 og 12, i bekendtgørelse om adoption. Ancienniteten optjenes fra og med dagen for fødslen eller datoen for adoption af barnet."
+        }
+      ]
+    },
+    {
+      "id": "CYCLE-03",
+      "title": "Cross-Tier 2-Instrument Statute <-> Executive Order Loop (Udlændingeloven <-> EU-opholdsbekendtgørelsen)",
+      "layer": "L2_extRefs",
+      "category": "cross_tier_statute_order_loop",
+      "raw_xml_verified": true,
+      "document_level_cycle_genuine": true,
+      "all_verified_targets_active": true,
+      "paragraph_semantics_all_active": true,
+      "semantic_drift_caveats": [],
+      "note": "Udlændingeloven (primary LBK) directly invokes specific paragraphs of EU-opholdsbekendtgørelsen (§ 29, stk. 1 / § 17, stk. 3), while EU-opholdsbekendtgørelsen is delegated under and cites Udlændingeloven 27 times.",
+      "edges": [
+        {
+          "src_accn": "A20260095329",
+          "src_docType": "LBKH",
+          "src_shortName": "LBK nr 953 af 04/10/2026",
+          "src_title": "Udlændingeloven",
+          "dst_accn": "B20200145705",
+          "dst_docType": "BEKH",
+          "dst_shortName": "BEK nr 1457 af 06/10/2020",
+          "dst_title": "EU-opholdsbekendtgørelsen",
+          "total_citations_on_edge": 10,
+          "raw_citations_on_edge": 10,
+          "excluded_parser_misattributions": 0,
+          "verified_site": "§ 19, stk. 7",
+          "target_para": "29",
+          "target_stk": 1,
+          "target_para_status": "active",
+          "raw_xml_verbatim_quote": "... pkt. finder tilsvarende anvendelse for en udlænding, der er meddelt opholdstilladelse efter § 9 c, stk. 1, efter ophør af opholdsret efter EU-opholdsbekendtgørelsens § 29, stk. 1, jf. § 17, stk. 3, jf. stk. 2, nr. 3. Fristen i 3. pkt. beregnes fra afgørelsen om meddelelse af opholdstilladelse efter § 9 c, stk. 1."
+        },
+        {
+          "src_accn": "B20200145705",
+          "src_docType": "BEKH",
+          "src_shortName": "BEK nr 1457 af 06/10/2020",
+          "src_title": "EU-opholdsbekendtgørelsen",
+          "dst_accn": "A20260095329",
+          "dst_docType": "LBKH",
+          "dst_shortName": "LBK nr 953 af 04/10/2026",
+          "dst_title": "Udlændingeloven",
+          "total_citations_on_edge": 27,
+          "raw_citations_on_edge": 27,
+          "excluded_parser_misattributions": 0,
+          "verified_site": "§ 1, stk. 4",
+          "target_para": "1",
+          "target_stk": 0,
+          "target_para_status": "active",
+          "raw_xml_verbatim_quote": "Stk. 4. Statsborgere i Finland, Island, Norge og Sverige, der uden tilladelse kan indrejse og opholde sig her i landet, jf. udlændingelovens § 1, erhverver rettigheder efter reglerne i denne bekendtgørelse, hvis de opfylder betingelserne herfor."
+        }
+      ]
+    },
+    {
+      "id": "CYCLE-04",
+      "title": "Cross-Tier 4-Instrument Financial & Pension Tax Loop (Kontributionsprincippet -> Financial Reports -> Skattekontrol -> PAL -> Kontribution)",
+      "layer": "L2_extRefs",
+      "category": "cross_tier_statute_order_loop",
+      "raw_xml_verified": true,
+      "document_level_cycle_genuine": true,
+      "all_verified_targets_active": true,
+      "paragraph_semantics_all_active": false,
+      "semantic_drift_caveats": [
+        "STALE PRE-RENUMBERING DRIFT (Edge 1: B20240140305 § 2, stk. 4 -> B20250094305 §§ 84 og 86): B20240140305 § 2, stk. 4 cites §§ 84 og 86 for 'rettelse af væsentlige regnskabsmæssige fejl', whereas in B20250094305 § 84 governs employee pension obligations (firmapensionskasse) and § 86 governs current/deferred tax; material error correction moved to § 97.",
+        "STALE PRE-RENUMBERING DRIFT (Edge 4: A20230001229 § 40, stk. 3 -> B20240140305 § 6, stk. 2): A20230001229 § 40, stk. 3 (a 2006-2008 index-bond transitional rule) cites § 6, stk. 2 for policyholder distribution, whereas B20240140305 § 6, stk. 2 governs equity's share notification to Finanstilsynet (group distribution is § 6, stk. 1).",
+        "NON-EXISTENT TARGET PARAGRAPH (reverse direction): B20250094305 § 125, stk. 2 cites 'overgangsbestemmelserne i § 13 i bekendtgørelse om kontributionsprincippet', but § 13 does not exist in B20240140305."
+      ],
+      "note": "Document-level cycle is genuine, but raw-XML paragraph-level audit reveals TWO stale pre-renumbering drifts: B20240140305 § 2, stk. 4 cites B20250094305 §§ 84 og 86 (error correction moved to § 97), and A20230001229 § 40, stk. 3 cites B20240140305 § 6, stk. 2 (group distribution moved to § 6, stk. 1). In addition, B20250094305 § 125, stk. 2 cites non-existent § 13 of B20240140305.",
+      "edges": [
+        {
+          "src_accn": "B20240140305",
+          "src_docType": "BEKH",
+          "src_shortName": "BEK nr 1403 af 05/12/2024",
+          "src_title": "Bekendtgørelse om kontributionsprincippet",
+          "dst_accn": "B20250094305",
+          "dst_docType": "BEKH",
+          "dst_shortName": "BEK nr 943 af 23/06/2025",
+          "dst_title": "Bekendtgørelse om finansielle rapporter for forsikringsselskaber og tværgående pensionskasser",
+          "total_citations_on_edge": 3,
+          "raw_citations_on_edge": 3,
+          "excluded_parser_misattributions": 0,
+          "verified_site": "§ 2, stk. 4",
+          "target_para": "84",
+          "target_stk": 0,
+          "target_para_status": "active",
+          "raw_xml_verbatim_quote": "...ningen af rettelse af væsentlige regnskabsmæssige fejl, som er indregnet i tidligere regnskabsperioder i overensstemmelse med §§ 84 og 86 i bekendtgørelse om finansielle rapporter for forsikringsselskaber og tværgående pensionskasser."
+        },
+        {
+          "src_accn": "B20250094305",
+          "src_docType": "BEKH",
+          "src_shortName": "BEK nr 943 af 23/06/2025",
+          "src_title": "Bekendtgørelse om finansielle rapporter for forsikringsselskaber og tværgående pensionskasser",
+          "dst_accn": "A20240001229",
+          "dst_docType": "LBKH",
+          "dst_shortName": "LBK nr 12 af 08/01/2024",
+          "dst_title": "Skattekontrolloven",
+          "total_citations_on_edge": 2,
+          "raw_citations_on_edge": 2,
+          "excluded_parser_misattributions": 0,
+          "verified_site": "§ 173, stk. 5",
+          "target_para": "48",
+          "target_stk": 0,
+          "target_para_status": "active",
+          "raw_xml_verbatim_quote": "...5. Oplysningerne efter stk. 2 kan opgøres på samme grundlag som den rapport, der måtte være indgivet til told- og skatteforvaltningen efter skattekontrollovens §§ 48-52."
+        },
+        {
+          "src_accn": "A20240001229",
+          "src_docType": "LBKH",
+          "src_shortName": "LBK nr 12 af 08/01/2024",
+          "src_title": "Skattekontrolloven",
+          "dst_accn": "A20230001229",
+          "dst_docType": "LBKH",
+          "dst_shortName": "LBK nr 12 af 06/01/2023",
+          "dst_title": "Pensionsafkastbeskatningsloven",
+          "total_citations_on_edge": 5,
+          "raw_citations_on_edge": 5,
+          "excluded_parser_misattributions": 0,
+          "verified_site": "§ 18, stk. 1",
+          "target_para": "3",
+          "target_stk": 0,
+          "target_para_status": "active",
+          "raw_xml_verbatim_quote": "... nr. 3. b) Ordningens indestående ved kalenderårets udgang. c) Årets udbetalinger fra ordningen. d) Årets afkast af ordningen opgjort efter pensionsafkastbeskatningslovens §§ 3-5, medmindre selskabet i stedet sender oplysning om årets skattepligtige afkast opgjort som forskellen mellem på den ene side forsikringens kapitalværdi ved årets udgang med tillæg af udbetalinger i året..."
+        },
+        {
+          "src_accn": "A20230001229",
+          "src_docType": "LBKH",
+          "src_shortName": "LBK nr 12 af 06/01/2023",
+          "src_title": "Pensionsafkastbeskatningsloven",
+          "dst_accn": "B20240140305",
+          "dst_docType": "BEKH",
+          "dst_shortName": "BEK nr 1403 af 05/12/2024",
+          "dst_title": "Bekendtgørelse om kontributionsprincippet",
+          "total_citations_on_edge": 2,
+          "raw_citations_on_edge": 2,
+          "excluded_parser_misattributions": 0,
+          "verified_site": "§ 40, stk. 3",
+          "target_para": "6",
+          "target_stk": 2,
+          "target_para_status": "active",
+          "raw_xml_verbatim_quote": "...ituttet skal overføre beløbet direkte til de pensionsberettigede enten efter det fordelingsmæssige kontributionsprincip, jf. § 6, stk. 2, i bekendtgørelse om kontributionsprincippet, eller efter det aftalte fordelingsprincip, hvis kontributionsprincippet ikke anvendes, korrigeret for den enkelte pensionsberettigedes andel af beskæringen i stk. 12. Overførslen af den enkelte pen..."
+        }
+      ]
+    },
+    {
+      "id": "CYCLE-05",
+      "title": "3-Order Correctional Sanction SCC (Disciplinærstraf <-> Modregning & Konfiskation)",
+      "layer": "L2_extRefs",
+      "category": "isolated_order_scc_size_3",
+      "raw_xml_verified": true,
+      "document_level_cycle_genuine": true,
+      "all_verified_targets_active": true,
+      "paragraph_semantics_all_active": true,
+      "semantic_drift_caveats": [
+        "PARSER MISATTRIBUTION CLEANED (P1-06): On B20230112905 -> B20170007205, the upstream Tier-2 parser misattributed 2 internal refs (§ 10, stk. 1 and § 10, stk. 2 of B20230112905) to B20170007205 ('hvor dette fremgår af § 10, stk. 1, § 4 i modregningsbekendtgørelsen'). Excluded here: true verified citation count is 3 (raw parsed count: 5), all targeting § 4."
+      ],
+      "note": "Only 3-order pure-BEKH SCC in Danish law: Kriminalforsorgen's disciplinary penalty order and its set-off/confiscation orders mutually cross-reference each other's hearing/procedural rules (§ 4 and § 6 verified; 2 parser-misattributed internal § 10 refs on B20230112905 -> B20170007205 excluded).",
+      "edges": [
+        {
+          "src_accn": "B20230112905",
+          "src_docType": "BEKH",
+          "src_shortName": "BEK nr 1129 af 17/08/2023",
+          "src_title": "Disciplinærstrafbekendtgørelsen",
+          "dst_accn": "B20170007205",
+          "dst_docType": "BEKH",
+          "dst_shortName": "BEK nr 72 af 18/01/2017",
+          "dst_title": "Modregningsbekendtgørelsen",
+          "total_citations_on_edge": 3,
+          "raw_citations_on_edge": 5,
+          "excluded_parser_misattributions": 2,
+          "verified_site": "§ 8, stk. 2",
+          "target_para": "4",
+          "target_stk": 0,
+          "target_para_status": "active",
+          "raw_xml_verbatim_quote": "...te er orienteret om muligheden for at klage til Direktoratet for Kriminalforsorgen i de tilfælde, hvor dette fremgår af § 10, stk. 1, § 4 i modregningsbekendtgørelsen, og § 6 i konfiskationsbekendtgørelsen, og 6) oplysning om, hvornår fristen for at indgive klage udløber, jf. § 10, stk. 2, samt § 4, stk. 2, i modregningsbekendtgørelsen og § 6, stk. 2, i konfiskationsbekendtgøre..."
+        },
+        {
+          "src_accn": "B20170007205",
+          "src_docType": "BEKH",
+          "src_shortName": "BEK nr 72 af 18/01/2017",
+          "src_title": "Modregningsbekendtgørelsen",
+          "dst_accn": "B20230112905",
+          "dst_docType": "BEKH",
+          "dst_shortName": "BEK nr 1129 af 17/08/2023",
+          "dst_title": "Disciplinærstrafbekendtgørelsen",
+          "total_citations_on_edge": 4,
+          "raw_citations_on_edge": 4,
+          "excluded_parser_misattributions": 0,
+          "verified_site": "§ 3",
+          "target_para": "5",
+          "target_stk": 0,
+          "target_para_status": "active",
+          "raw_xml_verbatim_quote": "Sager om modregning af erstatningsbeløb, jf. §§ 1-2, behandles efter disciplinærstrafbekendtgørelsens §§ 5-9."
+        },
+        {
+          "src_accn": "B20230112905",
+          "src_docType": "BEKH",
+          "src_shortName": "BEK nr 1129 af 17/08/2023",
+          "src_title": "Disciplinærstrafbekendtgørelsen",
+          "dst_accn": "B20180086805",
+          "dst_docType": "BEKH",
+          "dst_shortName": "BEK nr 868 af 25/06/2018",
+          "dst_title": "Konfiskationsbekendtgørelsen",
+          "total_citations_on_edge": 3,
+          "raw_citations_on_edge": 3,
+          "excluded_parser_misattributions": 0,
+          "verified_site": "§ 8, stk. 2",
+          "target_para": "6",
+          "target_stk": 0,
+          "target_para_status": "active",
+          "raw_xml_verbatim_quote": "... klage til Direktoratet for Kriminalforsorgen i de tilfælde, hvor dette fremgår af § 10, stk. 1, § 4 i modregningsbekendtgørelsen, og § 6 i konfiskationsbekendtgørelsen, og 6) oplysning om, hvornår fristen for at indgive klage udløber, jf. § 10, stk. 2, samt § 4, stk. 2, i modregningsbekendtgørelsen og § 6, stk. 2, i konfiskationsbekendtgørelsen."
+        },
+        {
+          "src_accn": "B20180086805",
+          "src_docType": "BEKH",
+          "src_shortName": "BEK nr 868 af 25/06/2018",
+          "src_title": "Konfiskationsbekendtgørelsen",
+          "dst_accn": "B20230112905",
+          "dst_docType": "BEKH",
+          "dst_shortName": "BEK nr 1129 af 17/08/2023",
+          "dst_title": "Disciplinærstrafbekendtgørelsen",
+          "total_citations_on_edge": 2,
+          "raw_citations_on_edge": 2,
+          "excluded_parser_misattributions": 0,
+          "verified_site": "§ 1, stk. 2",
+          "target_para": "5",
+          "target_stk": 0,
+          "target_para_status": "active",
+          "raw_xml_verbatim_quote": "Stk. 2. Sager om konfiskation behandles i forhold til den indsatte efter disciplinærstrafbekendtgørelsens §§ 5-9."
+        }
+      ]
+    },
+    {
+      "id": "CYCLE-06",
+      "title": "Exact § 8 <-> § 8 Mirror Loop in Gas Safety Orders (Gasanlæg <-> Gasrørledninger)",
+      "layer": "L2_extRefs",
+      "category": "isolated_order_scc_size_2",
+      "raw_xml_verified": true,
+      "document_level_cycle_genuine": true,
+      "all_verified_targets_active": true,
+      "paragraph_semantics_all_active": true,
+      "semantic_drift_caveats": [],
+      "note": "Two companion orders signed the same day (17/12/2025) whose § 8 provisions symmetrically cross-reference each other's § 8 notification procedures.",
+      "edges": [
+        {
+          "src_accn": "B20250170205",
+          "src_docType": "BEKH",
+          "src_shortName": "BEK nr 1702 af 17/12/2025",
+          "src_title": "Bekendtgørelse om sikkerhed for gasanlæg",
+          "dst_accn": "B20250170305",
+          "dst_docType": "BEKH",
+          "dst_shortName": "BEK nr 1703 af 17/12/2025",
+          "dst_title": "Bekendtgørelse om sikkerhed for rørledninger til gas",
+          "total_citations_on_edge": 1,
+          "raw_citations_on_edge": 1,
+          "excluded_parser_misattributions": 0,
+          "verified_site": "§ 8",
+          "target_para": "8",
+          "target_stk": 0,
+          "target_para_status": "active",
+          "raw_xml_verbatim_quote": "...nmeldelse efter §§ 5-7 kan også indeholde anmeldelse af de rørledninger, der etableres eller ændres i sammenhæng med gasanlægget, jf. § 8 i bekendtgørelse om sikkerhed for rørledninger til gas."
+        },
+        {
+          "src_accn": "B20250170305",
+          "src_docType": "BEKH",
+          "src_shortName": "BEK nr 1703 af 17/12/2025",
+          "src_title": "Bekendtgørelse om sikkerhed for rørledninger til gas",
+          "dst_accn": "B20250170205",
+          "dst_docType": "BEKH",
+          "dst_shortName": "BEK nr 1702 af 17/12/2025",
+          "dst_title": "Bekendtgørelse om sikkerhed for gasanlæg",
+          "total_citations_on_edge": 1,
+          "raw_citations_on_edge": 1,
+          "excluded_parser_misattributions": 0,
+          "verified_site": "§ 8",
+          "target_para": "8",
+          "target_stk": 0,
+          "target_para_status": "active",
+          "raw_xml_verbatim_quote": "...inger, der etableres i sammenhæng med opførelse eller ændring af et gasanlæg, kan anmeldes sammen med anmeldelsen af gasanlægget, jf. § 8 i bekendtgørelse om sikkerhed for gasanlæg."
+        }
+      ]
+    },
+    {
+      "id": "CYCLE-07",
+      "title": "Mutual Scope-Boundary Loop in Radiation Protection (Strålebeskyttelse <-> Radioaktive stoffer)",
+      "layer": "L2_extRefs",
+      "category": "isolated_order_scc_size_2",
+      "raw_xml_verified": true,
+      "document_level_cycle_genuine": true,
+      "all_verified_targets_active": true,
+      "paragraph_semantics_all_active": true,
+      "semantic_drift_caveats": [],
+      "note": "Companion orders signed 18/11/2025: § 1, stk. 5 of Strålebeskyttelsesbekendtgørelsen ties scope to § 7 of Radioaktivitetsbekendtgørelsen, while § 6, stk. 1 of Radioaktivitetsbekendtgørelsen defers back to § 1, stk. 5.",
+      "edges": [
+        {
+          "src_accn": "B20250138405",
+          "src_docType": "BEKH",
+          "src_shortName": "BEK nr 1384 af 18/11/2025",
+          "src_title": "Strålebeskyttelsesbekendtgørelsen",
+          "dst_accn": "B20250138505",
+          "dst_docType": "BEKH",
+          "dst_shortName": "BEK nr 1385 af 18/11/2025",
+          "dst_title": "Radioaktivitetsbekendtgørelsen",
+          "total_citations_on_edge": 1,
+          "raw_citations_on_edge": 1,
+          "excluded_parser_misattributions": 0,
+          "verified_site": "§ 1, stk. 5",
+          "target_para": "7",
+          "target_stk": 0,
+          "target_para_status": "active",
+          "raw_xml_verbatim_quote": "Stk. 5. For radioaktive stoffer i fast form, for hvilke aktivitetskoncentrationen er mindre end eller lig med værdien i bilag 4 i bekendtgørelse om radioaktive stoffer, gælder denne bekendtgørelse kun for den brug af radioaktive stoffer, der kræver tilladelse i henhold til § 7 i bekendtgørelse om radioaktive stoffer."
+        },
+        {
+          "src_accn": "B20250138505",
+          "src_docType": "BEKH",
+          "src_shortName": "BEK nr 1385 af 18/11/2025",
+          "src_title": "Radioaktivitetsbekendtgørelsen",
+          "dst_accn": "B20250138405",
+          "dst_docType": "BEKH",
+          "dst_shortName": "BEK nr 1384 af 18/11/2025",
+          "dst_title": "Strålebeskyttelsesbekendtgørelsen",
+          "total_citations_on_edge": 3,
+          "raw_citations_on_edge": 3,
+          "excluded_parser_misattributions": 0,
+          "verified_site": "§ 6, stk. 1",
+          "target_para": "1",
+          "target_stk": 5,
+          "target_para_status": "active",
+          "raw_xml_verbatim_quote": "...adioaktivt materiale med henblik på at opnå, at 1) strålebeskyttelseslovgivningens krav ikke er gældende for materialet, jf. § 1, stk. 5, i bekendtgørelse om ioniserende stråling og strålebeskyttelse, 2) materialet ikke længere er omfattet af krav om tilladelse eller underretning, jf. § 8, stk. 1 eller 3, eller 3) materialet kan frigives, jf. § 13."
+        }
+      ]
+    },
+    {
+      "id": "CYCLE-08",
+      "title": "2-Statute Gambling Regulation & Tax Loop (Spilleloven <-> Spilleafgiftsloven)",
+      "layer": "L2_extRefs",
+      "category": "isolated_statute_scc_size_2",
+      "raw_xml_verified": true,
+      "document_level_cycle_genuine": true,
+      "all_verified_targets_active": true,
+      "paragraph_semantics_all_active": true,
+      "semantic_drift_caveats": [],
+      "note": "Spilleloven ties licensing fees to taxable gambling revenue defined in Spilleafgiftsloven (5 citations), while Spilleafgiftsloven imposes tax on licenses granted under Spilleloven (9 citations; P1-05 cap-at-8 bug fixed).",
+      "edges": [
+        {
+          "src_accn": "A20250118229",
+          "src_docType": "LBKH",
+          "src_shortName": "LBK nr 1182 af 22/09/2025",
+          "src_title": "Spilleloven",
+          "dst_accn": "A20200120929",
+          "dst_docType": "LBKH",
+          "dst_shortName": "LBK nr 1209 af 13/08/2020",
+          "dst_title": "Spilleafgiftsloven",
+          "total_citations_on_edge": 5,
+          "raw_citations_on_edge": 5,
+          "excluded_parser_misattributions": 0,
+          "verified_site": "§ 42, stk. 3",
+          "target_para": "6",
+          "target_stk": 0,
+          "target_para_status": "active",
+          "raw_xml_verbatim_quote": "...af væddemål eller drift af onlinekasino betales et årligt gebyr afhængigt af et kalenderårs afgiftspligtige spilleindtægt, jf. §§ 6 og 11 i lov om afgifter af spil, til spillemyndigheden, jf. dog stk. 4-6. Gebyret skal betales, senest 1 måned efter at tilladelsen har fået virkning, efter følgende skala: Spilleindtægtens størrelse Gebyr (2010-niveau) Under 5.000.000 kr. 53.250 k..."
+        },
+        {
+          "src_accn": "A20200120929",
+          "src_docType": "LBKH",
+          "src_shortName": "LBK nr 1209 af 13/08/2020",
+          "src_title": "Spilleafgiftsloven",
+          "dst_accn": "A20250118229",
+          "dst_docType": "LBKH",
+          "dst_shortName": "LBK nr 1182 af 22/09/2025",
+          "dst_title": "Spilleloven",
+          "total_citations_on_edge": 9,
+          "raw_citations_on_edge": 9,
+          "excluded_parser_misattributions": 0,
+          "verified_site": "§ 2",
+          "target_para": "6",
+          "target_stk": 0,
+          "target_para_status": "active",
+          "raw_xml_verbatim_quote": "Indehaveren af tilladelse til udbud af lotterier efter § 6 i lov om spil skal af gevinster betale en afgift på 15 pct. beregnet af den del af gevinstbeløbet, der overstiger 200 kr."
+        }
+      ]
+    },
+    {
+      "id": "CYCLE-09",
+      "title": "2-Statute Political Party Financing Loop (Partistøtteloven <-> Partiregnskabsloven)",
+      "layer": "L2_extRefs",
+      "category": "isolated_statute_scc_size_2",
+      "raw_xml_verified": true,
+      "document_level_cycle_genuine": true,
+      "all_verified_targets_active": true,
+      "paragraph_semantics_all_active": true,
+      "semantic_drift_caveats": [
+        "Staged entry-into-force footnote note: A20250116529 § 3, stk. 2 carries a staged entry-into-force footnote (1. januar 2026, now active as of Dec 2026)."
+      ],
+      "note": "Public party subsidies depend on compliance with Partiregnskabsloven § 3, while Partiregnskabsloven § 2 b scopes reporting obligations by eligibility for subsidies under Partistøtteloven § 3 (A20250116529 § 3, stk. 2 carries a 1 Jan 2026 staged-entry footnote, now active).",
+      "edges": [
+        {
+          "src_accn": "A20250116529",
+          "src_docType": "LBKH",
+          "src_shortName": "LBK nr 1165 af 25/09/2025",
+          "src_title": "Partistøtteloven",
+          "dst_accn": "A20250110729",
+          "dst_docType": "LBKH",
+          "dst_shortName": "LBK nr 1107 af 15/09/2025",
+          "dst_title": "Partiregnskabsloven",
+          "total_citations_on_edge": 1,
+          "raw_citations_on_edge": 1,
+          "excluded_parser_misattributions": 0,
+          "verified_site": "§ 7 b, stk. 1",
+          "target_para": "3",
+          "target_stk": 0,
+          "target_para_status": "active",
+          "raw_xml_verbatim_quote": "For politiske partier, der er omfattet af § 3 i lov om private bidrag til politiske partier og offentliggørelse af politiske partiers regnskaber, er udbetaling af tilskud efter § 2 i denne lov betinget af, at det seneste regnskab, partiet efter lov om private bidrag til politiske partier..."
+        },
+        {
+          "src_accn": "A20250110729",
+          "src_docType": "LBKH",
+          "src_shortName": "LBK nr 1107 af 15/09/2025",
+          "src_title": "Partiregnskabsloven",
+          "dst_accn": "A20250116529",
+          "dst_docType": "LBKH",
+          "dst_shortName": "LBK nr 1165 af 25/09/2025",
+          "dst_title": "Partistøtteloven",
+          "total_citations_on_edge": 2,
+          "raw_citations_on_edge": 2,
+          "excluded_parser_misattributions": 0,
+          "verified_site": "§ 2 b, stk. 1",
+          "target_para": "3",
+          "target_stk": 0,
+          "target_para_status": "active",
+          "raw_xml_verbatim_quote": "...ar deltaget i det senest afholdte regionsrådsvalg, og som enten ikke er berettiget til eller ikke ønsker at få udbetalt tilskud efter § 3 i lov om økonomisk støtte til politiske partier m.v., skal til regionsrådet indsende en erklæring med oplysning om den samlede størrelse af anonyme tilskud, kandidatlisten har modtaget i det foregående kalenderår, og oplysning om den samlede ..."
+        }
+      ]
+    },
+    {
+      "id": "CYCLE-10",
+      "title": "2-Statute Capital Rail Governance Loop (Metroselskabet I/S <-> Letbane på Ring 3)",
+      "layer": "L2_extRefs",
+      "category": "isolated_statute_scc_size_2",
+      "raw_xml_verified": true,
+      "document_level_cycle_genuine": true,
+      "all_verified_targets_active": true,
+      "paragraph_semantics_all_active": true,
+      "semantic_drift_caveats": [],
+      "note": "Two companion infrastructure consolidation acts (19/05/2025) sharing executive management: Letbaneloven § 5, stk. 1 points to Metroselskabsloven § 8, stk. 4, which in turn defines mandate via Letbaneloven § 5, stk. 3-5.",
+      "edges": [
+        {
+          "src_accn": "A20250056929",
+          "src_docType": "LBKH",
+          "src_shortName": "LBK nr 569 af 19/05/2025",
+          "src_title": "Bekendtgørelse af lov om Metroselskabet I/S og Udviklingsselskabet By & Havn I/S",
+          "dst_accn": "A20250053629",
+          "dst_docType": "LBKH",
+          "dst_shortName": "LBK nr 536 af 19/05/2025",
+          "dst_title": "Bekendtgørelse af lov om letbane på Ring 3",
+          "total_citations_on_edge": 4,
+          "raw_citations_on_edge": 4,
+          "excluded_parser_misattributions": 0,
+          "verified_site": "§ 8, stk. 2",
+          "target_para": "5",
+          "target_stk": 3,
+          "target_para_status": "active",
+          "raw_xml_verbatim_quote": "...fter instruks fra Hovedstadens Letbane I/S' bestyrelse varetage anlæg, drift og vedligeholdelse af letbanen på Ring 3, jf. § 5, stk. 3-5, i lov om letbane på Ring 3."
+        },
+        {
+          "src_accn": "A20250053629",
+          "src_docType": "LBKH",
+          "src_shortName": "LBK nr 536 af 19/05/2025",
+          "src_title": "Bekendtgørelse af lov om letbane på Ring 3",
+          "dst_accn": "A20250056929",
+          "dst_docType": "LBKH",
+          "dst_shortName": "LBK nr 569 af 19/05/2025",
+          "dst_title": "Bekendtgørelse af lov om Metroselskabet I/S og Udviklingsselskabet By & Havn I/S",
+          "total_citations_on_edge": 1,
+          "raw_citations_on_edge": 1,
+          "excluded_parser_misattributions": 0,
+          "verified_site": "§ 5, stk. 1",
+          "target_para": "8",
+          "target_stk": 4,
+          "target_para_status": "active",
+          "raw_xml_verbatim_quote": "...edes af en bestyrelse og en direktion. Direktionen i Metroselskabet I/S er tillige direktion i Hovedstadens Letbane I/S, jf. § 8, stk. 4, i lov om Metroselskabet I/S og Udviklingsselskabet By & Havn I/S."
+        }
+      ]
+    },
+    {
+      "id": "CYCLE-11",
+      "title": "Core 3-Statute Tax Code Triangle (Ligningsloven -> Kildeskatteloven -> Selskabsskatteloven -> Ligningsloven)",
+      "layer": "L2_extRefs",
+      "category": "giant_scc_core_motif",
+      "raw_xml_verified": true,
+      "document_level_cycle_genuine": true,
+      "all_verified_targets_active": true,
+      "paragraph_semantics_all_active": true,
+      "semantic_drift_caveats": [],
+      "note": "Densest legislative triangle inside the 280-node cleaned Giant SCC (282 raw): 129 directed external citations across just these three edges (38 + 33 + 58).",
+      "edges": [
+        {
+          "src_accn": "A20250150029",
+          "src_docType": "LBKH",
+          "src_shortName": "LBK nr 1500 af 24/11/2025",
+          "src_title": "Ligningsloven",
+          "dst_accn": "A20240046029",
+          "dst_docType": "LBKH",
+          "dst_shortName": "LBK nr 460 af 03/05/2024",
+          "dst_title": "Kildeskatteloven",
+          "total_citations_on_edge": 38,
+          "raw_citations_on_edge": 38,
+          "excluded_parser_misattributions": 0,
+          "verified_site": "§ 3, stk. 4",
+          "target_para": "1",
+          "target_stk": 0,
+          "target_para_status": "active",
+          "raw_xml_verbatim_quote": "... tilsvarende anvendelse for andre deltagere i arrangementerne eller serierne af arrangementer, når deltagerne er skattepligtige omfattet af kildeskattelovens §§ 1 eller 2 eller dødsboskattelovens § 1, stk. 2."
+        },
+        {
+          "src_accn": "A20240046029",
+          "src_docType": "LBKH",
+          "src_shortName": "LBK nr 460 af 03/05/2024",
+          "src_title": "Kildeskatteloven",
+          "dst_accn": "A20260098429",
+          "dst_docType": "LBKH",
+          "dst_shortName": "LBK nr 984 af 15/10/2026",
+          "dst_title": "Selskabsskatteloven",
+          "total_citations_on_edge": 33,
+          "raw_citations_on_edge": 33,
+          "excluded_parser_misattributions": 0,
+          "verified_site": "§ 2, stk. 1",
+          "target_para": "2",
+          "target_stk": 1,
+          "target_para_status": "active",
+          "raw_xml_verbatim_quote": "...af ejendomsavancebeskatningsloven eller afskrivningslovens § 21. 6) Erhverver udbytter omfattet af ligningslovens § 16 A, stk. 1 og 2, idet selskabsskattelovens § 2, stk. 1, litra c, 9. og 10. pkt., dog finder tilsvarende anvendelse. 1. pkt. omfatter ikke udbytte fra investeringsselskaber, jf. selskabsskattelovens § 3, stk. 1, nr. 19, og udbytte fra investeringsinstitutter med ..."
+        },
+        {
+          "src_accn": "A20260098429",
+          "src_docType": "LBKH",
+          "src_shortName": "LBK nr 984 af 15/10/2026",
+          "src_title": "Selskabsskatteloven",
+          "dst_accn": "A20250150029",
+          "dst_docType": "LBKH",
+          "dst_shortName": "LBK nr 1500 af 24/11/2025",
+          "dst_title": "Ligningsloven",
+          "total_citations_on_edge": 58,
+          "raw_citations_on_edge": 58,
+          "excluded_parser_misattributions": 0,
+          "verified_site": "§ 1, stk. 1",
+          "target_para": "16 c",
+          "target_stk": 0,
+          "target_para_status": "active",
+          "raw_xml_verbatim_quote": "...ra investeringsselskaber, jf. aktieavancebeskatningslovens § 19, stk. 1, og bortset fra investeringsinstitutter med minimumsbeskatning, jf. ligningslovens § 16 C, der er investeringsforeninger, 5b) fonde og foreninger som nævnt i §§ 214-216 i lov om finansiel virksomhed, KommuneKredit og Dansk Eksportfinansieringsfond, 5c) investeringsinstitutter med minimumsbeskatning, jf. lig..."
+        }
+      ]
+    },
+    {
+      "id": "CYCLE-12",
+      "title": "Core Criminal Justice Axis (Straffeloven <-> Retsplejeloven)",
+      "layer": "L2_extRefs",
+      "category": "giant_scc_core_motif",
+      "raw_xml_verified": true,
+      "document_level_cycle_genuine": true,
+      "all_verified_targets_active": true,
+      "paragraph_semantics_all_active": true,
+      "semantic_drift_caveats": [],
+      "note": "The #1 and #2 centrality hubs of Danish law form a direct bidirectional loop (Retsplejeloven cites Straffeloven 346 times; Straffeloven cites Retsplejeloven 5 times).",
+      "edges": [
+        {
+          "src_accn": "A20250129429",
+          "src_docType": "LBKH",
+          "src_shortName": "LBK nr 1294 af 07/11/2025",
+          "src_title": "Straffeloven",
+          "dst_accn": "A20250129829",
+          "dst_docType": "LBKH",
+          "dst_shortName": "LBK nr 1298 af 07/11/2025",
+          "dst_title": "Retsplejeloven",
+          "total_citations_on_edge": 5,
+          "raw_citations_on_edge": 5,
+          "excluded_parser_misattributions": 0,
+          "verified_site": "§ 10 a, stk. 3",
+          "target_para": "985 a",
+          "target_stk": 0,
+          "target_para_status": "active",
+          "raw_xml_verbatim_quote": "...9 eller § 9 a eller b) er omfattet af § 7, stk. 1, nr. 2, eller § 8, nr. 1 eller 2, 2) retsforfølgning her i landet finder sted i medfør af retsplejelovens § 985 a eller 3) anerkendelse af den udenlandske straffedom vil være åbenbart uforenelig med danske retsprincipper."
+        },
+        {
+          "src_accn": "A20250129829",
+          "src_docType": "LBKH",
+          "src_shortName": "LBK nr 1298 af 07/11/2025",
+          "src_title": "Retsplejeloven",
+          "dst_accn": "A20250129429",
+          "dst_docType": "LBKH",
+          "dst_shortName": "LBK nr 1294 af 07/11/2025",
+          "dst_title": "Straffeloven",
+          "total_citations_on_edge": 346,
+          "raw_citations_on_edge": 346,
+          "excluded_parser_misattributions": 0,
+          "verified_site": "§ 12, stk. 9",
+          "target_para": "40",
+          "target_stk": 1,
+          "target_para_status": "active",
+          "raw_xml_verbatim_quote": "...sel i 4 år eller derover, for så vidt dette ikke er en følge af, at der bliver spørgsmål om fastsættelse af en fællesstraf efter reglerne i straffelovens § 40, stk. 1, og § 61. Dette gælder dog ikke i straffesager vedrørende overtrædelse af straffelovens §§ 172, 173, 191, 191 a, 286, 289 eller 290 eller § 290 a, stk. 2, medmindre sagen omfatter andre lovovertrædelser, der er om..."
+        }
+      ]
+    }
+  ],
+  "raw_xml_verified_L1_meta_cycle": {
+    "id": "CYCLE-L1-01",
+    "title": "Layer 1 <Meta> Delegated Statutory-Limit Amendment Loop (Offshoresikkerhedsloven <-> BEK om ændring af ansvarsgrænserne)",
+    "layer": "L1_meta_all",
+    "category": "layer1_meta_change_concerns_loop",
+    "raw_xml_verified": true,
+    "note": "In Layer 1 XML <Meta>, A20260079429 records <Change> B20260103305 (an executive order updating statutory liability ceilings in § 69), while B20260103305 records <Concerns> A20260079429 as its enabling parent statute. Note: 1 of the other 4 L1_meta_all SCCs (A19890051429 <-> B19930054505) is a Faroe Islands statute/order pair.",
+    "edges": [
+      {
+        "src_accn": "A20260079429",
+        "src_shortName": "LBK nr 794 af 16/09/2026",
+        "dst_accn": "B20260103305",
+        "dst_shortName": "BEK nr 1033 af 23/11/2026",
+        "meta_kind": "change",
+        "evidence": [
+          {
+            "layer": "L1",
+            "kind": "change",
+            "refId": "change_1",
+            "refText": "Bekendtgørelse om ændring af ansvarsgrænserne i offshoresikkerhedslovens § 69, stk. 1"
+          }
+        ]
+      },
+      {
+        "src_accn": "B20260103305",
+        "src_shortName": "BEK nr 1033 af 23/11/2026",
+        "dst_accn": "A20260079429",
+        "dst_shortName": "LBK nr 794 af 16/09/2026",
+        "meta_kind": "concerns",
+        "evidence": [
+          {
+            "layer": "L1",
+            "kind": "concerns",
+            "refId": "concerns_1",
+            "refText": "Bekendtgørelse af offshoresikkerhedsloven"
+          }
+        ]
+      }
+    ]
+  },
+  "excluded_artifacts": [
+    {
+      "id": "EXCLUDED-ARTIFACT-01",
+      "pair": [
+        "A20240028029",
+        "B20260011205"
+      ],
+      "reason_excluded": "Raw-XML inspection of A20240028029 (Lov om en aktiv beskæftigelsesindsats) § 209, stk. 9 reveals it cites a specific historical order ('bekendtgørelse nr. 1597 af 14. december 2018 med senere ændringer') for pre-2020 transitional agreements; Layer 2 title matching mapped 'bekendtgørelse om forsøg på beskæftigelsesområdet' to the current 2026 successor B20260011205 (where § 10 does not match). Excluded from genuine active cycles AND excluded from all cleaned graph layers (ejecting both B20260011205 and B20200112205 from the Giant Core).",
+      "core_impact": {
+        "excluded_edge": [
+          "A20240028029",
+          "B20260011205"
+        ],
+        "L2_core_raw_size": 282,
+        "L2_core_no_artifact_size": 280,
+        "L2_core_cleaned_size": 280,
+        "L2_ejected_nodes": [
+          "B20200112205",
+          "B20260011205"
+        ],
+        "L2_ejected_docTypes": {
+          "BEKH": 2
+        },
+        "Combined_substantive_core_raw_size": 285,
+        "Combined_substantive_core_no_artifact_size": 283,
+        "Combined_substantive_core_cleaned_size": 283,
+        "Combined_substantive_ejected_nodes": [
+          "B20200112205",
+          "B20260011205"
+        ],
+        "Combined_substantive_ejected_docTypes": {
+          "BEKH": 2
+        },
+        "territorial_nodes_in_L2_raw_core": 0
+      },
+      "raw_xml_quote": "... en aktiv beskæftigelsesindsats, jf. lovbekendtgørelse nr. 1342 af 21. november 2016 med senere ændringer, eller efter § 10, stk. 6 og 7, i bekendtgørelse om forsøg på beskæftigelsesområdet, jf. bekendtgørelse nr. 1597 af 14. december 2018 med senere ændringer, forhøjes tilskudssatsen fra den 1. januar 2020 efter denne lovs § 159, stk. 2."
+    }
+  ],
+  "cleaned_parser_misattributions": [
+    {
+      "id": "MISATTRIBUTION-01",
+      "scc_ref": "CYCLE-05 / SCC #2",
+      "edge": [
+        "B20230112905",
+        "B20170007205"
+      ],
+      "raw_citations": 5,
+      "excluded_misattributed_citations": 2,
+      "verified_genuine_citations": 3,
+      "reason": "Internal refs '§ 10, stk. 1' and '§ 10, stk. 2' inside B20230112905 § 8, stk. 2 ('hvor dette fremgår af § 10, stk. 1, § 4 i modregningsbekendtgørelsen') were misattributed by the Tier-2 parser to B20170007205. Cycle remains genuine via 3 verified citations to § 4."
+    },
+    {
+      "id": "MISATTRIBUTION-02",
+      "scc_ref": "SCC #11 (Kørekort <-> Køreuddannelser)",
+      "edge": [
+        "B20260071805",
+        "B20260073105"
+      ],
+      "raw_citations": 5,
+      "excluded_misattributed_citations": 4,
+      "verified_genuine_citations": 1,
+      "reason": "Internal refs '§§ 16 og 37' after a sentence-ending period in B20260071805 § 134, stk. 1 and § 135, stk. 1 ('...bekendtgørelse om køreuddannelser og køreprøver. e) De i §§ 16 og 37 nævnte køretøjer...') were misattributed to B20260073105. Cycle remains genuine via § 66, stk. 3 -> § 54, stk. 4 (1 citation) and 9 genuine return citations."
+    }
+  ],
+  "raw_xml_verified_longest_strict_acyclic_BEKH_chain": {
+    "hops": 8,
+    "instruments": 9,
+    "description": "Longest strictly acyclic (zero cycle-node) directed citation chain in Layer 2, traversing 8 consecutive Beskæftigelsesministeriet/STAR executive orders before terminating in Renteloven (LBK nr 459 af 13/05/2014). Verified both source and target paragraph semantics in raw XML.",
+    "edges": [
+      {
+        "src_accn": "B20260083105",
+        "src_docType": "BEKH",
+        "src_shortName": "BEK nr 831 af 28/09/2026",
+        "src_title": "Bekendtgørelse om forsøg med frit valg af aktør",
+        "dst_accn": "B20260056105",
+        "dst_docType": "BEKH",
+        "dst_shortName": "BEK nr 561 af 17/06/2026",
+        "dst_title": "Bekendtgørelse om det fælles it-baserede datagrundlag og det statistiske datavarehus på beskæftigelsesområdet",
+        "verified_site": "§ 21, stk. 1",
+        "target_para": "64",
+        "target_stk": 0,
+        "target_para_status": "active",
+        "raw_xml_verbatim_quote": "En anden aktør indberetter: 1) Oplysninger om til- og afmelding som jobsøgende efter §§ 64 og 65 i bekendtgørelse om det fælles it-baserede datagrundlag og det statistiske datavarehus på beskæftigelsesområdet. 2) Oplysninger om indkaldelser til samtaler m.v. efter § 87 og § 89 i bekendtgørelse om det fælles it-baserede datagrundlag og de..."
+      },
+      {
+        "src_accn": "B20260056105",
+        "src_docType": "BEKH",
+        "src_shortName": "BEK nr 561 af 17/06/2026",
+        "src_title": "Bekendtgørelse om det fælles it-baserede datagrundlag og det statistiske datavarehus på beskæftigelsesområdet",
+        "dst_accn": "B20190118305",
+        "dst_docType": "BEKH",
+        "dst_shortName": "BEK nr 1183 af 25/11/2019",
+        "dst_title": "Bekendtgørelse om andre aktører",
+        "verified_site": "§ 129, stk. 1",
+        "target_para": "5",
+        "target_stk": 0,
+        "target_para_status": "active",
+        "raw_xml_verbatim_quote": "... Kommunens underretninger efter kapitel 24 i bekendtgørelse om en aktiv beskæftigelsesindsats. 3) Andre aktørers underretninger efter § 5 i bekendtgørelse om andre aktører."
+      },
+      {
+        "src_accn": "B20190118305",
+        "src_docType": "BEKH",
+        "src_shortName": "BEK nr 1183 af 25/11/2019",
+        "src_title": "Bekendtgørelse om andre aktører",
+        "dst_accn": "B20230121605",
+        "dst_docType": "BEKH",
+        "dst_shortName": "BEK nr 1216 af 28/09/2023",
+        "dst_title": "Bekendtgørelse om en aktiv beskæftigelsesindsats",
+        "verified_site": "§ 3",
+        "target_para": "32",
+        "target_stk": 0,
+        "target_para_status": "active",
+        "raw_xml_verbatim_quote": "...for anden aktørs mulighed for at varetage indsatsen over for personen. Ledige skal herunder give anden aktør oplysninger som nævnt i § 32 i bekendtgørelse om en aktiv beskæftigelsesindsats, gøre sine cv-oplysninger på Jobnet tilgængeligt for anden aktør samt oplyse om ferie og sygdom, jf. § 49 i bekendtgørelse om en aktiv beskæftigelsesindsats."
+      },
+      {
+        "src_accn": "B20230121605",
+        "src_docType": "BEKH",
+        "src_shortName": "BEK nr 1216 af 28/09/2023",
+        "src_title": "Bekendtgørelse om en aktiv beskæftigelsesindsats",
+        "dst_accn": "B20260004605",
+        "dst_docType": "BEKH",
+        "dst_shortName": "BEK nr 46 af 13/01/2026",
+        "dst_title": "Bekendtgørelse om rådighed",
+        "verified_site": "§ 11",
+        "target_para": "9",
+        "target_stk": 0,
+        "target_para_status": "active",
+        "raw_xml_verbatim_quote": "...r er omfattet af § 1, nr. 1, skal henvisning til et konkret job være i overensstemmelse med 1) § 8 om rimeligt arbejde og arbejdstid m.v. i bekendtgørelse om rådighed, 2) § 9 om transporttid i bekendtgørelse om rådighed, og 3) oplysninger om manglende pasningsmulighed for børn eller andre familiemedlemmer af husstanden, der kræver pleje, uden for institutionens åbningstid, som ..."
+      },
+      {
+        "src_accn": "B20260004605",
+        "src_docType": "BEKH",
+        "src_shortName": "BEK nr 46 af 13/01/2026",
+        "src_title": "Bekendtgørelse om rådighed",
+        "dst_accn": "B20250087605",
+        "dst_docType": "BEKH",
+        "dst_shortName": "BEK nr 876 af 24/06/2025",
+        "dst_title": "Bekendtgørelse om indkomst- og beskæftigelseskravet for ret til dagpenge",
+        "verified_site": "§ 44, stk. 8",
+        "target_para": "14",
+        "target_stk": 0,
+        "target_para_status": "active",
+        "raw_xml_verbatim_quote": "Stk. 8. Opgørelsen af løntimer i stk. 4 og 5 sker efter § 14 i bekendtgørelse om indkomst- og beskæftigelseskravet for ret til dagpenge. Kun indberettede løntimer, der vedrører perioder, som ligger efter det tidspunkt, hvor medlemmet har mistet retten til dagpenge, jf. stk. 1, kan medregnes i opgørelse..."
+      },
+      {
+        "src_accn": "B20250087605",
+        "src_docType": "BEKH",
+        "src_shortName": "BEK nr 876 af 24/06/2025",
+        "src_title": "Bekendtgørelse om indkomst- og beskæftigelseskravet for ret til dagpenge",
+        "dst_accn": "B20250094705",
+        "dst_docType": "BEKH",
+        "dst_shortName": "BEK nr 947 af 24/06/2025",
+        "dst_title": "Bekendtgørelse om medlemskab af en a-kasse",
+        "verified_site": "§ 2",
+        "target_para": "5",
+        "target_stk": 1,
+        "target_para_status": "active",
+        "raw_xml_verbatim_quote": "... det vil sige virksomhedens regnskabsår. 9) Ret til dagpenge på baggrund af en uddannelse: Medlemmet er optaget efter § 5, stk. 1, nr. 1, i bekendtgørelse om medlemskab af en a-kasse, og har opnået ret til dagpenge på grundlag af en gennemført uddannelse efter lovens § 54. Medlemmet opgøres som modtager af dimittenddagpenge, når medlemmet får udbetalt dagpenge på dimittendvilkå..."
+      },
+      {
+        "src_accn": "B20250094705",
+        "src_docType": "BEKH",
+        "src_shortName": "BEK nr 947 af 24/06/2025",
+        "src_title": "Bekendtgørelse om medlemskab af en a-kasse",
+        "dst_accn": "B20260033005",
+        "dst_docType": "BEKH",
+        "dst_shortName": "BEK nr 330 af 25/02/2026",
+        "dst_title": "Bekendtgørelse om a-kassernes opkrævning af tilbagebetalingsbeløb og slettelse af medlemskab på grund af gæld",
+        "verified_site": "§ 14",
+        "target_para": "10",
+        "target_stk": 0,
+        "target_para_status": "active",
+        "raw_xml_verbatim_quote": "...ndtgørelse. §§ 15-18 gælder også for et medlem, der er slettet på grund af misligholdelse af betalingspligt over for en a-kasse, jf. § 10 i bekendtgørelse om a-kassernes opkrævning af tilbagebetalingsbeløb og slettelse af medlemskab på grund af gæld (opkrævningsbekendtgørelsen)."
+      },
+      {
+        "src_accn": "B20260033005",
+        "src_docType": "BEKH",
+        "src_shortName": "BEK nr 330 af 25/02/2026",
+        "src_title": "Bekendtgørelse om a-kassernes opkrævning af tilbagebetalingsbeløb og slettelse af medlemskab på grund af gæld",
+        "dst_accn": "A20140045929",
+        "dst_docType": "LBKH",
+        "dst_shortName": "LBK nr 459 af 13/05/2014",
+        "dst_title": "Bekendtgørelse af lov om renter og andre forhold ved forsinket betaling (renteloven)",
+        "verified_site": "§ 5, stk. 1",
+        "target_para": "5",
+        "target_stk": 0,
+        "target_para_status": "active",
+        "raw_xml_verbatim_quote": "...ale renter af gælden fra udbetalingstidspunktet og indtil tilbagebetalingen har fundet sted. Renten er den aktuelt gældende morarente efter rentelovens § 5."
+      }
+    ]
+  },
+  "all_small_sccs_L2_cleaned": [
+    {
+      "size": 4,
+      "docTypes": {
+        "LBKH": 4
+      },
+      "ressorts": {
+        "Sundheds- og Kirkeministeriet": 4
+      },
+      "nodes": [
+        {
+          "accn": "A20160115629",
+          "docType": "LBKH",
+          "shortName": "LBK nr 1156 af 01/09/2016",
+          "title": "Bekendtgørelse af lov om folkekirkens kirkebygninger og kirkegårde",
+          "popularTitle": "",
+          "ressort": "Sundheds- og Kirkeministeriet"
+        },
+        {
+          "accn": "A20200001229",
+          "docType": "LBKH",
+          "shortName": "LBK nr 12 af 08/01/2020",
+          "title": "Bekendtgørelse af lov om valg til menighedsråd",
+          "popularTitle": "",
+          "ressort": "Sundheds- og Kirkeministeriet"
+        },
+        {
+          "accn": "A20230042429",
+          "docType": "LBKH",
+          "shortName": "LBK nr 424 af 19/04/2023",
+          "title": "Bekendtgørelse af lov om folkekirkens økonomi",
+          "popularTitle": "",
+          "ressort": "Sundheds- og Kirkeministeriet"
+        },
+        {
+          "accn": "A20260067529",
+          "docType": "LBKH",
+          "shortName": "LBK nr 675 af 13/07/2026",
+          "title": "Bekendtgørelse af lov om menighedsråd",
+          "popularTitle": "",
+          "ressort": "Sundheds- og Kirkeministeriet"
+        }
+      ],
+      "internal_edges": [
+        {
+          "src": "A20160115629",
+          "dst": "A20260067529",
+          "weight": 1,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 42",
+              "targetPara": "17",
+              "targetStk": 0,
+              "phrase": "lov om menighedsråd",
+              "snippet": "Det udvalg, der er nævnt i § 17 i lov om menighedsråd, skal være til stede ved syn over kirken o"
+            }
+          ]
+        },
+        {
+          "src": "A20200001229",
+          "dst": "A20260067529",
+          "weight": 2,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 3, stk. 8",
+              "targetPara": "6",
+              "targetStk": 0,
+              "phrase": "lov om menighedsråd",
+              "snippet": "konstituerende møde, jf. lov om menighedsråd § 6."
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 5 a, stk. 1",
+              "targetPara": "41",
+              "targetStk": 0,
+              "phrase": "lov om menighedsråd",
+              "snippet": "med menighedsmødet, der afholdes i medfør af § 41 i lov om menighedsråd."
+            }
+          ]
+        },
+        {
+          "src": "A20230042429",
+          "dst": "A20160115629",
+          "weight": 6,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 11, stk. 2",
+              "targetPara": "8",
+              "targetStk": 2,
+              "phrase": "lov om folkekirkens kirkebygninger og kirkegårde",
+              "snippet": "om folkekirkens kirkebygninger og kirkegårde § 8, stk. 2. 3) Udgifter til det særlige syn, der er nævnt i lov om folkekir"
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 11, stk. 2",
+              "targetPara": "33",
+              "targetStk": 0,
+              "phrase": "lov om folkekirkens kirkebygninger og kirkegårde",
+              "snippet": "om folkekirkens kirkebygninger og kirkegårde § 33. 4) Udgifter til den sagkyndige medvirken samt registrering og a"
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 11, stk. 2",
+              "targetPara": "21",
+              "targetStk": 2,
+              "phrase": "lov om folkekirkens kirkebygninger og kirkegårde",
+              "snippet": "om folkekirkens kirkebygninger og kirkegårde § 21, stk. 2 og 3 og § 22 a, stk. 2 og 3."
+            }
+          ]
+        },
+        {
+          "src": "A20230042429",
+          "dst": "A20260067529",
+          "weight": 18,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 1, stk. 2",
+              "targetPara": "42 a",
+              "targetStk": 0,
+              "phrase": "lov om menighedsråd",
+              "snippet": "t samarbejde mellem flere menighedsråd efter §§ 42 a og 43 i lov om menighedsråd kan oprettes som en selvstændig juridisk e"
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 1, stk. 2",
+              "targetPara": "43",
+              "targetStk": 0,
+              "phrase": "lov om menighedsråd",
+              "snippet": "t samarbejde mellem flere menighedsråd efter §§ 42 a og 43 i lov om menighedsråd kan oprettes som en selvstændig juridisk e"
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 5, stk. 7",
+              "targetPara": "43 a",
+              "targetStk": 1,
+              "phrase": "lov om menighedsråd",
+              "snippet": "kan beslutte at iværksætte samarbejde efter § 43 a, stk. 1, i lov om menighedsråd."
+            }
+          ]
+        },
+        {
+          "src": "A20260067529",
+          "dst": "A20200001229",
+          "weight": 2,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 6, stk. 2",
+              "targetPara": "3",
+              "targetStk": 0,
+              "phrase": "lov om valg til menighedsråd",
+              "snippet": "mistet sin valgbarhed på grund af straf, jf. § 3 i lov om valg til menighedsråd, afgøres på dette møde."
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 44 d, stk. 1",
+              "targetPara": "3",
+              "targetStk": 0,
+              "phrase": "lov om valg til menighedsråd",
+              "snippet": "et område, som fællesbestyrelsen dækker, jf. § 3 i lov om valg til menighedsråd, eller som er født medlem af et m"
+            }
+          ]
+        },
+        {
+          "src": "A20260067529",
+          "dst": "A20230042429",
+          "weight": 8,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 42 a, stk. 1",
+              "targetPara": "2",
+              "targetStk": 0,
+              "phrase": "lov om folkekirkens økonomi",
+              "snippet": ", der finansieres af kirkekassen i medfør af § 2 i lov om folkekirkens økonomi. Samarbejderne kan oprettes som se"
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 42 a, stk. 1",
+              "targetPara": "1",
+              "targetStk": 2,
+              "phrase": "lov om folkekirkens økonomi",
+              "snippet": "ke enheder, hvis de opfylder betingelserne i § 1, stk. 2, i lov om folkekirkens økonomi. Selvstændige juridiske enheder k"
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 43, stk. 1",
+              "targetPara": "1",
+              "targetStk": 2,
+              "phrase": "lov om folkekirkens økonomi",
+              "snippet": "ke enheder, hvis de opfylder betingelserne i § 1, stk. 2, i lov om folkekirkens økonomi. Selvstændige juridiske enheder k"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "size": 3,
+      "docTypes": {
+        "BEKH": 3
+      },
+      "ressorts": {
+        "Justitsministeriet": 3
+      },
+      "nodes": [
+        {
+          "accn": "B20170007205",
+          "docType": "BEKH",
+          "shortName": "BEK nr 72 af 18/01/2017",
+          "title": "Bekendtgørelse om behandlingen af sager om modregning af erstatningsbeløb og af bøder for udeblivelse fra afsoning over for indsatte i kriminalforsorgens institutioner (modregningsbekendtgørelsen)",
+          "popularTitle": "Modregningsbekendtgørelsen",
+          "ressort": "Justitsministeriet"
+        },
+        {
+          "accn": "B20180086805",
+          "docType": "BEKH",
+          "shortName": "BEK nr 868 af 25/06/2018",
+          "title": "Bekendtgørelse om behandlingen af sager om konfiskation i kriminalforsorgens institutioner (konfiskationsbekendtgørelsen)",
+          "popularTitle": "Konfiskationsbekendtgørelsen",
+          "ressort": "Justitsministeriet"
+        },
+        {
+          "accn": "B20230112905",
+          "docType": "BEKH",
+          "shortName": "BEK nr 1129 af 17/08/2023",
+          "title": "Bekendtgørelse om udståelse af strafcelle, anvendelse af forhørscelle og behandlingen af disciplinærsager (disciplinærstrafbekendtgørelsen)",
+          "popularTitle": "Disciplinærstrafbekendtgørelsen",
+          "ressort": "Justitsministeriet"
+        }
+      ],
+      "internal_edges": [
+        {
+          "src": "B20170007205",
+          "dst": "B20230112905",
+          "weight": 4,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 3",
+              "targetPara": "5",
+              "targetStk": 0,
+              "phrase": "disciplinærstrafbekendtgørelsens",
+              "snippet": "ndles efter disciplinærstrafbekendtgørelsens §§ 5-9."
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 3",
+              "targetPara": "9",
+              "targetStk": 0,
+              "phrase": "disciplinærstrafbekendtgørelsens",
+              "snippet": "ndles efter disciplinærstrafbekendtgørelsens §§ 5-9."
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 7",
+              "targetPara": "5",
+              "targetStk": 0,
+              "phrase": "disciplinærstrafbekendtgørelsens",
+              "snippet": "ndles efter disciplinærstrafbekendtgørelsens §§ 5-9."
+            }
+          ]
+        },
+        {
+          "src": "B20180086805",
+          "dst": "B20230112905",
+          "weight": 2,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 1, stk. 2",
+              "targetPara": "5",
+              "targetStk": 0,
+              "phrase": "disciplinærstrafbekendtgørelsens",
+              "snippet": "satte efter disciplinærstrafbekendtgørelsens §§ 5-9."
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 1, stk. 2",
+              "targetPara": "9",
+              "targetStk": 0,
+              "phrase": "disciplinærstrafbekendtgørelsens",
+              "snippet": "satte efter disciplinærstrafbekendtgørelsens §§ 5-9."
+            }
+          ]
+        },
+        {
+          "src": "B20230112905",
+          "dst": "B20170007205",
+          "weight": 3,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 8, stk. 2",
+              "targetPara": "4",
+              "targetStk": 0,
+              "phrase": "modregningsbekendtgørelsen",
+              "snippet": "rsorgen i de tilfælde, hvor dette fremgår af § 10, stk. 1, § 4 i modregningsbekendtgørelsen, og § 6 i konfiskationsbekendtgørel"
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 8, stk. 2",
+              "targetPara": "4",
+              "targetStk": 2,
+              "phrase": "modregningsbekendtgørelsen",
+              "snippet": "år fristen for at indgive klage udløber, jf. § 10, stk. 2, samt § 4, stk. 2, i modregningsbekendtgørelsen og § 6, stk. 2, i konfiskationsbek"
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 11",
+              "targetPara": "4",
+              "targetStk": 0,
+              "phrase": "modregningsbekendtgørelsens",
+              "snippet": "gørelsens § 6 og modregningsbekendtgørelsens § 4."
+            }
+          ]
+        },
+        {
+          "src": "B20230112905",
+          "dst": "B20180086805",
+          "weight": 3,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 8, stk. 2",
+              "targetPara": "6",
+              "targetStk": 0,
+              "phrase": "konfiskationsbekendtgørelsen",
+              "snippet": "stk. 1, § 4 i modregningsbekendtgørelsen, og § 6 i konfiskationsbekendtgørelsen, og 6) oplysning om, hvornår fris"
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 8, stk. 2",
+              "targetPara": "6",
+              "targetStk": 2,
+              "phrase": "konfiskationsbekendtgørelsen",
+              "snippet": "§ 4, stk. 2, i modregningsbekendtgørelsen og § 6, stk. 2, i konfiskationsbekendtgørelsen."
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 11",
+              "targetPara": "6",
+              "targetStk": 0,
+              "phrase": "konfiskationsbekendtgørelsens",
+              "snippet": "i henholdsvis konfiskationsbekendtgørelsens § 6 og modregningsbekendtgørelsens § 4."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "docTypes": {
+        "LBKH": 2
+      },
+      "ressorts": {
+        "Forsvarsministeriet": 2
+      },
+      "nodes": [
+        {
+          "accn": "A19800042829",
+          "docType": "LBKH",
+          "shortName": "LBK nr 428 af 30/09/1980",
+          "title": "Bekendtgørelse af Lov om værnepligtens opfyldelse ved bistandsarbejde i udviklingslande",
+          "popularTitle": "",
+          "ressort": "Forsvarsministeriet"
+        },
+        {
+          "accn": "A20060022529",
+          "docType": "LBKH",
+          "shortName": "LBK nr 225 af 13/03/2006",
+          "title": "Bekendtgørelse af værnepligtsloven",
+          "popularTitle": "Værnepligtsloven",
+          "ressort": "Forsvarsministeriet"
+        }
+      ],
+      "internal_edges": [
+        {
+          "src": "A19800042829",
+          "dst": "A20060022529",
+          "weight": 1,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 2, stk. 3",
+              "targetPara": "27",
+              "targetStk": 0,
+              "phrase": "værnepligtsloven",
+              "snippet": "søgning, meddeler vedkommende minister, jfr. § 27 i værnepligtsloven, såfremt beredskabsmæssige hensyn ikke taler"
+            }
+          ]
+        },
+        {
+          "src": "A20060022529",
+          "dst": "A19800042829",
+          "weight": 1,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 11, stk. 1",
+              "targetPara": "4",
+              "targetStk": 1,
+              "phrase": "lov om værnepligtens opfyldelse ved bistandsarbejde i udviklingslande",
+              "snippet": "epligtstjeneste efter § 29 og 6) sager efter § 4, stk. 1, i lov om værnepligtens opfyldelse ved bistandsarbejde i udvikli"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "docTypes": {
+        "LBKH": 2
+      },
+      "ressorts": {
+        "Skatte- og Vækstministeriet": 2
+      },
+      "nodes": [
+        {
+          "accn": "A20200120929",
+          "docType": "LBKH",
+          "shortName": "LBK nr 1209 af 13/08/2020",
+          "title": "Bekendtgørelse af lov om afgifter af spil",
+          "popularTitle": "Spilleafgiftsloven",
+          "ressort": "Skatte- og Vækstministeriet"
+        },
+        {
+          "accn": "A20250118229",
+          "docType": "LBKH",
+          "shortName": "LBK nr 1182 af 22/09/2025",
+          "title": "Bekendtgørelse af lov om spil",
+          "popularTitle": "Spilleloven",
+          "ressort": "Skatte- og Vækstministeriet"
+        }
+      ],
+      "internal_edges": [
+        {
+          "src": "A20200120929",
+          "dst": "A20250118229",
+          "weight": 9,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 2",
+              "targetPara": "6",
+              "targetStk": 0,
+              "phrase": "lov om spil",
+              "snippet": "n af tilladelse til udbud af lotterier efter § 6 i lov om spil skal af gevinster betale en afgift på 15 pct. bere"
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 3",
+              "targetPara": "8",
+              "targetStk": 0,
+              "phrase": "lov om spil",
+              "snippet": "tilladelse til udbud af klasselotteri efter § 8 i lov om spil skal af gevinster betale en afgift på 15 pct. bere"
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 5",
+              "targetPara": "10",
+              "targetStk": 0,
+              "phrase": "lov om spil",
+              "snippet": "ydere af almennyttige lotterier udbudt efter § 10 i lov om spil skal af gevinster betale en afgift på 17,5 pct. Fo"
+            }
+          ]
+        },
+        {
+          "src": "A20250118229",
+          "dst": "A20200120929",
+          "weight": 5,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 42, stk. 3",
+              "targetPara": "6",
+              "targetStk": 0,
+              "phrase": "lov om afgifter af spil",
+              "snippet": "lenderårs afgiftspligtige spilleindtægt, jf. §§ 6 og 11 i lov om afgifter af spil, til spillemyndigheden, jf. dog stk. 4"
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 42, stk. 3",
+              "targetPara": "11",
+              "targetStk": 0,
+              "phrase": "lov om afgifter af spil",
+              "snippet": "lenderårs afgiftspligtige spilleindtægt, jf. §§ 6 og 11 i lov om afgifter af spil, til spillemyndigheden, jf. dog stk. 4"
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 42 b",
+              "targetPara": "10",
+              "targetStk": 0,
+              "phrase": "lov om afgifter af spil",
+              "snippet": "nderårets afgiftspligtige spilleindtægt, jf. § 10 i lov om afgifter af spil, til spillemyndigheden. Gebyret skal b"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "docTypes": {
+        "LBKH": 2
+      },
+      "ressorts": {
+        "Forsknings-, Uddannelses- og Digitaliseringsministeriet": 2
+      },
+      "nodes": [
+        {
+          "accn": "A20190079129",
+          "docType": "LBKH",
+          "shortName": "LBK nr 791 af 09/08/2019",
+          "title": "Bekendtgørelse af lov om befordringsrabat til studerende ved videregående uddannelser",
+          "popularTitle": "",
+          "ressort": "Forsknings-, Uddannelses- og Digitaliseringsministeriet"
+        },
+        {
+          "accn": "A20230039529",
+          "docType": "LBKH",
+          "shortName": "LBK nr 395 af 13/04/2023",
+          "title": "Bekendtgørelse af lov om statens uddannelsesstøtte (SU-loven)",
+          "popularTitle": "SU-loven",
+          "ressort": "Forsknings-, Uddannelses- og Digitaliseringsministeriet"
+        }
+      ],
+      "internal_edges": [
+        {
+          "src": "A20190079129",
+          "dst": "A20230039529",
+          "weight": 1,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 1, stk. 3",
+              "targetPara": "15",
+              "targetStk": 0,
+              "phrase": "SU-lovens",
+              "snippet": "til statens uddannelsesstøtte, jf. SU-lovens § 15."
+            }
+          ]
+        },
+        {
+          "src": "A20230039529",
+          "dst": "A20190079129",
+          "weight": 1,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 23, stk. 3",
+              "targetPara": "4 a",
+              "targetStk": 0,
+              "phrase": "lov om befordringsrabat til studerende ved videregående uddannelser",
+              "snippet": "annelsessøgende i ungdomsuddannelser m.v. og § 4 a i lov om befordringsrabat til studerende ved videregående uddann"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "docTypes": {
+        "LBKH": 2
+      },
+      "ressorts": {
+        "By-, Land- og Transportministeriet": 1,
+        "Finansministeriet": 1
+      },
+      "nodes": [
+        {
+          "accn": "A20250053629",
+          "docType": "LBKH",
+          "shortName": "LBK nr 536 af 19/05/2025",
+          "title": "Bekendtgørelse af lov om letbane på Ring 3",
+          "popularTitle": "",
+          "ressort": "By-, Land- og Transportministeriet"
+        },
+        {
+          "accn": "A20250056929",
+          "docType": "LBKH",
+          "shortName": "LBK nr 569 af 19/05/2025",
+          "title": "Bekendtgørelse af lov om Metroselskabet I/S og Udviklingsselskabet By & Havn I/S",
+          "popularTitle": "",
+          "ressort": "Finansministeriet"
+        }
+      ],
+      "internal_edges": [
+        {
+          "src": "A20250053629",
+          "dst": "A20250056929",
+          "weight": 1,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 5, stk. 1",
+              "targetPara": "8",
+              "targetStk": 4,
+              "phrase": "lov om Metroselskabet I/S og Udviklingsselskabet By & Havn I/S",
+              "snippet": "ge direktion i Hovedstadens Letbane I/S, jf. § 8, stk. 4, i lov om Metroselskabet I/S og Udviklingsselskabet By & Havn I/"
+            }
+          ]
+        },
+        {
+          "src": "A20250056929",
+          "dst": "A20250053629",
+          "weight": 4,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 8, stk. 2",
+              "targetPara": "5",
+              "targetStk": 3,
+              "phrase": "lov om letbane på Ring 3",
+              "snippet": "g vedligeholdelse af letbanen på Ring 3, jf. § 5, stk. 3-5, i lov om letbane på Ring 3."
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 8, stk. 2",
+              "targetPara": "5",
+              "targetStk": 4,
+              "phrase": "lov om letbane på Ring 3",
+              "snippet": "g vedligeholdelse af letbanen på Ring 3, jf. § 5, stk. 3-5, i lov om letbane på Ring 3."
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 8, stk. 2",
+              "targetPara": "5",
+              "targetStk": 5,
+              "phrase": "lov om letbane på Ring 3",
+              "snippet": "g vedligeholdelse af letbanen på Ring 3, jf. § 5, stk. 3-5, i lov om letbane på Ring 3."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "docTypes": {
+        "LBKH": 2
+      },
+      "ressorts": {
+        "Økonomi- og Indenrigsministeriet": 2
+      },
+      "nodes": [
+        {
+          "accn": "A20250110729",
+          "docType": "LBKH",
+          "shortName": "LBK nr 1107 af 15/09/2025",
+          "title": "Bekendtgørelse af lov om private bidrag til politiske partier og offentliggørelse af politiske partiers regnskaber (partiregnskabsloven)",
+          "popularTitle": "Partiregnskabsloven",
+          "ressort": "Økonomi- og Indenrigsministeriet"
+        },
+        {
+          "accn": "A20250116529",
+          "docType": "LBKH",
+          "shortName": "LBK nr 1165 af 25/09/2025",
+          "title": "Bekendtgørelse af lov om økonomisk støtte til politiske partier m.v. (partistøtteloven)",
+          "popularTitle": "Partistøtteloven",
+          "ressort": "Økonomi- og Indenrigsministeriet"
+        }
+      ],
+      "internal_edges": [
+        {
+          "src": "A20250110729",
+          "dst": "A20250116529",
+          "weight": 2,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 2 b, stk. 1",
+              "targetPara": "3",
+              "targetStk": 0,
+              "phrase": "lov om økonomisk støtte til politiske partier m.v.",
+              "snippet": "ler ikke ønsker at få udbetalt tilskud efter § 3 i lov om økonomisk støtte til politiske partier m.v., skal til r"
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 2 b, stk. 2",
+              "targetPara": "4",
+              "targetStk": 0,
+              "phrase": "lov om økonomisk støtte til politiske partier m.v.",
+              "snippet": "ler ikke ønsker at få udbetalt tilskud efter § 4 i lov om økonomisk støtte til politiske partier m.v., skal til k"
+            }
+          ]
+        },
+        {
+          "src": "A20250116529",
+          "dst": "A20250110729",
+          "weight": 1,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 7 b, stk. 1",
+              "targetPara": "3",
+              "targetStk": 0,
+              "phrase": "lov om private bidrag til politiske partier og offentliggørelse af politiske par",
+              "snippet": "For politiske partier, der er omfattet af § 3 i lov om private bidrag til politiske partier og offentliggørels"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "docTypes": {
+        "BEKH": 2
+      },
+      "ressorts": {
+        "Sundheds- og Kirkeministeriet": 2
+      },
+      "nodes": [
+        {
+          "accn": "B20150082705",
+          "docType": "BEKH",
+          "shortName": "BEK nr 827 af 02/07/2015",
+          "title": "Bekendtgørelse om tilladelse til og kontrol med håndtering af humane væv og celler",
+          "popularTitle": "",
+          "ressort": "Sundheds- og Kirkeministeriet"
+        },
+        {
+          "accn": "B20190005805",
+          "docType": "BEKH",
+          "shortName": "BEK nr 58 af 18/01/2019",
+          "title": "Bekendtgørelse om kvalitet og sikkerhed ved håndtering af humane væv og celler",
+          "popularTitle": "Vævsbekendtgørelsen",
+          "ressort": "Sundheds- og Kirkeministeriet"
+        }
+      ],
+      "internal_edges": [
+        {
+          "src": "B20150082705",
+          "dst": "B20190005805",
+          "weight": 1,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 3",
+              "targetPara": "16",
+              "targetStk": 0,
+              "phrase": "vævsbekendtgørelsen",
+              "snippet": "om sporbarhed i vævslovens § 12 og kravene i § 16 i vævsbekendtgørelsen og 2) opfylder kvalitets- og sikkerhedssta"
+            }
+          ]
+        },
+        {
+          "src": "B20190005805",
+          "dst": "B20150082705",
+          "weight": 2,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 5, stk. 1",
+              "targetPara": "4",
+              "targetStk": 0,
+              "phrase": "Bekendtgørelse om tilladelse til og kontrol med håndtering af humane væv og cell",
+              "snippet": "svarlige myndigheder i henhold til kravene i § 4 og § 11 i Bekendtgørelse om tilladelse til og kontrol med håndtering af"
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 5, stk. 1",
+              "targetPara": "11",
+              "targetStk": 0,
+              "phrase": "Bekendtgørelse om tilladelse til og kontrol med håndtering af humane væv og cell",
+              "snippet": "svarlige myndigheder i henhold til kravene i § 4 og § 11 i Bekendtgørelse om tilladelse til og kontrol med håndtering af"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "docTypes": {
+        "BEKH": 2
+      },
+      "ressorts": {
+        "Social- og Boligministeriet": 2
+      },
+      "nodes": [
+        {
+          "accn": "B20190139905",
+          "docType": "BEKH",
+          "shortName": "BEK nr 1399 af 12/12/2019",
+          "title": "Bekendtgørelse om bygningsreglement 2018 (BR18)",
+          "popularTitle": "",
+          "ressort": "Social- og Boligministeriet"
+        },
+        {
+          "accn": "B20230169305",
+          "docType": "BEKH",
+          "shortName": "BEK nr 1693 af 12/12/2023",
+          "title": "Bekendtgørelse om certificeringsordninger for dokumentation af tekniske forhold i bygningsreglementet",
+          "popularTitle": "",
+          "ressort": "Social- og Boligministeriet"
+        }
+      ],
+      "internal_edges": [
+        {
+          "src": "B20190139905",
+          "dst": "B20230169305",
+          "weight": 4,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 17, stk. 1",
+              "targetPara": "12",
+              "targetStk": 0,
+              "phrase": "bekendtgørelse om certificeringsordninger for dokumentation af tekniske forhold ",
+              "snippet": ", der er certificeret i overensstemmelse med § 12 i bekendtgørelse om certificeringsordninger for dokumentation af"
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 17, stk. 1",
+              "targetPara": "13",
+              "targetStk": 0,
+              "phrase": "bekendtgørelse om certificeringsordninger for dokumentation af tekniske forhold ",
+              "snippet": ", der er certificeret i overensstemmelse med § 13 i bekendtgørelse om certificeringsordninger for dokumentation af"
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 17, stk. 2",
+              "targetPara": "14",
+              "targetStk": 0,
+              "phrase": "bekendtgørelse om certificeringsordninger for dokumentation af tekniske forhold ",
+              "snippet": "on af tekniske forhold i bygningsreglementet § 14."
+            }
+          ]
+        },
+        {
+          "src": "B20230169305",
+          "dst": "B20190139905",
+          "weight": 7,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 1, stk. 1",
+              "targetPara": "16",
+              "targetStk": 0,
+              "phrase": "bekendtgørelse om bygningsreglement 2018",
+              "snippet": "f. bekendtgørelse om bygningsreglement 2018, §§ 16, 17, 20 og 21 samt §§ 489, stk. 6 og 493, stk. 3 og 5, hvor kommunalbestyrelsen vurdere, at der skal inddrages en cert"
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 1, stk. 1",
+              "targetPara": "17",
+              "targetStk": 0,
+              "phrase": "bekendtgørelse om bygningsreglement 2018",
+              "snippet": "f. bekendtgørelse om bygningsreglement 2018, §§ 16, 17, 20 og 21 samt §§ 489, stk. 6 og 493, stk. 3 og 5, hvor kommunalbestyrelsen vurdere, at der skal inddrages en cert"
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 1, stk. 1",
+              "targetPara": "20",
+              "targetStk": 0,
+              "phrase": "bekendtgørelse om bygningsreglement 2018",
+              "snippet": "f. bekendtgørelse om bygningsreglement 2018, §§ 16, 17, 20 og 21 samt §§ 489, stk. 6 og 493, stk. 3 og 5, hvor kommunalbestyrelsen vurdere, at der skal inddrages en cert"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "docTypes": {
+        "BEKH": 2
+      },
+      "ressorts": {
+        "Beskæftigelses- og Ligestillingsministeriet": 2
+      },
+      "nodes": [
+        {
+          "accn": "B20220111505",
+          "docType": "BEKH",
+          "shortName": "BEK nr 1115 af 24/06/2022",
+          "title": "Bekendtgørelse om førtidig udbetaling af feriemidler ved en ansøgningsrunde i 2021",
+          "popularTitle": "",
+          "ressort": "Beskæftigelses- og Ligestillingsministeriet"
+        },
+        {
+          "accn": "B20230159905",
+          "docType": "BEKH",
+          "shortName": "BEK nr 1599 af 12/12/2023",
+          "title": "Bekendtgørelse om forvaltning og administration af tilgodehavende feriemidler",
+          "popularTitle": "",
+          "ressort": "Beskæftigelses- og Ligestillingsministeriet"
+        }
+      ],
+      "internal_edges": [
+        {
+          "src": "B20220111505",
+          "dst": "B20230159905",
+          "weight": 1,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 1, stk. 1",
+              "targetPara": "10",
+              "targetStk": 0,
+              "phrase": "bekendtgørelse om forvaltning og administration af tilgodehavende feriemidler",
+              "snippet": "nistration af tilgodehavende feriemidler, og § 10, i bekendtgørelse om forvaltning og administration af tilgodehav"
+            }
+          ]
+        },
+        {
+          "src": "B20230159905",
+          "dst": "B20220111505",
+          "weight": 2,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 8, stk. 4",
+              "targetPara": "10",
+              "targetStk": 0,
+              "phrase": "bekendtgørelse om førtidig udbetaling af feriemidler ved en ansøgningsrunde i 20",
+              "snippet": "e herom i denne bekendtgørelses § 16, samt i §§ 10-11 i bekendtgørelse om førtidig udbetaling af feriemidler ved en an"
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 8, stk. 4",
+              "targetPara": "11",
+              "targetStk": 0,
+              "phrase": "bekendtgørelse om førtidig udbetaling af feriemidler ved en ansøgningsrunde i 20",
+              "snippet": "e herom i denne bekendtgørelses § 16, samt i §§ 10-11 i bekendtgørelse om førtidig udbetaling af feriemidler ved en an"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "docTypes": {
+        "BEKH": 2
+      },
+      "ressorts": {
+        "By-, Land- og Transportministeriet": 2
+      },
+      "nodes": [
+        {
+          "accn": "B20260071805",
+          "docType": "BEKH",
+          "shortName": "BEK nr 718 af 20/08/2026",
+          "title": "Bekendtgørelse om kørekort",
+          "popularTitle": "Kørekortbekendtgørelsen",
+          "ressort": "By-, Land- og Transportministeriet"
+        },
+        {
+          "accn": "B20260073105",
+          "docType": "BEKH",
+          "shortName": "BEK nr 731 af 20/08/2026",
+          "title": "Bekendtgørelse om køreuddannelser og køreprøver",
+          "popularTitle": "",
+          "ressort": "By-, Land- og Transportministeriet"
+        }
+      ],
+      "internal_edges": [
+        {
+          "src": "B20260071805",
+          "dst": "B20260073105",
+          "weight": 1,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 66, stk. 3",
+              "targetPara": "54",
+              "targetStk": 4,
+              "phrase": "bekendtgørelse om køreuddannelser og køreprøver",
+              "snippet": "ndtgørelse om køreuddannelser og køreprøver. § 54, stk. 4, i bekendtgørelse om køreuddannelser og køreprøver, finder tilsv"
+            }
+          ]
+        },
+        {
+          "src": "B20260073105",
+          "dst": "B20260071805",
+          "weight": 9,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 39, stk. 2",
+              "targetPara": "42",
+              "targetStk": 1,
+              "phrase": "kørekortbekendtgørelsens",
+              "snippet": "il kategori A2, jf. kørekortbekendtgørelsens § 42, stk. 1, nr. 1, og kategori A, jf. kørekortbekendtgørelsens § 43, stk. 1, nr. 2"
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 39, stk. 2",
+              "targetPara": "43",
+              "targetStk": 1,
+              "phrase": "kørekortbekendtgørelsens",
+              "snippet": "og kategori A, jf. kørekortbekendtgørelsens § 43, stk. 1, nr. 2, og stk. 2, består kun af en praktisk prøve. Det samme gælder fo"
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 39, stk. 2",
+              "targetPara": "20",
+              "targetStk": 2,
+              "phrase": "kørekortbekendtgørelsens",
+              "snippet": "øve, der er nævnt i kørekortbekendtgørelsens § 20, stk. 2 (særlig uddannelse til B+)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "docTypes": {
+        "BEKH": 2
+      },
+      "ressorts": {
+        "Sundheds- og Kirkeministeriet": 2
+      },
+      "nodes": [
+        {
+          "accn": "B20250138405",
+          "docType": "BEKH",
+          "shortName": "BEK nr 1384 af 18/11/2025",
+          "title": "Bekendtgørelse om ioniserende stråling og strålebeskyttelse",
+          "popularTitle": "Strålebeskyttelsesbekendtgørelsen",
+          "ressort": "Sundheds- og Kirkeministeriet"
+        },
+        {
+          "accn": "B20250138505",
+          "docType": "BEKH",
+          "shortName": "BEK nr 1385 af 18/11/2025",
+          "title": "Bekendtgørelse om radioaktive stoffer",
+          "popularTitle": "Radioaktivitetsbekendtgørelsen",
+          "ressort": "Sundheds- og Kirkeministeriet"
+        }
+      ],
+      "internal_edges": [
+        {
+          "src": "B20250138405",
+          "dst": "B20250138505",
+          "weight": 1,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 1, stk. 5",
+              "targetPara": "7",
+              "targetStk": 0,
+              "phrase": "bekendtgørelse om radioaktive stoffer",
+              "snippet": "stoffer, der kræver tilladelse i henhold til § 7 i bekendtgørelse om radioaktive stoffer."
+            }
+          ]
+        },
+        {
+          "src": "B20250138505",
+          "dst": "B20250138405",
+          "weight": 3,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 6, stk. 1",
+              "targetPara": "1",
+              "targetStk": 5,
+              "phrase": "bekendtgørelse om ioniserende stråling og strålebeskyttelse",
+              "snippet": "ns krav ikke er gældende for materialet, jf. § 1, stk. 5, i bekendtgørelse om ioniserende stråling og strålebeskyttelse,"
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 50",
+              "targetPara": "44",
+              "targetStk": 0,
+              "phrase": "bekendtgørelse om ioniserende stråling og strålebeskyttelse",
+              "snippet": "Ved et kontrolleret område, jf. § 44 i bekendtgørelse om ioniserende stråling og strålebeskyttelse, s"
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 51",
+              "targetPara": "45",
+              "targetStk": 0,
+              "phrase": "bekendtgørelse om ioniserende stråling og strålebeskyttelse",
+              "snippet": "Ved et overvåget område, jf. § 45 i bekendtgørelse om ioniserende stråling og strålebeskyttelse, s"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "docTypes": {
+        "BEKH": 2
+      },
+      "ressorts": {
+        "Erhvervsministeriet": 2
+      },
+      "nodes": [
+        {
+          "accn": "B20250170205",
+          "docType": "BEKH",
+          "shortName": "BEK nr 1702 af 17/12/2025",
+          "title": "Bekendtgørelse om sikkerhed for gasanlæg",
+          "popularTitle": "",
+          "ressort": "Erhvervsministeriet"
+        },
+        {
+          "accn": "B20250170305",
+          "docType": "BEKH",
+          "shortName": "BEK nr 1703 af 17/12/2025",
+          "title": "Bekendtgørelse om sikkerhed for rørledninger til gas",
+          "popularTitle": "",
+          "ressort": "Erhvervsministeriet"
+        }
+      ],
+      "internal_edges": [
+        {
+          "src": "B20250170205",
+          "dst": "B20250170305",
+          "weight": 1,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 8",
+              "targetPara": "8",
+              "targetStk": 0,
+              "phrase": "bekendtgørelse om sikkerhed for rørledninger til gas",
+              "snippet": "ler ændres i sammenhæng med gasanlægget, jf. § 8 i bekendtgørelse om sikkerhed for rørledninger til gas."
+            }
+          ]
+        },
+        {
+          "src": "B20250170305",
+          "dst": "B20250170205",
+          "weight": 1,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 8",
+              "targetPara": "8",
+              "targetStk": 0,
+              "phrase": "bekendtgørelse om sikkerhed for gasanlæg",
+              "snippet": "s sammen med anmeldelsen af gasanlægget, jf. § 8 i bekendtgørelse om sikkerhed for gasanlæg."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "all_small_sccs_L2_raw": [
+    {
+      "size": 4,
+      "docTypes": {
+        "LBKH": 4
+      },
+      "ressorts": {
+        "Sundheds- og Kirkeministeriet": 4
+      },
+      "nodes": [
+        {
+          "accn": "A20160115629",
+          "docType": "LBKH",
+          "shortName": "LBK nr 1156 af 01/09/2016",
+          "title": "Bekendtgørelse af lov om folkekirkens kirkebygninger og kirkegårde",
+          "popularTitle": "",
+          "ressort": "Sundheds- og Kirkeministeriet"
+        },
+        {
+          "accn": "A20200001229",
+          "docType": "LBKH",
+          "shortName": "LBK nr 12 af 08/01/2020",
+          "title": "Bekendtgørelse af lov om valg til menighedsråd",
+          "popularTitle": "",
+          "ressort": "Sundheds- og Kirkeministeriet"
+        },
+        {
+          "accn": "A20230042429",
+          "docType": "LBKH",
+          "shortName": "LBK nr 424 af 19/04/2023",
+          "title": "Bekendtgørelse af lov om folkekirkens økonomi",
+          "popularTitle": "",
+          "ressort": "Sundheds- og Kirkeministeriet"
+        },
+        {
+          "accn": "A20260067529",
+          "docType": "LBKH",
+          "shortName": "LBK nr 675 af 13/07/2026",
+          "title": "Bekendtgørelse af lov om menighedsråd",
+          "popularTitle": "",
+          "ressort": "Sundheds- og Kirkeministeriet"
+        }
+      ],
+      "internal_edges": [
+        {
+          "src": "A20160115629",
+          "dst": "A20260067529",
+          "weight": 1,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 42",
+              "targetPara": "17",
+              "targetStk": 0,
+              "phrase": "lov om menighedsråd",
+              "snippet": "Det udvalg, der er nævnt i § 17 i lov om menighedsråd, skal være til stede ved syn over kirken o"
+            }
+          ]
+        },
+        {
+          "src": "A20200001229",
+          "dst": "A20260067529",
+          "weight": 2,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 3, stk. 8",
+              "targetPara": "6",
+              "targetStk": 0,
+              "phrase": "lov om menighedsråd",
+              "snippet": "konstituerende møde, jf. lov om menighedsråd § 6."
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 5 a, stk. 1",
+              "targetPara": "41",
+              "targetStk": 0,
+              "phrase": "lov om menighedsråd",
+              "snippet": "med menighedsmødet, der afholdes i medfør af § 41 i lov om menighedsråd."
+            }
+          ]
+        },
+        {
+          "src": "A20230042429",
+          "dst": "A20160115629",
+          "weight": 6,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 11, stk. 2",
+              "targetPara": "8",
+              "targetStk": 2,
+              "phrase": "lov om folkekirkens kirkebygninger og kirkegårde",
+              "snippet": "om folkekirkens kirkebygninger og kirkegårde § 8, stk. 2. 3) Udgifter til det særlige syn, der er nævnt i lov om folkekir"
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 11, stk. 2",
+              "targetPara": "33",
+              "targetStk": 0,
+              "phrase": "lov om folkekirkens kirkebygninger og kirkegårde",
+              "snippet": "om folkekirkens kirkebygninger og kirkegårde § 33. 4) Udgifter til den sagkyndige medvirken samt registrering og a"
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 11, stk. 2",
+              "targetPara": "21",
+              "targetStk": 2,
+              "phrase": "lov om folkekirkens kirkebygninger og kirkegårde",
+              "snippet": "om folkekirkens kirkebygninger og kirkegårde § 21, stk. 2 og 3 og § 22 a, stk. 2 og 3."
+            }
+          ]
+        },
+        {
+          "src": "A20230042429",
+          "dst": "A20260067529",
+          "weight": 18,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 1, stk. 2",
+              "targetPara": "42 a",
+              "targetStk": 0,
+              "phrase": "lov om menighedsråd",
+              "snippet": "t samarbejde mellem flere menighedsråd efter §§ 42 a og 43 i lov om menighedsråd kan oprettes som en selvstændig juridisk e"
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 1, stk. 2",
+              "targetPara": "43",
+              "targetStk": 0,
+              "phrase": "lov om menighedsråd",
+              "snippet": "t samarbejde mellem flere menighedsråd efter §§ 42 a og 43 i lov om menighedsråd kan oprettes som en selvstændig juridisk e"
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 5, stk. 7",
+              "targetPara": "43 a",
+              "targetStk": 1,
+              "phrase": "lov om menighedsråd",
+              "snippet": "kan beslutte at iværksætte samarbejde efter § 43 a, stk. 1, i lov om menighedsråd."
+            }
+          ]
+        },
+        {
+          "src": "A20260067529",
+          "dst": "A20200001229",
+          "weight": 2,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 6, stk. 2",
+              "targetPara": "3",
+              "targetStk": 0,
+              "phrase": "lov om valg til menighedsråd",
+              "snippet": "mistet sin valgbarhed på grund af straf, jf. § 3 i lov om valg til menighedsråd, afgøres på dette møde."
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 44 d, stk. 1",
+              "targetPara": "3",
+              "targetStk": 0,
+              "phrase": "lov om valg til menighedsråd",
+              "snippet": "et område, som fællesbestyrelsen dækker, jf. § 3 i lov om valg til menighedsråd, eller som er født medlem af et m"
+            }
+          ]
+        },
+        {
+          "src": "A20260067529",
+          "dst": "A20230042429",
+          "weight": 8,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 42 a, stk. 1",
+              "targetPara": "2",
+              "targetStk": 0,
+              "phrase": "lov om folkekirkens økonomi",
+              "snippet": ", der finansieres af kirkekassen i medfør af § 2 i lov om folkekirkens økonomi. Samarbejderne kan oprettes som se"
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 42 a, stk. 1",
+              "targetPara": "1",
+              "targetStk": 2,
+              "phrase": "lov om folkekirkens økonomi",
+              "snippet": "ke enheder, hvis de opfylder betingelserne i § 1, stk. 2, i lov om folkekirkens økonomi. Selvstændige juridiske enheder k"
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 43, stk. 1",
+              "targetPara": "1",
+              "targetStk": 2,
+              "phrase": "lov om folkekirkens økonomi",
+              "snippet": "ke enheder, hvis de opfylder betingelserne i § 1, stk. 2, i lov om folkekirkens økonomi. Selvstændige juridiske enheder k"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "size": 3,
+      "docTypes": {
+        "BEKH": 3
+      },
+      "ressorts": {
+        "Justitsministeriet": 3
+      },
+      "nodes": [
+        {
+          "accn": "B20170007205",
+          "docType": "BEKH",
+          "shortName": "BEK nr 72 af 18/01/2017",
+          "title": "Bekendtgørelse om behandlingen af sager om modregning af erstatningsbeløb og af bøder for udeblivelse fra afsoning over for indsatte i kriminalforsorgens institutioner (modregningsbekendtgørelsen)",
+          "popularTitle": "Modregningsbekendtgørelsen",
+          "ressort": "Justitsministeriet"
+        },
+        {
+          "accn": "B20180086805",
+          "docType": "BEKH",
+          "shortName": "BEK nr 868 af 25/06/2018",
+          "title": "Bekendtgørelse om behandlingen af sager om konfiskation i kriminalforsorgens institutioner (konfiskationsbekendtgørelsen)",
+          "popularTitle": "Konfiskationsbekendtgørelsen",
+          "ressort": "Justitsministeriet"
+        },
+        {
+          "accn": "B20230112905",
+          "docType": "BEKH",
+          "shortName": "BEK nr 1129 af 17/08/2023",
+          "title": "Bekendtgørelse om udståelse af strafcelle, anvendelse af forhørscelle og behandlingen af disciplinærsager (disciplinærstrafbekendtgørelsen)",
+          "popularTitle": "Disciplinærstrafbekendtgørelsen",
+          "ressort": "Justitsministeriet"
+        }
+      ],
+      "internal_edges": [
+        {
+          "src": "B20170007205",
+          "dst": "B20230112905",
+          "weight": 4,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 3",
+              "targetPara": "5",
+              "targetStk": 0,
+              "phrase": "disciplinærstrafbekendtgørelsens",
+              "snippet": "ndles efter disciplinærstrafbekendtgørelsens §§ 5-9."
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 3",
+              "targetPara": "9",
+              "targetStk": 0,
+              "phrase": "disciplinærstrafbekendtgørelsens",
+              "snippet": "ndles efter disciplinærstrafbekendtgørelsens §§ 5-9."
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 7",
+              "targetPara": "5",
+              "targetStk": 0,
+              "phrase": "disciplinærstrafbekendtgørelsens",
+              "snippet": "ndles efter disciplinærstrafbekendtgørelsens §§ 5-9."
+            }
+          ]
+        },
+        {
+          "src": "B20180086805",
+          "dst": "B20230112905",
+          "weight": 2,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 1, stk. 2",
+              "targetPara": "5",
+              "targetStk": 0,
+              "phrase": "disciplinærstrafbekendtgørelsens",
+              "snippet": "satte efter disciplinærstrafbekendtgørelsens §§ 5-9."
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 1, stk. 2",
+              "targetPara": "9",
+              "targetStk": 0,
+              "phrase": "disciplinærstrafbekendtgørelsens",
+              "snippet": "satte efter disciplinærstrafbekendtgørelsens §§ 5-9."
+            }
+          ]
+        },
+        {
+          "src": "B20230112905",
+          "dst": "B20170007205",
+          "weight": 5,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 8, stk. 2",
+              "targetPara": "10",
+              "targetStk": 1,
+              "phrase": "modregningsbekendtgørelsen",
+              "snippet": "rsorgen i de tilfælde, hvor dette fremgår af § 10, stk. 1, § 4 i modregningsbekendtgørelsen, og § 6 i konfiskationsbekendtgørel"
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 8, stk. 2",
+              "targetPara": "4",
+              "targetStk": 0,
+              "phrase": "modregningsbekendtgørelsen",
+              "snippet": "rsorgen i de tilfælde, hvor dette fremgår af § 10, stk. 1, § 4 i modregningsbekendtgørelsen, og § 6 i konfiskationsbekendtgørel"
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 8, stk. 2",
+              "targetPara": "10",
+              "targetStk": 2,
+              "phrase": "modregningsbekendtgørelsen",
+              "snippet": "år fristen for at indgive klage udløber, jf. § 10, stk. 2, samt § 4, stk. 2, i modregningsbekendtgørelsen og § 6, stk. 2, i konfiskationsbek"
+            }
+          ]
+        },
+        {
+          "src": "B20230112905",
+          "dst": "B20180086805",
+          "weight": 3,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 8, stk. 2",
+              "targetPara": "6",
+              "targetStk": 0,
+              "phrase": "konfiskationsbekendtgørelsen",
+              "snippet": "stk. 1, § 4 i modregningsbekendtgørelsen, og § 6 i konfiskationsbekendtgørelsen, og 6) oplysning om, hvornår fris"
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 8, stk. 2",
+              "targetPara": "6",
+              "targetStk": 2,
+              "phrase": "konfiskationsbekendtgørelsen",
+              "snippet": "§ 4, stk. 2, i modregningsbekendtgørelsen og § 6, stk. 2, i konfiskationsbekendtgørelsen."
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 11",
+              "targetPara": "6",
+              "targetStk": 0,
+              "phrase": "konfiskationsbekendtgørelsens",
+              "snippet": "i henholdsvis konfiskationsbekendtgørelsens § 6 og modregningsbekendtgørelsens § 4."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "docTypes": {
+        "LBKH": 2
+      },
+      "ressorts": {
+        "Forsvarsministeriet": 2
+      },
+      "nodes": [
+        {
+          "accn": "A19800042829",
+          "docType": "LBKH",
+          "shortName": "LBK nr 428 af 30/09/1980",
+          "title": "Bekendtgørelse af Lov om værnepligtens opfyldelse ved bistandsarbejde i udviklingslande",
+          "popularTitle": "",
+          "ressort": "Forsvarsministeriet"
+        },
+        {
+          "accn": "A20060022529",
+          "docType": "LBKH",
+          "shortName": "LBK nr 225 af 13/03/2006",
+          "title": "Bekendtgørelse af værnepligtsloven",
+          "popularTitle": "Værnepligtsloven",
+          "ressort": "Forsvarsministeriet"
+        }
+      ],
+      "internal_edges": [
+        {
+          "src": "A19800042829",
+          "dst": "A20060022529",
+          "weight": 1,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 2, stk. 3",
+              "targetPara": "27",
+              "targetStk": 0,
+              "phrase": "værnepligtsloven",
+              "snippet": "søgning, meddeler vedkommende minister, jfr. § 27 i værnepligtsloven, såfremt beredskabsmæssige hensyn ikke taler"
+            }
+          ]
+        },
+        {
+          "src": "A20060022529",
+          "dst": "A19800042829",
+          "weight": 1,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 11, stk. 1",
+              "targetPara": "4",
+              "targetStk": 1,
+              "phrase": "lov om værnepligtens opfyldelse ved bistandsarbejde i udviklingslande",
+              "snippet": "epligtstjeneste efter § 29 og 6) sager efter § 4, stk. 1, i lov om værnepligtens opfyldelse ved bistandsarbejde i udvikli"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "docTypes": {
+        "LBKH": 2
+      },
+      "ressorts": {
+        "Skatte- og Vækstministeriet": 2
+      },
+      "nodes": [
+        {
+          "accn": "A20200120929",
+          "docType": "LBKH",
+          "shortName": "LBK nr 1209 af 13/08/2020",
+          "title": "Bekendtgørelse af lov om afgifter af spil",
+          "popularTitle": "Spilleafgiftsloven",
+          "ressort": "Skatte- og Vækstministeriet"
+        },
+        {
+          "accn": "A20250118229",
+          "docType": "LBKH",
+          "shortName": "LBK nr 1182 af 22/09/2025",
+          "title": "Bekendtgørelse af lov om spil",
+          "popularTitle": "Spilleloven",
+          "ressort": "Skatte- og Vækstministeriet"
+        }
+      ],
+      "internal_edges": [
+        {
+          "src": "A20200120929",
+          "dst": "A20250118229",
+          "weight": 9,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 2",
+              "targetPara": "6",
+              "targetStk": 0,
+              "phrase": "lov om spil",
+              "snippet": "n af tilladelse til udbud af lotterier efter § 6 i lov om spil skal af gevinster betale en afgift på 15 pct. bere"
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 3",
+              "targetPara": "8",
+              "targetStk": 0,
+              "phrase": "lov om spil",
+              "snippet": "tilladelse til udbud af klasselotteri efter § 8 i lov om spil skal af gevinster betale en afgift på 15 pct. bere"
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 5",
+              "targetPara": "10",
+              "targetStk": 0,
+              "phrase": "lov om spil",
+              "snippet": "ydere af almennyttige lotterier udbudt efter § 10 i lov om spil skal af gevinster betale en afgift på 17,5 pct. Fo"
+            }
+          ]
+        },
+        {
+          "src": "A20250118229",
+          "dst": "A20200120929",
+          "weight": 5,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 42, stk. 3",
+              "targetPara": "6",
+              "targetStk": 0,
+              "phrase": "lov om afgifter af spil",
+              "snippet": "lenderårs afgiftspligtige spilleindtægt, jf. §§ 6 og 11 i lov om afgifter af spil, til spillemyndigheden, jf. dog stk. 4"
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 42, stk. 3",
+              "targetPara": "11",
+              "targetStk": 0,
+              "phrase": "lov om afgifter af spil",
+              "snippet": "lenderårs afgiftspligtige spilleindtægt, jf. §§ 6 og 11 i lov om afgifter af spil, til spillemyndigheden, jf. dog stk. 4"
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 42 b",
+              "targetPara": "10",
+              "targetStk": 0,
+              "phrase": "lov om afgifter af spil",
+              "snippet": "nderårets afgiftspligtige spilleindtægt, jf. § 10 i lov om afgifter af spil, til spillemyndigheden. Gebyret skal b"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "docTypes": {
+        "LBKH": 2
+      },
+      "ressorts": {
+        "Forsknings-, Uddannelses- og Digitaliseringsministeriet": 2
+      },
+      "nodes": [
+        {
+          "accn": "A20190079129",
+          "docType": "LBKH",
+          "shortName": "LBK nr 791 af 09/08/2019",
+          "title": "Bekendtgørelse af lov om befordringsrabat til studerende ved videregående uddannelser",
+          "popularTitle": "",
+          "ressort": "Forsknings-, Uddannelses- og Digitaliseringsministeriet"
+        },
+        {
+          "accn": "A20230039529",
+          "docType": "LBKH",
+          "shortName": "LBK nr 395 af 13/04/2023",
+          "title": "Bekendtgørelse af lov om statens uddannelsesstøtte (SU-loven)",
+          "popularTitle": "SU-loven",
+          "ressort": "Forsknings-, Uddannelses- og Digitaliseringsministeriet"
+        }
+      ],
+      "internal_edges": [
+        {
+          "src": "A20190079129",
+          "dst": "A20230039529",
+          "weight": 1,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 1, stk. 3",
+              "targetPara": "15",
+              "targetStk": 0,
+              "phrase": "SU-lovens",
+              "snippet": "til statens uddannelsesstøtte, jf. SU-lovens § 15."
+            }
+          ]
+        },
+        {
+          "src": "A20230039529",
+          "dst": "A20190079129",
+          "weight": 1,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 23, stk. 3",
+              "targetPara": "4 a",
+              "targetStk": 0,
+              "phrase": "lov om befordringsrabat til studerende ved videregående uddannelser",
+              "snippet": "annelsessøgende i ungdomsuddannelser m.v. og § 4 a i lov om befordringsrabat til studerende ved videregående uddann"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "docTypes": {
+        "LBKH": 2
+      },
+      "ressorts": {
+        "By-, Land- og Transportministeriet": 1,
+        "Finansministeriet": 1
+      },
+      "nodes": [
+        {
+          "accn": "A20250053629",
+          "docType": "LBKH",
+          "shortName": "LBK nr 536 af 19/05/2025",
+          "title": "Bekendtgørelse af lov om letbane på Ring 3",
+          "popularTitle": "",
+          "ressort": "By-, Land- og Transportministeriet"
+        },
+        {
+          "accn": "A20250056929",
+          "docType": "LBKH",
+          "shortName": "LBK nr 569 af 19/05/2025",
+          "title": "Bekendtgørelse af lov om Metroselskabet I/S og Udviklingsselskabet By & Havn I/S",
+          "popularTitle": "",
+          "ressort": "Finansministeriet"
+        }
+      ],
+      "internal_edges": [
+        {
+          "src": "A20250053629",
+          "dst": "A20250056929",
+          "weight": 1,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 5, stk. 1",
+              "targetPara": "8",
+              "targetStk": 4,
+              "phrase": "lov om Metroselskabet I/S og Udviklingsselskabet By & Havn I/S",
+              "snippet": "ge direktion i Hovedstadens Letbane I/S, jf. § 8, stk. 4, i lov om Metroselskabet I/S og Udviklingsselskabet By & Havn I/"
+            }
+          ]
+        },
+        {
+          "src": "A20250056929",
+          "dst": "A20250053629",
+          "weight": 4,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 8, stk. 2",
+              "targetPara": "5",
+              "targetStk": 3,
+              "phrase": "lov om letbane på Ring 3",
+              "snippet": "g vedligeholdelse af letbanen på Ring 3, jf. § 5, stk. 3-5, i lov om letbane på Ring 3."
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 8, stk. 2",
+              "targetPara": "5",
+              "targetStk": 4,
+              "phrase": "lov om letbane på Ring 3",
+              "snippet": "g vedligeholdelse af letbanen på Ring 3, jf. § 5, stk. 3-5, i lov om letbane på Ring 3."
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 8, stk. 2",
+              "targetPara": "5",
+              "targetStk": 5,
+              "phrase": "lov om letbane på Ring 3",
+              "snippet": "g vedligeholdelse af letbanen på Ring 3, jf. § 5, stk. 3-5, i lov om letbane på Ring 3."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "docTypes": {
+        "LBKH": 2
+      },
+      "ressorts": {
+        "Økonomi- og Indenrigsministeriet": 2
+      },
+      "nodes": [
+        {
+          "accn": "A20250110729",
+          "docType": "LBKH",
+          "shortName": "LBK nr 1107 af 15/09/2025",
+          "title": "Bekendtgørelse af lov om private bidrag til politiske partier og offentliggørelse af politiske partiers regnskaber (partiregnskabsloven)",
+          "popularTitle": "Partiregnskabsloven",
+          "ressort": "Økonomi- og Indenrigsministeriet"
+        },
+        {
+          "accn": "A20250116529",
+          "docType": "LBKH",
+          "shortName": "LBK nr 1165 af 25/09/2025",
+          "title": "Bekendtgørelse af lov om økonomisk støtte til politiske partier m.v. (partistøtteloven)",
+          "popularTitle": "Partistøtteloven",
+          "ressort": "Økonomi- og Indenrigsministeriet"
+        }
+      ],
+      "internal_edges": [
+        {
+          "src": "A20250110729",
+          "dst": "A20250116529",
+          "weight": 2,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 2 b, stk. 1",
+              "targetPara": "3",
+              "targetStk": 0,
+              "phrase": "lov om økonomisk støtte til politiske partier m.v.",
+              "snippet": "ler ikke ønsker at få udbetalt tilskud efter § 3 i lov om økonomisk støtte til politiske partier m.v., skal til r"
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 2 b, stk. 2",
+              "targetPara": "4",
+              "targetStk": 0,
+              "phrase": "lov om økonomisk støtte til politiske partier m.v.",
+              "snippet": "ler ikke ønsker at få udbetalt tilskud efter § 4 i lov om økonomisk støtte til politiske partier m.v., skal til k"
+            }
+          ]
+        },
+        {
+          "src": "A20250116529",
+          "dst": "A20250110729",
+          "weight": 1,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 7 b, stk. 1",
+              "targetPara": "3",
+              "targetStk": 0,
+              "phrase": "lov om private bidrag til politiske partier og offentliggørelse af politiske par",
+              "snippet": "For politiske partier, der er omfattet af § 3 i lov om private bidrag til politiske partier og offentliggørels"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "docTypes": {
+        "BEKH": 2
+      },
+      "ressorts": {
+        "Sundheds- og Kirkeministeriet": 2
+      },
+      "nodes": [
+        {
+          "accn": "B20150082705",
+          "docType": "BEKH",
+          "shortName": "BEK nr 827 af 02/07/2015",
+          "title": "Bekendtgørelse om tilladelse til og kontrol med håndtering af humane væv og celler",
+          "popularTitle": "",
+          "ressort": "Sundheds- og Kirkeministeriet"
+        },
+        {
+          "accn": "B20190005805",
+          "docType": "BEKH",
+          "shortName": "BEK nr 58 af 18/01/2019",
+          "title": "Bekendtgørelse om kvalitet og sikkerhed ved håndtering af humane væv og celler",
+          "popularTitle": "Vævsbekendtgørelsen",
+          "ressort": "Sundheds- og Kirkeministeriet"
+        }
+      ],
+      "internal_edges": [
+        {
+          "src": "B20150082705",
+          "dst": "B20190005805",
+          "weight": 1,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 3",
+              "targetPara": "16",
+              "targetStk": 0,
+              "phrase": "vævsbekendtgørelsen",
+              "snippet": "om sporbarhed i vævslovens § 12 og kravene i § 16 i vævsbekendtgørelsen og 2) opfylder kvalitets- og sikkerhedssta"
+            }
+          ]
+        },
+        {
+          "src": "B20190005805",
+          "dst": "B20150082705",
+          "weight": 2,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 5, stk. 1",
+              "targetPara": "4",
+              "targetStk": 0,
+              "phrase": "Bekendtgørelse om tilladelse til og kontrol med håndtering af humane væv og cell",
+              "snippet": "svarlige myndigheder i henhold til kravene i § 4 og § 11 i Bekendtgørelse om tilladelse til og kontrol med håndtering af"
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 5, stk. 1",
+              "targetPara": "11",
+              "targetStk": 0,
+              "phrase": "Bekendtgørelse om tilladelse til og kontrol med håndtering af humane væv og cell",
+              "snippet": "svarlige myndigheder i henhold til kravene i § 4 og § 11 i Bekendtgørelse om tilladelse til og kontrol med håndtering af"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "docTypes": {
+        "BEKH": 2
+      },
+      "ressorts": {
+        "Social- og Boligministeriet": 2
+      },
+      "nodes": [
+        {
+          "accn": "B20190139905",
+          "docType": "BEKH",
+          "shortName": "BEK nr 1399 af 12/12/2019",
+          "title": "Bekendtgørelse om bygningsreglement 2018 (BR18)",
+          "popularTitle": "",
+          "ressort": "Social- og Boligministeriet"
+        },
+        {
+          "accn": "B20230169305",
+          "docType": "BEKH",
+          "shortName": "BEK nr 1693 af 12/12/2023",
+          "title": "Bekendtgørelse om certificeringsordninger for dokumentation af tekniske forhold i bygningsreglementet",
+          "popularTitle": "",
+          "ressort": "Social- og Boligministeriet"
+        }
+      ],
+      "internal_edges": [
+        {
+          "src": "B20190139905",
+          "dst": "B20230169305",
+          "weight": 4,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 17, stk. 1",
+              "targetPara": "12",
+              "targetStk": 0,
+              "phrase": "bekendtgørelse om certificeringsordninger for dokumentation af tekniske forhold ",
+              "snippet": ", der er certificeret i overensstemmelse med § 12 i bekendtgørelse om certificeringsordninger for dokumentation af"
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 17, stk. 1",
+              "targetPara": "13",
+              "targetStk": 0,
+              "phrase": "bekendtgørelse om certificeringsordninger for dokumentation af tekniske forhold ",
+              "snippet": ", der er certificeret i overensstemmelse med § 13 i bekendtgørelse om certificeringsordninger for dokumentation af"
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 17, stk. 2",
+              "targetPara": "14",
+              "targetStk": 0,
+              "phrase": "bekendtgørelse om certificeringsordninger for dokumentation af tekniske forhold ",
+              "snippet": "on af tekniske forhold i bygningsreglementet § 14."
+            }
+          ]
+        },
+        {
+          "src": "B20230169305",
+          "dst": "B20190139905",
+          "weight": 7,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 1, stk. 1",
+              "targetPara": "16",
+              "targetStk": 0,
+              "phrase": "bekendtgørelse om bygningsreglement 2018",
+              "snippet": "f. bekendtgørelse om bygningsreglement 2018, §§ 16, 17, 20 og 21 samt §§ 489, stk. 6 og 493, stk. 3 og 5, hvor kommunalbestyrelsen vurdere, at der skal inddrages en cert"
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 1, stk. 1",
+              "targetPara": "17",
+              "targetStk": 0,
+              "phrase": "bekendtgørelse om bygningsreglement 2018",
+              "snippet": "f. bekendtgørelse om bygningsreglement 2018, §§ 16, 17, 20 og 21 samt §§ 489, stk. 6 og 493, stk. 3 og 5, hvor kommunalbestyrelsen vurdere, at der skal inddrages en cert"
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 1, stk. 1",
+              "targetPara": "20",
+              "targetStk": 0,
+              "phrase": "bekendtgørelse om bygningsreglement 2018",
+              "snippet": "f. bekendtgørelse om bygningsreglement 2018, §§ 16, 17, 20 og 21 samt §§ 489, stk. 6 og 493, stk. 3 og 5, hvor kommunalbestyrelsen vurdere, at der skal inddrages en cert"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "docTypes": {
+        "BEKH": 2
+      },
+      "ressorts": {
+        "Beskæftigelses- og Ligestillingsministeriet": 2
+      },
+      "nodes": [
+        {
+          "accn": "B20220111505",
+          "docType": "BEKH",
+          "shortName": "BEK nr 1115 af 24/06/2022",
+          "title": "Bekendtgørelse om førtidig udbetaling af feriemidler ved en ansøgningsrunde i 2021",
+          "popularTitle": "",
+          "ressort": "Beskæftigelses- og Ligestillingsministeriet"
+        },
+        {
+          "accn": "B20230159905",
+          "docType": "BEKH",
+          "shortName": "BEK nr 1599 af 12/12/2023",
+          "title": "Bekendtgørelse om forvaltning og administration af tilgodehavende feriemidler",
+          "popularTitle": "",
+          "ressort": "Beskæftigelses- og Ligestillingsministeriet"
+        }
+      ],
+      "internal_edges": [
+        {
+          "src": "B20220111505",
+          "dst": "B20230159905",
+          "weight": 1,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 1, stk. 1",
+              "targetPara": "10",
+              "targetStk": 0,
+              "phrase": "bekendtgørelse om forvaltning og administration af tilgodehavende feriemidler",
+              "snippet": "nistration af tilgodehavende feriemidler, og § 10, i bekendtgørelse om forvaltning og administration af tilgodehav"
+            }
+          ]
+        },
+        {
+          "src": "B20230159905",
+          "dst": "B20220111505",
+          "weight": 2,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 8, stk. 4",
+              "targetPara": "10",
+              "targetStk": 0,
+              "phrase": "bekendtgørelse om førtidig udbetaling af feriemidler ved en ansøgningsrunde i 20",
+              "snippet": "e herom i denne bekendtgørelses § 16, samt i §§ 10-11 i bekendtgørelse om førtidig udbetaling af feriemidler ved en an"
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 8, stk. 4",
+              "targetPara": "11",
+              "targetStk": 0,
+              "phrase": "bekendtgørelse om førtidig udbetaling af feriemidler ved en ansøgningsrunde i 20",
+              "snippet": "e herom i denne bekendtgørelses § 16, samt i §§ 10-11 i bekendtgørelse om førtidig udbetaling af feriemidler ved en an"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "docTypes": {
+        "BEKH": 2
+      },
+      "ressorts": {
+        "By-, Land- og Transportministeriet": 2
+      },
+      "nodes": [
+        {
+          "accn": "B20260071805",
+          "docType": "BEKH",
+          "shortName": "BEK nr 718 af 20/08/2026",
+          "title": "Bekendtgørelse om kørekort",
+          "popularTitle": "Kørekortbekendtgørelsen",
+          "ressort": "By-, Land- og Transportministeriet"
+        },
+        {
+          "accn": "B20260073105",
+          "docType": "BEKH",
+          "shortName": "BEK nr 731 af 20/08/2026",
+          "title": "Bekendtgørelse om køreuddannelser og køreprøver",
+          "popularTitle": "",
+          "ressort": "By-, Land- og Transportministeriet"
+        }
+      ],
+      "internal_edges": [
+        {
+          "src": "B20260071805",
+          "dst": "B20260073105",
+          "weight": 5,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 66, stk. 3",
+              "targetPara": "54",
+              "targetStk": 4,
+              "phrase": "bekendtgørelse om køreuddannelser og køreprøver",
+              "snippet": "ndtgørelse om køreuddannelser og køreprøver. § 54, stk. 4, i bekendtgørelse om køreuddannelser og køreprøver, finder tilsv"
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 134, stk. 1",
+              "targetPara": "16",
+              "targetStk": 0,
+              "phrase": "bekendtgørelse om køreuddannelser og køreprøver",
+              "snippet": "se om køreuddannelser og køreprøver. e) De i §§ 16 og 37 nævnte køretøjer, bortset fra trehjulet bil. 5) Kørekort til kat"
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 134, stk. 1",
+              "targetPara": "37",
+              "targetStk": 0,
+              "phrase": "bekendtgørelse om køreuddannelser og køreprøver",
+              "snippet": "se om køreuddannelser og køreprøver. e) De i §§ 16 og 37 nævnte køretøjer, bortset fra trehjulet bil. 5) Kørekort til kat"
+            }
+          ]
+        },
+        {
+          "src": "B20260073105",
+          "dst": "B20260071805",
+          "weight": 9,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 39, stk. 2",
+              "targetPara": "42",
+              "targetStk": 1,
+              "phrase": "kørekortbekendtgørelsens",
+              "snippet": "il kategori A2, jf. kørekortbekendtgørelsens § 42, stk. 1, nr. 1, og kategori A, jf. kørekortbekendtgørelsens § 43, stk. 1, nr. 2"
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 39, stk. 2",
+              "targetPara": "43",
+              "targetStk": 1,
+              "phrase": "kørekortbekendtgørelsens",
+              "snippet": "og kategori A, jf. kørekortbekendtgørelsens § 43, stk. 1, nr. 2, og stk. 2, består kun af en praktisk prøve. Det samme gælder fo"
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 39, stk. 2",
+              "targetPara": "20",
+              "targetStk": 2,
+              "phrase": "kørekortbekendtgørelsens",
+              "snippet": "øve, der er nævnt i kørekortbekendtgørelsens § 20, stk. 2 (særlig uddannelse til B+)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "docTypes": {
+        "BEKH": 2
+      },
+      "ressorts": {
+        "Sundheds- og Kirkeministeriet": 2
+      },
+      "nodes": [
+        {
+          "accn": "B20250138405",
+          "docType": "BEKH",
+          "shortName": "BEK nr 1384 af 18/11/2025",
+          "title": "Bekendtgørelse om ioniserende stråling og strålebeskyttelse",
+          "popularTitle": "Strålebeskyttelsesbekendtgørelsen",
+          "ressort": "Sundheds- og Kirkeministeriet"
+        },
+        {
+          "accn": "B20250138505",
+          "docType": "BEKH",
+          "shortName": "BEK nr 1385 af 18/11/2025",
+          "title": "Bekendtgørelse om radioaktive stoffer",
+          "popularTitle": "Radioaktivitetsbekendtgørelsen",
+          "ressort": "Sundheds- og Kirkeministeriet"
+        }
+      ],
+      "internal_edges": [
+        {
+          "src": "B20250138405",
+          "dst": "B20250138505",
+          "weight": 1,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 1, stk. 5",
+              "targetPara": "7",
+              "targetStk": 0,
+              "phrase": "bekendtgørelse om radioaktive stoffer",
+              "snippet": "stoffer, der kræver tilladelse i henhold til § 7 i bekendtgørelse om radioaktive stoffer."
+            }
+          ]
+        },
+        {
+          "src": "B20250138505",
+          "dst": "B20250138405",
+          "weight": 3,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 6, stk. 1",
+              "targetPara": "1",
+              "targetStk": 5,
+              "phrase": "bekendtgørelse om ioniserende stråling og strålebeskyttelse",
+              "snippet": "ns krav ikke er gældende for materialet, jf. § 1, stk. 5, i bekendtgørelse om ioniserende stråling og strålebeskyttelse,"
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 50",
+              "targetPara": "44",
+              "targetStk": 0,
+              "phrase": "bekendtgørelse om ioniserende stråling og strålebeskyttelse",
+              "snippet": "Ved et kontrolleret område, jf. § 44 i bekendtgørelse om ioniserende stråling og strålebeskyttelse, s"
+            },
+            {
+              "layer": "L2_ext",
+              "site": "§ 51",
+              "targetPara": "45",
+              "targetStk": 0,
+              "phrase": "bekendtgørelse om ioniserende stråling og strålebeskyttelse",
+              "snippet": "Ved et overvåget område, jf. § 45 i bekendtgørelse om ioniserende stråling og strålebeskyttelse, s"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "docTypes": {
+        "BEKH": 2
+      },
+      "ressorts": {
+        "Erhvervsministeriet": 2
+      },
+      "nodes": [
+        {
+          "accn": "B20250170205",
+          "docType": "BEKH",
+          "shortName": "BEK nr 1702 af 17/12/2025",
+          "title": "Bekendtgørelse om sikkerhed for gasanlæg",
+          "popularTitle": "",
+          "ressort": "Erhvervsministeriet"
+        },
+        {
+          "accn": "B20250170305",
+          "docType": "BEKH",
+          "shortName": "BEK nr 1703 af 17/12/2025",
+          "title": "Bekendtgørelse om sikkerhed for rørledninger til gas",
+          "popularTitle": "",
+          "ressort": "Erhvervsministeriet"
+        }
+      ],
+      "internal_edges": [
+        {
+          "src": "B20250170205",
+          "dst": "B20250170305",
+          "weight": 1,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 8",
+              "targetPara": "8",
+              "targetStk": 0,
+              "phrase": "bekendtgørelse om sikkerhed for rørledninger til gas",
+              "snippet": "ler ændres i sammenhæng med gasanlægget, jf. § 8 i bekendtgørelse om sikkerhed for rørledninger til gas."
+            }
+          ]
+        },
+        {
+          "src": "B20250170305",
+          "dst": "B20250170205",
+          "weight": 1,
+          "samples": [
+            {
+              "layer": "L2_ext",
+              "site": "§ 8",
+              "targetPara": "8",
+              "targetStk": 0,
+              "phrase": "bekendtgørelse om sikkerhed for gasanlæg",
+              "snippet": "s sammen med anmeldelsen af gasanlægget, jf. § 8 i bekendtgørelse om sikkerhed for gasanlæg."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "all_small_sccs_L1_all": [
+    {
+      "size": 3,
+      "docTypes": {
+        "LOVH": 1,
+        "BEKH": 2
+      },
+      "ressorts": {
+        "Kulturministeriet": 3
+      },
+      "nodes": [
+        {
+          "accn": "A19930110430",
+          "docType": "LOVH",
+          "shortName": "LOV nr 1104 af 22/12/1993",
+          "title": "Lov om tilbagelevering af kulturgoder, som ulovligt er fjernet fra et EU-medlemslands område m.v.",
+          "popularTitle": "",
+          "ressort": "Kulturministeriet"
+        },
+        {
+          "accn": "B19970106405",
+          "docType": "BEKH",
+          "shortName": "BEK nr 1064 af 18/12/1997",
+          "title": "Bekendtgørelse om ændring af bilag til lov om tilbagelevering af kulturgoder, som ulovligt er fjernet fra et EU-medlemslands område m.v.(* 1)",
+          "popularTitle": "",
+          "ressort": "Kulturministeriet"
+        },
+        {
+          "accn": "B20020095605",
+          "docType": "BEKH",
+          "shortName": "BEK nr 956 af 28/11/2002",
+          "title": "Bekendtgørelse om ændring af bilag til lov om tilbagelevering af kulturgoder, som ulovligt er fjernet fra et EU-medlemslands område m.v.",
+          "popularTitle": "",
+          "ressort": "Kulturministeriet"
+        }
+      ],
+      "internal_edges": [
+        {
+          "src": "A19930110430",
+          "dst": "B19970106405",
+          "weight": 1,
+          "samples": [
+            {
+              "layer": "L1",
+              "kind": "change",
+              "refId": "change_3",
+              "refText": "Bekendtgørelse om ændring af bilag til lov om tilbagelevering af kulturgoder, som ulovligt er fjernet fra et EU-medlemslands område m.v.(* 1"
+            }
+          ]
+        },
+        {
+          "src": "A19930110430",
+          "dst": "B20020095605",
+          "weight": 1,
+          "samples": [
+            {
+              "layer": "L1",
+              "kind": "change",
+              "refId": "change_1",
+              "refText": "Bekendtgørelse om ændring af bilag til lov om tilbagelevering af kulturgoder, som ulovligt er fjernet fra et EU-medlemslands område m.v."
+            }
+          ]
+        },
+        {
+          "src": "B19970106405",
+          "dst": "A19930110430",
+          "weight": 1,
+          "samples": [
+            {
+              "layer": "L1",
+              "kind": "concerns",
+              "refId": "concerns_1",
+              "refText": "Lov om tilbagelevering af kulturgoder, som ulovligt er fjernet fra et EU-medlemslands område m.v."
+            }
+          ]
+        },
+        {
+          "src": "B20020095605",
+          "dst": "A19930110430",
+          "weight": 1,
+          "samples": [
+            {
+              "layer": "L1",
+              "kind": "concerns",
+              "refId": "concerns_1",
+              "refText": "Lov om tilbagelevering af kulturgoder, som ulovligt er fjernet fra et EU-medlemslands område m.v."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "docTypes": {
+        "LBKH": 1,
+        "BEKH": 1
+      },
+      "ressorts": {
+        "Erhvervsministeriet": 2
+      },
+      "nodes": [
+        {
+          "accn": "A19860055829",
+          "docType": "LBKH",
+          "shortName": "LBK nr 558 af 25/08/1986",
+          "title": "Bekendtgørelse af checklov",
+          "popularTitle": "Checkloven",
+          "ressort": "Erhvervsministeriet"
+        },
+        {
+          "accn": "B19320022705",
+          "docType": "BEKH",
+          "shortName": "BEK nr 227 af 31/08/1932",
+          "title": "Bekendtgørelse om trykfejl i checkloven af 23. marts 1932",
+          "popularTitle": "",
+          "ressort": "Erhvervsministeriet"
+        }
+      ],
+      "internal_edges": [
+        {
+          "src": "A19860055829",
+          "dst": "B19320022705",
+          "weight": 1,
+          "samples": [
+            {
+              "layer": "L1",
+              "kind": "change",
+              "refId": "change_1",
+              "refText": "Bekendtgørelse om trykfejl i checkloven af 23. marts 1932"
+            }
+          ]
+        },
+        {
+          "src": "B19320022705",
+          "dst": "A19860055829",
+          "weight": 1,
+          "samples": [
+            {
+              "layer": "L1",
+              "kind": "concerns",
+              "refId": "concerns_1",
+              "refText": "Bekendtgørelse af checklov"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "docTypes": {
+        "LBKH": 1,
+        "BEKH": 1
+      },
+      "ressorts": {
+        "Sundheds- og Kirkeministeriet": 2
+      },
+      "nodes": [
+        {
+          "accn": "A19890051429",
+          "docType": "LBKH",
+          "shortName": "LBK nr 514 af 21/07/1989",
+          "title": "Bekendtgørelse af lov for Færøerne om den offentlige sygeforsikring",
+          "popularTitle": "Sygeforsikringslov for Færøerne",
+          "ressort": "Sundheds- og Kirkeministeriet"
+        },
+        {
+          "accn": "B19930054505",
+          "docType": "BEKH",
+          "shortName": "BEK nr 545 af 02/07/1993",
+          "title": "Bekendtgørelse om ændring af lov for Færøerne om den offentlige sygeforsikring",
+          "popularTitle": "",
+          "ressort": "Sundheds- og Kirkeministeriet"
+        }
+      ],
+      "internal_edges": [
+        {
+          "src": "A19890051429",
+          "dst": "B19930054505",
+          "weight": 1,
+          "samples": [
+            {
+              "layer": "L1",
+              "kind": "change",
+              "refId": "change_1",
+              "refText": "Bekendtgørelse om ændring af lov for Færøerne om den offentlige sygeforsikring"
+            }
+          ]
+        },
+        {
+          "src": "B19930054505",
+          "dst": "A19890051429",
+          "weight": 1,
+          "samples": [
+            {
+              "layer": "L1",
+              "kind": "concerns",
+              "refId": "concerns_1",
+              "refText": "Bekendtgørelse af lov for Færøerne om den offentlige sygeforsikring"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "docTypes": {
+        "LBKH": 1,
+        "BEKH": 1
+      },
+      "ressorts": {
+        "Økonomi- og Indenrigsministeriet": 2
+      },
+      "nodes": [
+        {
+          "accn": "A20180002729",
+          "docType": "LBKH",
+          "shortName": "LBK nr 27 af 09/01/2018",
+          "title": "Bekendtgørelse af lov om ændringer af landets inddeling i kommuner og regioner og om opløsning og udpegelse af forpligtende kommunale samarbejder",
+          "popularTitle": "",
+          "ressort": "Økonomi- og Indenrigsministeriet"
+        },
+        {
+          "accn": "B20240151205",
+          "docType": "BEKH",
+          "shortName": "BEK nr 1512 af 25/11/2024",
+          "title": "Bekendtgørelse om ændringer af landets inddeling i kommuner og regioner",
+          "popularTitle": "",
+          "ressort": "Økonomi- og Indenrigsministeriet"
+        }
+      ],
+      "internal_edges": [
+        {
+          "src": "A20180002729",
+          "dst": "B20240151205",
+          "weight": 1,
+          "samples": [
+            {
+              "layer": "L1",
+              "kind": "change",
+              "refId": "change_1",
+              "refText": "Bekendtgørelse om ændringer af landets inddeling i kommuner og regioner"
+            }
+          ]
+        },
+        {
+          "src": "B20240151205",
+          "dst": "A20180002729",
+          "weight": 1,
+          "samples": [
+            {
+              "layer": "L1",
+              "kind": "concerns",
+              "refId": "concerns_1",
+              "refText": "Bekendtgørelse af lov om ændringer af landets inddeling i kommuner og regioner og om opløsning og udpegelse af forpligtende kommunale samarb"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "docTypes": {
+        "LBKH": 1,
+        "BEKH": 1
+      },
+      "ressorts": {
+        "Beskæftigelses- og Ligestillingsministeriet": 2
+      },
+      "nodes": [
+        {
+          "accn": "A20260079429",
+          "docType": "LBKH",
+          "shortName": "LBK nr 794 af 16/09/2026",
+          "title": "Bekendtgørelse af offshoresikkerhedsloven",
+          "popularTitle": "Offshoresikkerhedsloven",
+          "ressort": "Beskæftigelses- og Ligestillingsministeriet"
+        },
+        {
+          "accn": "B20260103305",
+          "docType": "BEKH",
+          "shortName": "BEK nr 1033 af 23/11/2026",
+          "title": "Bekendtgørelse om ændring af ansvarsgrænserne i offshoresikkerhedslovens § 69, stk. 1",
+          "popularTitle": "",
+          "ressort": "Beskæftigelses- og Ligestillingsministeriet"
+        }
+      ],
+      "internal_edges": [
+        {
+          "src": "A20260079429",
+          "dst": "B20260103305",
+          "weight": 1,
+          "samples": [
+            {
+              "layer": "L1",
+              "kind": "change",
+              "refId": "change_1",
+              "refText": "Bekendtgørelse om ændring af ansvarsgrænserne i offshoresikkerhedslovens § 69, stk. 1"
+            }
+          ]
+        },
+        {
+          "src": "B20260103305",
+          "dst": "A20260079429",
+          "weight": 1,
+          "samples": [
+            {
+              "layer": "L1",
+              "kind": "concerns",
+              "refId": "concerns_1",
+              "refText": "Bekendtgørelse af offshoresikkerhedsloven"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

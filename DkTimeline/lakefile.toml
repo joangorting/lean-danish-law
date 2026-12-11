@@ -1,0 +1,6 @@
+name = "dk_timeline"
+version = "0.1.0"
+defaultTargets = ["DkTimeline"]
+
+[[lean_lib]]
+name = "DkTimeline"
